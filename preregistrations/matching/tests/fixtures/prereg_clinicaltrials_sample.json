@@ -1,0 +1,15 @@
+{
+  "nct_id": "NCT04123456",
+  "brief_title": "A trial of treatment X",
+  "official_title": "A randomized double-blind trial of treatment X vs placebo",
+  "overall_status": "COMPLETED",
+  "study_type": "INTERVENTIONAL",
+  "phases": ["PHASE3"],
+  "conditions": ["Hypertension"],
+  "interventions": ["Drug X", "Placebo"],
+  "lead_sponsor": "Example University",
+  "start_date": "2019-09-01",
+  "study_first_submit_date": "2019-08-15",
+  "last_update_submit_date": "2023-01-01",
+  "url": "https://clinicaltrials.gov/study/NCT04123456"
+}

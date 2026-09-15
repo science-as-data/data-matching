@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+seaborn
+sentence-transformers
+lightgbm
+joblib

@@ -1,0 +1,15 @@
+{
+  "totalHits": 1,
+  "results": [
+    {
+      "id": 987654,
+      "title": "Effects of social media on academic productivity (NCT04123456)",
+      "doi": "10.1234/example.2021.001",
+      "yearPublished": 2021,
+      "authors": [{"name": "Doe, Jane"}, {"name": "Smith, John"}],
+      "publisher": "Journal of Examples",
+      "downloadUrl": "https://core.ac.uk/download/pdf/987654.pdf",
+      "abstract": "Trial NCT04123456 examined the effects of ..."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+prereg_platform,n_pairs,n_papers,any_marker,mean_conf,mean_disconf,mean_null,mean_mixed,mean_index
+aea-rct,551,511,0.245,0.18,0.015,0.185,0.025,0.425
+aspredicted,87,78,0.46,0.264,0.092,0.529,0.08,0.141

@@ -1,26 +1,42 @@
 # Data matching
 
-Methods and software for linking records across scholarly data sources within [Science as Data](https://github.com/science-as-data).
+Cross-source record linkage for [Science as Data](https://github.com/science-as-data): connecting registrations, papers, journals, and other research entities while retaining evidence and uncertainty.
 
-## Status and scope
+## Scope and ownership
 
-This repository establishes a dedicated home for data matching work. It currently contains project documentation; no matching implementation or validated crosswalk release is included yet.
+This repository owns linkage methods, candidate generation, crosswalks, review, evaluation, and analyses of linked records across any data sources. Source repositories own data collection and source-specific schemas. A linkage can represent identity (the same paper in two catalogs), a relationship (a registration and a resulting paper), or a journal crosswalk; these must not be treated as interchangeable.
 
-The existing OpenAlex–Scopus journal matching workflow remains in the [OpenAlex repository](https://github.com/science-as-data/openalex/tree/main/matching). That workflow is under development and uses ISSNs, normalized titles, and scored candidate pairs, with ambiguous pairs routed to review. Its unit of matching is the journal or source record.
+## Linkage map and status
 
-## Methodological considerations
+| Connection | Unit | Current evidence |
+|---|---|---|
+| OSF / AsPredicted / AEA RCT / ClinicalTrials.gov / Zenodo → OpenAlex, CORE, and web sources | Registration–candidate paper | Implemented adapters, retrieval, scoring, clustering, JSONL/PostgreSQL persistence, and offline tests in `preregistrations/matching/` |
+| AEA RCT → OpenAlex | Registration–paper | Historical full-text identifier-search experiments and linked-pair analyses |
+| AsPredicted → OpenAlex / Google results | Registration–paper | Historical title/author and registration-URL citation experiments and linked-pair analyses |
+| OpenAlex ↔ Scopus | Journal/source | Existing ISSN/title workflow remains in the [OpenAlex repository](https://github.com/science-as-data/openalex/tree/main/matching); under development |
+| OpenAlex ↔ arXiv | Paper identity | Planned; no implementation or measured crosswalk is included |
 
-Analyses using matched records should document:
+OSF and CORE adapters being implemented does not establish corpus-level linkage quality. No universal matching accuracy or complete linked dataset is claimed.
 
-- The source releases, identifiers, and unit of matching.
-- Candidate generation, scoring rules, and review decisions.
-- Unmatched records, ambiguous matches, and evaluation procedures.
-- Source coverage intervals and the treatment of multiple discipline assignments.
-- The code revision and inclusion criteria used for each analysis.
+## Layout and development
 
-Matching individual articles, authors, or institutions is not implemented in this repository.
+- [`preregistrations/matching/`](preregistrations/matching/README.md): matching code, source adapters, classifier training, fixtures, and experiments migrated from study-preregistrations.
+- [`preregistrations/EDA/`](preregistrations/EDA/README.md): linked-pair analyses and historical reports.
+- [`preregistrations/README.md`](preregistrations/README.md): migration provenance and data boundaries.
 
-## Related materials
+```bash
+cd preregistrations/matching
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python test_matching.py
+python main.py --help
+```
 
-- [Existing journal matching workflow and evaluation guide](https://github.com/science-as-data/openalex/blob/main/matching/README.md)
-- [Science as Data website source](https://github.com/science-as-data/website)
+Tests use fixtures and stubbed source calls. Live searches require separate credentials and may consume quotas. For training and EDA, install `../EDA/requirements-analysis.txt` into the matching environment. Existing data exports must be supplied separately.
+
+## Adding a linkage
+
+Create a directory named for its sources and matching unit. Document source releases, identifiers, candidate generation, scoring, ambiguous and unmatched records, evaluation denominators, and provenance. Preserve many-to-many relationships where appropriate. Keep raw data, credentials, cached responses, and trained models out of Git.
+
+Publish only the evaluation actually performed: a score or weak training label is not independent evidence that a pair is correct. Include reproducible offline checks and clearly distinguish implemented routes, measured outcomes, and planned work.

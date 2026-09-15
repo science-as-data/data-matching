@@ -1,0 +1,34 @@
+{
+  "meta": {"count": 2, "page": 1, "per_page": 25},
+  "results": [
+    {
+      "id": "https://openalex.org/W2741809807",
+      "doi": "https://doi.org/10.1234/example.2021.001",
+      "display_name": "Effects of social media on academic productivity (NCT04123456)",
+      "publication_year": 2021,
+      "authorships": [
+        {"author": {"id": "https://openalex.org/A1", "display_name": "Jane Doe"}},
+        {"author": {"id": "https://openalex.org/A2", "display_name": "John Smith"}}
+      ],
+      "primary_location": {
+        "source": {"id": "https://openalex.org/S1", "display_name": "Journal of Examples"}
+      },
+      "open_access": {"is_oa": true, "oa_url": "https://example.org/paper.pdf"},
+      "abstract_inverted_index": {
+        "We": [0], "report": [1], "results": [2], "from": [3], "trial": [4],
+        "NCT04123456": [5], "showing": [6], "effects": [7]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2741809999",
+      "doi": null,
+      "display_name": "A loosely related paper on productivity",
+      "publication_year": 2019,
+      "authorships": [
+        {"author": {"id": "https://openalex.org/A3", "display_name": "Alice Roe"}}
+      ],
+      "primary_location": {"source": null},
+      "open_access": {}
+    }
+  ]
+}

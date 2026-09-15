@@ -1,0 +1,13 @@
+{
+  "id": "abc12",
+  "title": "A pre-registered study of memory consolidation",
+  "description": "We will test whether sleep consolidates declarative memory.",
+  "date_registered": "2020-06-01T00:00:00Z",
+  "provider": "osf",
+  "url": "https://osf.io/abc12/",
+  "raw": {
+    "attributes": {
+      "doi": "10.17605/OSF.IO/ABC12"
+    }
+  }
+}

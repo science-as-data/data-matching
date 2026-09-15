@@ -1,0 +1,19 @@
+{
+  "organic_results": [
+    {
+      "result_id": "abc123cluster",
+      "title": "Effects of social media on academic productivity (NCT04123456)",
+      "link": "https://example.org/paper.html",
+      "publication_info": {
+        "summary": "J Doe, J Smith - Journal of Examples, 2021 - elsevier.com",
+        "authors": [
+          {"name": "Jane Doe"},
+          {"name": "John Smith"}
+        ]
+      },
+      "resources": [
+        {"link": "https://example.org/paper.pdf", "file_format": "PDF"}
+      ]
+    }
+  ]
+}

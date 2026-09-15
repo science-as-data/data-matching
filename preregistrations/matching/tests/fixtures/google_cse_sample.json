@@ -1,0 +1,27 @@
+{
+  "kind": "customsearch#search",
+  "queries": {"request": [{"totalResults": "3"}]},
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Spontaneous approach reactions toward social media cues - ScienceDirect",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0747563219303152",
+      "displayLink": "www.sciencedirect.com",
+      "snippet": "Jie Du, Guido M. van Koningsbruggen, Peter Kerkhof. 2020. Pre-registered at aspredicted.org/7gd8p. We tested ..."
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "preprint.pdf",
+      "link": "https://example.org/papers/preprint.pdf",
+      "displayLink": "example.org",
+      "snippet": "Approach reactions to social media cues. Preregistration: aspredicted.org/7gd8p (Du, 2018). doi:10.1016/j.chb.2019.08.028"
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Lab page",
+      "link": "https://example.org/lab/projects.html",
+      "displayLink": "example.org",
+      "snippet": "Du - Pre-registered AsPredicted #7gd8p, fielded in 2018."
+    }
+  ]
+}

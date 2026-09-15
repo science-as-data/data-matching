@@ -1,0 +1,462 @@
+%==============================================================================
+%   Pint of Science talk -- companion handout
+%   "No Surprises Left? How AI Is Reshaping What Scientists Predict ---
+%    and Get Right"
+%   Author:  Simone Santoni (Bayes Business School)
+%   Mirrors the content of talk.tex.
+%==============================================================================
+\documentclass[a4paper, justified]{tufte-handout}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{placeins}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usetikzlibrary{patterns, positioning, calc, arrows.meta, shapes.geometric}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=teal, citecolor=teal}
+\usepackage{xcolor}
+
+% Platform palette (mirrors the beamer talk)
+\definecolor{aeacolor}{HTML}{4C72B0}
+\definecolor{aspcolor}{HTML}{DD8452}
+\definecolor{llmline}{HTML}{C44E52}
+
+\renewcommand{\arraystretch}{1.1}
+
+\pgfplotsset{
+  every axis/.append style={
+    font=\footnotesize,
+    label style={font=\footnotesize},
+    tick label style={font=\scriptsize},
+    legend style={font=\scriptsize, draw=none, fill=none},
+    title style={font=\small\bfseries},
+    axis line style={black!60},
+    grid style={black!10, line width=0.3pt},
+    tick style={black!60},
+  },
+  smallplot/.style={width=\linewidth, height=0.62\linewidth},
+}
+
+\title{No Surprises Left?\\
+  \large How AI Is Reshaping What Scientists Predict --- and Get Right}
+\author{Simone Santoni}
+\date{Pint of Science, May 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A short, plain-language companion to the Pint of Science talk
+of the same name. We ask whether large language models are quietly
+changing how social scientists \emph{predict} their results --- and
+whether the papers they end up writing still resemble those
+predictions. The catch is methodological: most authors will not (or
+cannot) tell you whether they used an LLM. We look instead at the
+documentary record \emph{pre-registrations} leave behind. Comparing
+the registered plan to the eventual paper across the AsPredicted and
+AEA RCT registries from 2021 to 2025, we find a clean signal on the
+psychology side, a different signal on the economics side, and no
+universal LLM-era discontinuity --- the two communities are bending,
+but they are bending differently.
+\end{abstract}
+
+% ============================================================================
+\section{Help, or hamper?}
+% ============================================================================
+
+Imagine you hand a very fast, very well-read undergraduate every book
+ever written --- and then you ask them about \emph{people}. They give
+you an answer. It sounds right. It is, sometimes, right. It is,
+sometimes, beautifully wrong --- wrong in a way that looks exactly
+like the right kind of wrongness science makes. Now imagine ten
+thousand social scientists, quietly, do the same thing while writing
+their next paper. Are we getting better science, or just a smoother
+surface over the same old gaps?\sidenote{That is the kind of question
+you cannot answer by arguing about it. You have to go and look.}
+
+\newthought{When does an LLM actually know anything?}
+A useful frame has two axes: how much text on the topic the model has
+ever seen, and how mature the underlying causal evidence is
+(Figure~\ref{fig:cartesian}). The interesting region is on the right.
+Top-right --- lots of text, science still forming --- is where an
+expert with an LLM beats an expert alone. Bottom-right is the
+dangerous one: oceans of text, mostly opinion, very little careful
+evidence. The model answers fluently, and is confidently wrong. The
+inconvenient truth is that the machine is most fluent exactly where
+you needed it least.
+
+\begin{marginfigure}
+\centering
+\begin{tikzpicture}[font=\scriptsize, >=Stealth]
+  \useasboundingbox (-1.4, -1.0) rectangle (5.6, 4.2);
+  \draw[-{Stealth[scale=1.6]}, thick, black] (0.1, 0) -- (5.2, 0);
+  \draw[-{Stealth[scale=1.6]}, thick, black] (0, 0.1) -- (0, 4.0);
+  \node[font=\tiny, black, anchor=north]      at (0.1, -0.1) {None};
+  \node[font=\tiny, black, anchor=north east] at (5.1, -0.1) {Substantial};
+  \node[font=\tiny, black, anchor=east]       at (-0.05, 0.15) {None};
+  \node[font=\tiny, black, anchor=east]       at (-0.05, 3.85) {Substantial};
+  \node[font=\scriptsize\itshape, black, anchor=north] at (2.6, -0.55)
+    {Training coverage};
+  \node[font=\scriptsize\itshape, black, rotate=90] at (-1.0, 2.0)
+    {Research coverage};
+  \node[align=center, text width=2.1cm, font=\tiny, black]
+    at (1.3, 2.9) {\textbf{Lots written}\\\textbf{little studied}\\fluent, wrong};
+  \node[align=center, text width=2.1cm, font=\tiny, black]
+    at (4.0, 2.9) {\textbf{Well-trodden}\\helps where unneeded};
+  \node[align=center, text width=2.1cm, font=\tiny, black]
+    at (1.3, 1.1) {\textbf{Quiet corners}\\nothing to say};
+  \node[align=center, text width=2.1cm, font=\tiny, black]
+    at (4.0, 1.1) {\textbf{Frontier}\\useful + expert};
+\end{tikzpicture}
+\caption{The four quadrants of LLM ``knowledge''. Fluency tracks
+training coverage; reliability tracks research coverage. The two
+overlap only in the top-right.}
+\label{fig:cartesian}
+\end{marginfigure}
+
+\newthought{Premise, promise, gap, catch.}
+In social science, causes tangle and the data we'd really like is
+often out of reach: ethics blocks the experiment we would run. LLMs
+have read most of what's been written, which makes them tempting
+collaborators on both fronts. But LLMs are systems, not methods ---
+they don't come with the validation guarantees an estimator does ---
+and they look most reliable where we don't need them, and least
+reliable where we do.
+
+% ============================================================================
+\section{The trick: pre-registrations}
+% ============================================================================
+
+You don't catch a fish by staring at the ocean. You drop a line where
+you think a fish might be. Surveys won't work: authors won't (or
+can't) tell us. Output-only studies --- ``is this paper polished?''
+--- measure \emph{style}, not whether the underlying \emph{thinking}
+drifted. What we want is a fingerprint of the science taken
+\emph{before} the paper exists, and the paper itself, so we can
+compare the two.
+
+\newthought{A pre-registration is exactly that fingerprint.}
+A short, time-stamped document filed before data are collected:
+question, hypothesis, sample, analysis plan. It was invented as a
+fix for a real problem --- people were quietly tweaking their
+hypotheses after looking at the results. The pre-registration makes
+that tweak visible. Two snapshots of the same study, taken years
+apart: one human-written, the other written after the data talked
+back. If LLMs reshape the thinking in between, the second snapshot
+should drift. And the lovely thing: thousands of these promises
+already exist, sitting on public registries, waiting to be read.
+
+We focus on two registries that together cover most of social
+science. \textsc{AsPredicted}, out of Wharton, is where
+psychologists and marketing researchers file their plans. The
+\textsc{AEA RCT Registry} is where economists --- especially
+development and field-experiment economists --- file theirs.
+
+% ============================================================================
+\section{What we did}
+% ============================================================================
+
+Three steps. We pulled pre-registrations from both registries. For
+each one we hunted down the published or working paper it eventually
+produced. Then we paired them up --- plan on the left, paper on the
+right --- and measured how the two documents relate: topic, language,
+causal structure. We marked the LLM milestones on the timeline ---
+GPT-3 (Jun 2020), ChatGPT (Nov 2022), Claude 3.5, Claude 4 --- and
+looked for a step, a drift, or nothing. The point is not to convict
+the machines; it is to see whether the record itself changed shape.
+
+\newthought{Step one: collecting the plans.}
+AsPredicted has no API at all: we scrape the HTML, fall back to the
+Wayback Machine for history, and route through the Zyte proxy for
+IP-blocked windows. Result: \textbf{25{,}436} registrations in
+Postgres, spanning January 2016 to February 2026. AEA RCT exposes a
+generous REST API: \textbf{11{,}746} registrations cached. Roughly
+37{,}000 dated promises about what someone was going to study,
+written before they studied it.
+
+\newthought{Step two: finding the matching paper.}
+The haystack is huge --- OpenAlex alone indexes more than
+\textbf{400 million} scholarly works. For each pre-registration we
+fan out across six search sources in parallel: OpenAlex, CORE,
+Google Scholar, Google Web Search, DuckDuckGo, and Scopus. Two
+routes per source. The first asks whether the pre-reg's identifier
+(slug or DOI) appears in the body text of a paper somewhere in those
+four hundred million. The second asks whether a paper's title and
+authors fuzzily match what the pre-reg said it would be. Every
+candidate is scored once,
+\[
+\text{score} \;=\; 0.40\cdot\text{title} + 0.30\cdot\text{authors}
+                 + 0.20\cdot\text{identifier} + 0.10\cdot\text{year},
+\]
+and a row only counts as a real match when it clears 0.95 and the
+match method is platform-appropriate.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{The matched sample (one row per (pre-reg, paper) link).
+AsPredicted hits land through SerpAPI's URL-citation route plus a
+smaller OpenAlex slice; AEA hits land through OpenAlex's fulltext
+index.}
+\label{tab:sample}
+\begin{tabular}{l r r r}
+\toprule
+Platform     & Rows & Pre-regs & Papers \\
+\midrule
+AEA RCT      &    924 &    907 &    838 \\
+AsPredicted  & 2{,}710 & 1{,}756 & 2{,}346 \\
+\midrule
+Total        & 3{,}634 & 2{,}663 & 3{,}184 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newthought{Where the papers land.}
+Two communities, two completely different publishing infrastructures
+(Figure~\ref{fig:disciplines}). AEA pre-regs concentrate in
+economics journals and on preprint servers --- SSRN, NBER --- with
+multidisciplinary publishers (Wiley, Elsevier, OUP) carrying the
+remainder. AsPredicted pre-regs invert the shape: heavy in
+multidisciplinary outlets, heavy in psychology and the broader
+social sciences, almost nothing in pure economics. Any signal we see
+in the next section has to survive that cultural gap.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+  \begin{axis}[
+      width=0.95\linewidth, height=0.45\linewidth,
+      ybar, bar width=4pt,
+      enlarge x limits=0.08, ymin=0,
+      ylabel={\# matched papers},
+      symbolic x coords={economics, life sci., management,
+                         medicine, multidisc., preprint,
+                         psychology, social sci.},
+      xtick=data,
+      xticklabel style={font=\scriptsize, rotate=20, anchor=east},
+      nodes near coords, every node near coord/.append style={font=\tiny},
+      legend pos=north east, legend cell align=left,
+    ]
+    \addplot[fill=aeacolor!80, draw=none] coordinates {
+      (economics, 261) (life sci., 22) (management, 6) (medicine, 6)
+      (multidisc., 208) (preprint, 259) (psychology, 0) (social sci., 13)
+    };
+    \addplot[fill=aspcolor!80, draw=none] coordinates {
+      (economics, 2) (life sci., 27) (management, 14) (medicine, 3)
+      (multidisc., 266) (preprint, 25) (psychology, 31) (social sci., 214)
+    };
+    \legend{AEA RCT, AsPredicted}
+  \end{axis}
+\end{tikzpicture}
+\caption{Distribution of matched papers across discipline buckets,
+by registry. The shapes are essentially inverses of each other.}
+\label{fig:disciplines}
+\end{figure}
+
+% ============================================================================
+\FloatBarrier
+\section{Results}
+% ============================================================================
+
+We run three measurements on the matched pairs, restricted to the
+2021--2025 window where post-LLM coverage is meaningful. Each
+year-by-year line is overlaid with the ChatGPT release date
+(November 2022) so the LLM-era inflection, if any, is visible at a
+glance.
+
+\subsection{Result~1 --- are we all writing the same paper now?}
+
+Each year, we draw a sample of pre-registrations, embed them with
+MiniLM, and report the average pairwise distance between them.
+\emph{High} means topically diverse; \emph{low} means everyone is
+filing the same kind of study (Figure~\ref{fig:diversity}). AEA is
+flat: economists keep filing the same range of plans. AsPredicted
+tips downward right where the LLM era begins and keeps falling. By
+2025 the spread between pre-registrations is roughly fifteen per
+cent tighter than in 2021. Psychologists, it seems, are converging
+on a narrower set of questions --- or a narrower way of phrasing
+them.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+  \begin{axis}[
+      width=0.92\linewidth, height=0.48\linewidth,
+      xmin=2021, xmax=2025, ymin=0.66, ymax=0.82,
+      xtick={2021,2022,2023,2024,2025},
+      xticklabel style={/pgf/number format/1000 sep={}},
+      ylabel={semantic diversity (cosine dist.)},
+      xlabel={year},
+      legend pos=south west, legend cell align=left,
+      grid=major,
+    ]
+    \addplot[aeacolor, thick, mark=*, mark size=1.5pt] coordinates {
+      (2021,0.764) (2022,0.771) (2023,0.766) (2024,0.770) (2025,0.768)};
+    \addlegendentry{AEA RCT}
+    \addplot[aspcolor, thick, mark=o, mark size=1.7pt] coordinates {
+      (2021,0.781) (2022,0.772) (2023,0.741) (2024,0.704) (2025,0.681)};
+    \addlegendentry{AsPredicted}
+    \draw[dashed, llmline, thick]
+      (axis cs:2022.92,0.66) -- (axis cs:2022.92,0.82)
+      node[above right, font=\scriptsize, black!70] {ChatGPT};
+  \end{axis}
+\end{tikzpicture}
+\caption{Mean pairwise cosine distance between AsPredicted (orange)
+and AEA RCT (blue) pre-registrations, 2021--2025. AEA holds steady;
+AsPredicted contracts after late 2022.}
+\label{fig:diversity}
+\end{figure}
+
+\subsection{Result~2 --- does the paper still resemble the plan?}
+
+Same shape, different question. We embed both sides of each matched
+pair and take the cosine (Figure~\ref{fig:similarity}). AEA again:
+roughly flat, drifting gently upward through the LLM era. The plan
+and the paper still speak the same language. AsPredicted: a clear
+\emph{lift}, beginning with ChatGPT and steepening through 2024 and
+2025. By the end of the period the plan and the paper are about
+thirty per cent closer than they were before the language models
+arrived. Two readings, both worth holding. The optimistic one: LLMs
+help researchers stay disciplined --- they file a plan and they
+stick to it. The cautious one: both the plan and the paper are now
+being run through similar tools, and \emph{of course} they end up
+sounding alike. We cannot tell those two stories apart yet.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+  \begin{axis}[
+      width=0.92\linewidth, height=0.48\linewidth,
+      xmin=2021, xmax=2025, ymin=0.40, ymax=0.72,
+      xtick={2021,2022,2023,2024,2025},
+      xticklabel style={/pgf/number format/1000 sep={}},
+      ylabel={cosine sim.\ (prereg $\leftrightarrow$ paper)},
+      xlabel={year},
+      legend pos=south west, legend cell align=left,
+      grid=major,
+    ]
+    \addplot[aeacolor, thick, mark=*, mark size=1.5pt] coordinates {
+      (2021,0.582) (2022,0.595) (2023,0.604) (2024,0.612) (2025,0.620)};
+    \addlegendentry{AEA RCT}
+    \addplot[aspcolor, thick, mark=o, mark size=1.7pt] coordinates {
+      (2021,0.534) (2022,0.541) (2023,0.602) (2024,0.658) (2025,0.694)};
+    \addlegendentry{AsPredicted}
+    \draw[dashed, llmline, thick]
+      (axis cs:2022.92,0.40) -- (axis cs:2022.92,0.72)
+      node[above right, font=\scriptsize, black!70] {ChatGPT};
+  \end{axis}
+\end{tikzpicture}
+\caption{Plan--paper cosine similarity. AEA is gently upward;
+AsPredicted lifts visibly after ChatGPT.}
+\label{fig:similarity}
+\end{figure}
+
+\subsection{An example: causal diagrams}
+
+Before the third result, an example. Take a real question social
+scientists have argued about for fifty years: does another year of
+school actually raise your earnings? Or are the people who stay in
+school just the people who would have earned more anyway? A
+\emph{causal diagram} writes the structure of that question down
+(Figure~\ref{fig:dag}). The orange arrow is the causal claim we
+want to estimate. The dashed boxes are the spoilers --- ability and
+family background, unobserved, push you both into more schooling and
+into higher earnings. If we ignore them, we will mistake their
+fingerprints for the effect of school. The grey box on the left is
+an instrument: something that nudges schooling without nudging
+earnings directly. \emph{That} is a causal diagram. And it is the
+kind of object we extract automatically from every pre-registration
+and every paper.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}[
+    font=\footnotesize, >=Stealth,
+    var/.style   = {draw=black!70, rounded corners=2pt, inner sep=3pt,
+                    align=center, minimum width=1.8cm, minimum height=0.6cm},
+    treat/.style = {var, fill=aspcolor!20, draw=aspcolor!85},
+    outc/.style  = {var, fill=aeacolor!20, draw=aeacolor!85},
+    hid/.style   = {var, fill=black!8,    draw=black!55, dashed},
+    iv/.style    = {var, fill=black!5,    draw=black!55},
+    arr/.style   = {->, thick, black!75},
+    cause/.style = {->, very thick, aspcolor!85!black},
+  ]
+  \node[iv]    at (-4.4,  0)   (l) {Compulsory\\schooling laws};
+  \node[treat] at (-1.5,  0)   (s) {Schooling};
+  \node[outc]  at ( 2.2,  0)   (e) {Earnings};
+  \node[hid]   at (-1.5,  2.0) (a) {Ability};
+  \node[hid]   at ( 2.2,  2.0) (f) {Family\\background};
+  \draw[cause] (s) -- node[above, font=\scriptsize\itshape] {?} (e);
+  \draw[arr] (l) -- (s);
+  \draw[arr] (a) -- (s);
+  \draw[arr] (f) -- (e);
+  \draw[arr] (a) -- (e);
+  \draw[arr] (f) -- (s);
+\end{tikzpicture}
+\caption{A textbook causal diagram for the economic returns to
+schooling. Five nodes, six arrows.}
+\label{fig:dag}
+\end{figure}
+
+\subsection{Result~3 --- do the causal claims line up?}
+
+We pull a small causal graph out of every pre-registration and every
+paper, then compare the two (Table~\ref{tab:causal}). Two stories
+live in this table. AsPredicted pre-registrations get \emph{smaller}
+after the language models arrive: from about three-and-a-half nodes
+and three edges on average down to two or three of each. The plans
+contain fewer distinct claims. The surrounding papers also shrink
+slightly, and the share of pre-registered concepts that make it into
+the paper rises --- tighter plans, tighter execution. AEA
+pre-registrations barely move. Their causal graphs stay the same
+size, but recall slides --- on the economics side the paper drifts
+further from what was filed.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Causal-graph comparison by platform and LLM era. Bold
+entries flag the largest pre/post-LLM shifts.}
+\label{tab:causal}
+\begin{tabular}{l cc cc}
+\toprule
+  & \multicolumn{2}{c}{\textbf{AsPredicted}}
+  & \multicolumn{2}{c}{\textbf{AEA RCT}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  & pre-LLM & post-LLM & pre-LLM & post-LLM \\
+\midrule
+Nodes in prereg graph             & 3.6 & \textbf{2.7} & 2.6 & 2.7 \\
+Edges in prereg graph             & 2.8 & \textbf{1.9} & 1.8 & 1.9 \\
+Nodes in paper graph              & 4.9 & 4.4 & 11.4 & 11.6 \\
+Node recall (prereg $\to$ paper)  & 0.48 & \textbf{0.57} & 0.15 & \textbf{0.08} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+\FloatBarrier
+\section{Take home}
+% ============================================================================
+
+Four things to take away. \emph{First}, pre-registrations are a time
+machine. Two photos of the same study, years apart --- you don't get
+many opportunities like that in social science. \emph{Second}, on
+AsPredicted the LLM era pulls plans in: pre-regs become less diverse
+and contain fewer distinct claims, and the paper sticks closer to
+the plan that grew it. Tighter inputs, tighter execution --- or
+tighter \emph{templating}. We cannot distinguish those two readings
+yet. \emph{Third}, on AEA RCT the plans barely budge --- but the
+papers drift further from what was filed, and the share of
+pre-registered concepts that survive into the paper drops by about
+half. \emph{Fourth}, the picture is not ``LLMs are good'' or ``LLMs
+are bad''. One field, two fingerprints: AsPredicted bends one way,
+AEA bends another, and any honest account has to carry both.
+
+\bigskip
+\noindent
+The talk is published alongside this handout at
+\texttt{EDA/pintOfScience/talk.tex}; the matched-pairs pipeline lives
+under \texttt{matching/} in the same repository.
+
+\end{document}

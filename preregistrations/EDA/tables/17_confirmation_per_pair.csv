@@ -1,0 +1,648 @@
+prereg_platform,prereg_id,work_id,prereg_date,prereg_title,n_chars,n_conf,n_disconf,n_null,n_mixed,n_total_markers,confirmation_index
+aea-rct,AEARCTR-0003373,W3203265444,,"Motivated Beliefs, Fairness and Redistribution",79938,0,0,0,0,0,
+aea-rct,AEARCTR-0003362,W4313482498,,"Solar Adoption, Local Initiatives, Exchanges among Neighbors, and Conspicuous Environmentalism (SALIENCE)",83018,0,0,0,0,0,
+aea-rct,AEARCTR-0003370,W4287571253,,Improving healthy eating in children: Experimental evidence,132832,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0003385,W4386713804,,Are Parenting Interventions Transferable Across Settings? Evaluating Key Constraints in Sub-Saharan Africa,77072,0,0,0,0,0,
+aea-rct,AEARCTR-0003389,W3213171425,,Judicial Decisions as Public Goods,208675,0,0,0,0,0,
+aea-rct,AEARCTR-0004850,W3213171425,,Political Polarization and Social Media,208675,0,0,0,0,0,
+aea-rct,AEARCTR-0003347,W4412076826,,Evaluating an Export Promotion Scheme in Tunisia,111596,0,0,0,0,0,
+aea-rct,AEARCTR-0003392,W4409435511,,Positional consumption and status seeking behaviors: Evidence from a Field Experiment in Uruguay,82518,0,0,0,0,0,
+aea-rct,AEARCTR-0003389,W3214513092,,Judicial Decisions as Public Goods,208675,0,0,0,0,0,
+aea-rct,AEARCTR-0004850,W3214513092,,Political Polarization and Social Media,208675,0,0,0,0,0,
+aea-rct,AEARCTR-0003385,W4220889074,,Are Parenting Interventions Transferable Across Settings? Evaluating Key Constraints in Sub-Saharan Africa,85782,0,0,0,0,0,
+aea-rct,AEARCTR-0003399,W4361285827,,Non-financial Incentives of Community Health Workers in Guinea-Bissau,125013,0,0,0,0,0,
+aea-rct,AEARCTR-0003409,W3123246648,,Evaluating Social Media,236064,0,0,0,0,0,
+aea-rct,AEARCTR-0003410,W3121784982,,Maternal Stress and Food Preferences - Evidence from Essex,139810,0,1,1,0,2,-0.5
+aea-rct,AEARCTR-0003410,W2973013019,,Maternal Stress and Food Preferences - Evidence from Essex,6171,0,0,0,0,0,
+aea-rct,AEARCTR-0003420,W2947817555,,Thrive at Work Wellbeing Premium - Evaluation of a Cluster Randomised Controlled Trial,59648,0,0,0,0,0,
+aea-rct,AEARCTR-0003395,W4411333887,,Do Matching Contributions incentivize informal workers to participate in retirement saving plans? A Randomized Evaluation in Peru,109255,0,0,0,0,0,
+aea-rct,AEARCTR-0003378,W4405813061,,The Effects of a Supported Employment Program for Disability Insurance Recipients with Mental Health Conditions: A Randomized Controlled Trial Evaluation,92337,0,0,0,0,0,
+aea-rct,AEARCTR-0003496,W3011024525,,Promoting Educational Success with Socio-emotional Skills Training,171746,0,0,0,0,0,
+aea-rct,AEARCTR-0003404,W2948653600,,Impact Evaluation of the Londö Public Works Project in Central African Republic.,372923,0,0,0,0,0,
+aea-rct,AEARCTR-0003506,W2948653600,,Impact Evaluation of Cash Transfers and Social Promotion Activities in Mauritania,372923,0,0,0,0,0,
+aea-rct,AEARCTR-0004080,W2948653600,2019-05-09 00:00:00,Randomized Impact Evaluation of a Graduation Program on Livelihoods in Refugee and Host Communities in Uganda,372923,0,0,0,0,0,
+aea-rct,AEARCTR-0003473,W4236373767,,"Investigating Motivations for Information Avoidance - The Role of Certainty, Rewards and Overconfidence",13387,0,0,0,0,0,
+aea-rct,AEARCTR-0003524,W4310031456,,The Effects of Mobile-Learning on Language and Integration outcomes: Evidence From a Randomized Experiment in Integration Courses in Germany,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003581,W4310031456,,"The Nutrition-sensitive Aspect of the ""Development of Sustainable School Feeding” Project in Armenia",166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003629,W4310031456,,"The impact of school feeding on nutrition, education, agriculture and other social outcomes: design of a randomised controlled trial of 'home-grown' school feeding in Ghana",166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003648,W4310031456,,An informational campaign prompting the choice of academic-oriented and college-bound secondary track in Hungary – a cluster randomized field experiment,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003779,W4310031456,,Improving Diets in Schools in Vietnam: Testing Innovative Methods of Influencing Demand,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003814,W4310031456,,Firm Response to Analysis of Bidding Data,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003933,W4310031456,,Public Call for the Connected Education Program,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003994,W4310031456,,A Pair-Matched Randomized Evaluation of Faith-Based Couples Counseling in Uganda,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0004022,W4310031456,,"Complementarities of Training, Technology, and Credit in Smallholder Agriculture: Impact, Sustainability, and Policy for Scaling-up in Uganda",166716,0,0,0,0,0,
+aea-rct,AEARCTR-0004024,W4310031456,,Gender Transformative Programming to Improve Capabilities of Young Adolescents in Ethiopia: A Cluster Randomized Control Trial,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0004042,W4310031456,,"Discrimination in labor markets: Role of internal migration, college types, and college location",166716,0,0,0,0,0,
+aea-rct,AEARCTR-0006706,W4310031456,,Employing the unemployed of Marienthal: Evaluation of a guaranteed job program,166716,0,0,0,0,0,
+aea-rct,AEARCTR-0003520,W3157305927,,Information and vaccine uptake,70977,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0003536,W4387444348,,Beyond the basics: Improving post-primary content delivery through classroom technology,156050,0,0,0,0,0,
+aea-rct,AEARCTR-0003498,W4386426549,,Supporting Women's Livelihoods (SWL) in Zambia,129781,0,0,0,0,0,
+aea-rct,AEARCTR-0003518,W4388327384,,E-hailing and last mile connectivity in Sao Paulo.,125697,0,0,0,0,0,
+aea-rct,AEARCTR-0003556,W3180199742,,Stay connected: Encouraging water service payments in Nairobi’s urban slums,123302,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0003593,W7108205498,,Showing Life Opportunities: Increasing opportunity-driven entrepreneurship and STEM careers through online courses in schools.,64468,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0003593,W4413906004,,Showing Life Opportunities: Increasing opportunity-driven entrepreneurship and STEM careers through online courses in schools.,64468,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0003638,W4384282060,,Escaping Poverty: The Effects of Cognitive Behavioral Therapy on Intimate Partner Violence,113618,0,0,0,0,0,
+aea-rct,AEARCTR-0005866,W4384282060,,Credit to address seasonal poverty when migration income is lumpy,113618,0,0,0,0,0,
+aea-rct,AEARCTR-0003536,W3092769802,,Beyond the basics: Improving post-primary content delivery through classroom technology,128271,0,0,0,0,0,
+aea-rct,AEARCTR-0003670,W3139517079,,"Raising outcomes in primary education, a cluster randomised trial in rural Guinea Bissau",162956,0,0,0,0,0,
+aea-rct,AEARCTR-0003682,W7133198902,,The impact of a “carry-around” soft commitment device on savings and temptation spending: Evidence from a field experiment in Indian slums,27822,0,0,0,0,0,
+aea-rct,AEARCTR-0003565,W2913686346,,Perspekt,61263,0,0,0,0,0,
+aea-rct,AEARCTR-0003726,W4285281077,,Information and Students´ Preferences for Higher Education: Evidence from a Randomized Experiment in Colombia,86677,0,0,0,0,0,
+aea-rct,AEARCTR-0003726,W4386698518,,Information and Students´ Preferences for Higher Education: Evidence from a Randomized Experiment in Colombia,63645,0,0,0,0,0,
+aea-rct,AEARCTR-0003729,W3097508592,,Can Artificial Intelligence Improve Writing? Experimental Evidence on AWE-Based ed-techs,165540,0,0,0,0,0,
+aea-rct,AEARCTR-0003729,W3129780670,,Can Artificial Intelligence Improve Writing? Experimental Evidence on AWE-Based ed-techs,162781,0,0,0,0,0,
+aea-rct,AEARCTR-0003776,W3158452865,,Comparing cash transfers and other demand-side incentives for health screenings in Armenia,80009,0,0,0,0,0,
+aea-rct,AEARCTR-0003774,W3121445361,,"Health information on household air pollution, LPG uptake, and women's welfare in rural India",167053,0,0,0,0,0,
+aea-rct,AEARCTR-0003778,W2948677610,,"The Effects of Fuel-Efficient Cookstoves on Fuel Use, Particulate Matter, and Cooking Practices: Results from a Randomized Trial in Rural Uganda",82272,0,0,0,0,0,
+aea-rct,AEARCTR-0003780,W4308872442,,Mitigating the Rise of Child Overweight in Urban Vietnam: Evidence from an Information Intervention,102848,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0003786,W4213230598,,Nudging to Curb Online Cheating,67868,0,0,0,0,0,
+aea-rct,AEARCTR-0003821,W4297784242,,The Poor Tax: Effects of Redistributive Pressures in Côte d’Ivoire,161499,0,0,0,0,0,
+aea-rct,AEARCTR-0003820,W3174037038,,Learning: Retractions versus Novel Information,215546,0,0,0,0,0,
+aea-rct,AEARCTR-0006106,W3174037038,2021-05-09 00:00:00,Belief Movements under Fact Checking,215546,0,0,0,0,0,
+aea-rct,AEARCTR-0003823,W4229451780,,The Economics Consequences of Depression: Evidence from Goa,216248,0,0,0,0,0,
+aea-rct,AEARCTR-0003824,W2999027162,,"Information, Education and Social Networks",149786,0,0,0,0,0,
+aea-rct,AEARCTR-0003814,W4395015003,,Firm Response to Analysis of Bidding Data,74537,0,0,0,0,0,
+aea-rct,AEARCTR-0003853,W3048634352,,No Bubbles in the City. An Experiment with Professional Traders,69211,0,0,0,0,0,
+aea-rct,AEARCTR-0003849,W4411014645,,Purpose and Productivity: Evidence from a Cross-Country Field Experiment,120906,0,0,0,0,0,
+aea-rct,AEARCTR-0003868,W3095517260,,Experimental Evidence on the Impact of Discourses of Animal-Welfare NGOs,112176,0,0,0,0,0,
+aea-rct,AEARCTR-0003872,W4392958661,,Evaluation of India Grain Legume Cluster Development,67763,0,0,0,0,0,
+aea-rct,AEARCTR-0004405,W4392958661,,India Grain Legume Cluster Development: Experiment on Salience of Evaluation,67763,0,0,0,0,0,
+aea-rct,AEARCTR-0003923,W3102305474,,Perceptions of relative positions in Denmark,203128,0,0,0,0,0,
+aea-rct,AEARCTR-0003931,W3047042917,,"Cooperation culture and monetary incentives to cooperate: 
+An experiment in a company",385640,0,0,0,0,0,
+aea-rct,AEARCTR-0003939,W4226417438,,Salience of the energy-efficiency trade-off and purchase of energy efficient appliances,15981,0,0,0,0,0,
+aea-rct,AEARCTR-0003939,W3137456182,,Salience of the energy-efficiency trade-off and purchase of energy efficient appliances,62141,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0003941,W3049726165,,"The Difficulties of Financial Inclusion via Large Banks:
+Evidence from Mexico",317916,0,0,0,0,0,
+aea-rct,AEARCTR-0003988,W3199474226,2019-05-24 00:00:00,Race and Redistribution,130313,0,0,0,0,0,
+aea-rct,AEARCTR-0003940,W3198807574,,Two-period duopolies with forward markets,82845,0,0,0,0,0,
+aea-rct,AEARCTR-0003990,W3157715836,,Direct and Spillover Impacts of a Community-Level HIV/AIDS Program: Evidence from a Randomized Controlled Trial in Mozambique,195923,0,0,0,0,0,
+aea-rct,AEARCTR-0003995,W4400224401,,"Estimating Causal Intergenerational Impacts
+of Parent Human Capital Interventions in Kenya",149175,0,0,0,0,0,
+aea-rct,AEARCTR-0007225,W4400224401,,Cash Transfers and Parent-Child Interaction,149175,0,0,0,0,0,
+aea-rct,AEARCTR-0004003,W4287086293,2019-05-10 00:00:00,Digital Literacy and the Spread of Misinformation in Pakistan,133916,0,0,0,0,0,
+aea-rct,AEARCTR-0004017,W3157034600,,Virtual social networks and entrepreneurship in low-income countries: A pan-African RCT,162701,0,0,0,0,0,
+aea-rct,AEARCTR-0004018,W4417180500,,Nudging with reminders – the role of beliefs and emotions,97914,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0004054,W4403882343,,Food Without Fire: Environmental and Nutritional Impacts from a Solar Stove Field Experiment,89837,0,0,4,0,4,0.0
+aea-rct,AEARCTR-0004110,W4212795356,,Valuing the Time of the Self-Employed,140660,0,0,0,0,0,
+aea-rct,AEARCTR-0004026,W3162004022,,Confidence and Preferences over Rewards for Innovating: Field Experimental Evidence,69648,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004122,W3126883776,,Measurement and Survey Response,22909,0,0,0,0,0,
+aea-rct,AEARCTR-0004056,W4283777383,,Applying Behavioral Insights to Improve Tax Compliance in Papua New Guinea,88426,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004139,W4200276117,,Estimating the Effects of Digital Credit in Malawi,160720,0,0,0,0,0,
+aea-rct,AEARCTR-0004160,W4321366251,2019-05-06 00:00:00,The effect of legal representation on the the wellbeing of children involved with child protective services in Chile.,97054,0,0,0,0,0,
+aea-rct,AEARCTR-0004123,W3156138794,,The Effects of Default Choice on Student Loan Borrowing,95342,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004123,W3160232026,,The Effects of Default Choice on Student Loan Borrowing,95342,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004174,W3191755025,,Hawthorne Effect in Economic Games,105870,0,0,0,0,0,
+aea-rct,AEARCTR-0004217,W4416768877,2019-05-23 00:00:00,Asymmetric treatment in joint-liability loan contracts,37302,0,0,0,0,0,
+aea-rct,AEARCTR-0004174,W3158863265,,Hawthorne Effect in Economic Games,105870,0,0,0,0,0,
+aea-rct,AEARCTR-0004249,W3093383927,2019-05-29 00:00:00,The rise of China in the Pacific and its effect on attitudes towards aid,31835,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0005055,W3093383927,,China's effect on attitudes towards aid in New Zealand,31835,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0004253,W4299553473,2019-05-29 00:00:00,Learning in the Household,143541,0,0,0,0,0,
+aea-rct,AEARCTR-0004265,W4404770770,,A Randomized-Controlled Intervention and Evaluation of an Innovative School Health Education (ISHE) project for Primary Schools in Rural Bangladesh,84081,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004295,W3205995165,,Soft and hard commitment devices to increase HIV testing,164323,0,0,0,0,0,
+aea-rct,AEARCTR-0004281,W4286620804,,"Social Comparison, Employee Attrition and Productivity: Evidence from a Field Experiment at Workplace",104199,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004331,W4303413046,,A Study on Graphical Representation,227977,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004335,W4226112514,,Moral Balancing in Sustainable Behavior,149691,0,0,0,0,0,
+aea-rct,AEARCTR-0004295,W4388262510,,Soft and hard commitment devices to increase HIV testing,210530,0,0,0,0,0,
+aea-rct,AEARCTR-0004388,W4286683514,,Using Household Grants to Benchmark the Cost Effectiveness of a USAID Workforce Readiness Program,219519,0,0,0,0,0,
+aea-rct,AEARCTR-0004317,W4287771967,,The impact of voting rules on moral decisions: Free-riding or guilt sharing?,87281,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004414,W4387444325,,Evaluating the Impact of Reduced Availability of Criminal History on Ex-Offenders' Labor Market Outcomes,104225,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0004442,W3121760222,,Active Choice Framing and Intergenerational Education Benefits,58353,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004295,W3206453026,,Soft and hard commitment devices to increase HIV testing,164365,0,0,0,0,0,
+aea-rct,AEARCTR-0004455,W3194899675,,Attitudes toward Taxation: The Role of Luck and Merit,341666,0,0,0,0,0,
+aea-rct,AEARCTR-0004455,W4413182190,,Attitudes toward Taxation: The Role of Luck and Merit,76017,0,0,0,0,0,
+aea-rct,AEARCTR-0004465,W2950966466,,Evaluating a Patient-Centered Tool to Help Medicare Beneficiaries Choose Prescription Drug Plans (CHOICE),159547,0,0,0,0,0,
+aea-rct,AEARCTR-0004460,W3101717601,,BRAC Subsidized Credit Program among Farmers and Socio-economic Outcomes,87525,0,0,0,0,0,
+aea-rct,AEARCTR-0004496,W3115064918,,How parents choose schools: Evidence from the high-school admissions process in Romania,236468,0,0,0,0,0,
+aea-rct,AEARCTR-0004339,W4287558104,2020-05-25 00:00:00,The ``Fake News'' Effect: Experimentally Identifying Motivated Reasoning Using Trust in News,129058,0,0,0,0,0,
+aea-rct,AEARCTR-0004401,W4287558104,,Debiasing Motivated Reasoning Through Learning: Evidence from an Online Experiment,129058,0,0,0,0,0,
+aea-rct,AEARCTR-0004465,W3123723915,,Evaluating a Patient-Centered Tool to Help Medicare Beneficiaries Choose Prescription Drug Plans (CHOICE),159547,0,0,0,0,0,
+aea-rct,AEARCTR-0004508,W4310365283,,Paying Farmers Not to Burn: A Randomized Trial of Payments for Ecosystem Services in India,113359,0,0,0,0,0,
+aea-rct,AEARCTR-0004508,W4399385401,,Paying Farmers Not to Burn: A Randomized Trial of Payments for Ecosystem Services in India,44020,0,0,0,0,0,
+aea-rct,AEARCTR-0004516,W4220664417,,Forced Displacement and Mental Health,236558,0,0,0,0,0,
+aea-rct,AEARCTR-0004516,W4396851967,,Forced Displacement and Mental Health,197888,0,0,0,0,0,
+aea-rct,AEARCTR-0004530,W4297103706,,Land Rental Markets: Experimental Evidence from Kenya,247082,0,0,0,0,0,
+aea-rct,AEARCTR-0004532,W4248671562,,"TAX COLLECTION AND BUREAUCRAT PERFORMANCE:
+EXPERIMENTAL EVIDENCE FROM THE DRC",40041,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004583,W4226285884,,Climate Action as a Coordination Game: Evidence from the Fridays for Future Movement,101743,2,0,0,1,3,0.6666666666666666
+aea-rct,AEARCTR-0004583,W4205858765,,Climate Action as a Coordination Game: Evidence from the Fridays for Future Movement,101720,2,0,0,1,3,0.6666666666666666
+aea-rct,AEARCTR-0004593,W2623349464,,Tax Audits as Scarecrows,148499,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004593,W4288362915,,Tax Audits as Scarecrows,280966,0,0,0,0,0,
+aea-rct,AEARCTR-0004583,W4387451576,,Climate Action as a Coordination Game: Evidence from the Fridays for Future Movement,80352,0,0,0,0,0,
+aea-rct,AEARCTR-0004594,W4402917711,,How do the Poor Use Their Mobile Data?,142382,0,0,0,0,0,
+aea-rct,AEARCTR-0004604,W4200068036,,Increasing Personal Data Contributions: Field Experimental Evidence from an Online Education Platform,82860,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004617,W4401996807,,Are Microloans Too Small?,171249,0,0,0,0,0,
+aea-rct,AEARCTR-0004745,W4401996807,,Big Push for the Rural Economy,171249,0,0,0,0,0,
+aea-rct,AEARCTR-0004617,W3204638568,,Are Microloans Too Small?,169841,0,0,0,0,0,
+aea-rct,AEARCTR-0004745,W3204638568,,Big Push for the Rural Economy,169841,0,0,0,0,0,
+aea-rct,AEARCTR-0004650,W4312083498,,Reducing marine debris pollution by changing household behavior through children education,90607,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0004649,W3124916957,,Manipulation-Proof Machine Learning,101270,0,0,0,0,0,
+aea-rct,AEARCTR-0004648,W3160907743,,"The People's Water: A Randomized Control Trial of a Community-Driven Water, Sanitation, and Hygiene Program in the Democratic Republic of Congo",59411,0,0,3,0,3,0.0
+aea-rct,AEARCTR-0004675,W4417143799,,Raskin Welfare Reform: Transition to Electronic Distributions,110734,0,0,0,0,0,
+aea-rct,AEARCTR-0004675,W4417102836,,Raskin Welfare Reform: Transition to Electronic Distributions,632987,0,0,0,0,0,
+aea-rct,AEARCTR-0004690,W4391947710,,Group incentives and the demand for preventive care,106285,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004700,W4411885518,,"Impact of the Gram Varta programme on health, nutrition, and women’s empowerment in India",53526,0,0,0,0,0,
+aea-rct,AEARCTR-0004729,W4385143924,,The effect of sadness in the beauty contest: A laboratory experiment,70783,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004739,W3185370163,,Characterizing Firm-Level Discrimination,248491,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004675,W3142690080,,Raskin Welfare Reform: Transition to Electronic Distributions,110542,0,0,0,0,0,
+aea-rct,AEARCTR-0004704,W4402925320,,Improving child development with results of a nimble evaluation: The Mahay Mikolo program in rural Madagascar.,63226,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0004796,W3138212331,,Persuasion in Medicine: Experimental Evidence on Sender and Signal Effects,121569,0,0,0,0,0,
+aea-rct,AEARCTR-0004719,W4367319824,,Is School-Based Financial Education Effective?,59797,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0004745,W2949252151,,Big Push for the Rural Economy,150931,2,0,1,0,3,0.6666666666666666
+aea-rct,AEARCTR-0004802,W3095845112,,Making the Most of Limited Government Capacity,90298,0,0,0,0,0,
+aea-rct,AEARCTR-0007305,W3095845112,,"Using Divide-and-Conquer to Improve the Effectiveness of Tax
+Collection Under Limited Enforcement Capacity",90298,0,0,0,0,0,
+aea-rct,AEARCTR-0004869,W4393358997,,The Effect of Cash Transfers and Market Access on Households in Rural Liberia and Malawi,56916,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0004870,W2991946789,,"Evaluating the Impact of Social and Financial Education on Upper Primary School Children in Himachal Pradesh, India - A Cluster Randomized Trial",56382,0,0,0,0,0,
+aea-rct,AEARCTR-0004877,W4401260133,,A revealed preference study on intra-household resource allocation,101561,0,0,0,0,0,
+aea-rct,AEARCTR-0004878,W4210430462,,Understanding Mechanisms Underlying the Relationship between Witchcraft and Prosocial Behavior,197106,0,0,0,0,0,
+aea-rct,AEARCTR-0004878,W4210616892,,Understanding Mechanisms Underlying the Relationship between Witchcraft and Prosocial Behavior,309936,0,0,0,0,0,
+aea-rct,AEARCTR-0004885,W4205221642,,Estimating the Causal Effect of Matching on Fundraising Velocity,134783,0,0,0,0,0,
+aea-rct,AEARCTR-0004900,W4392523858,,The Cost of Gender Stereotypes,34688,0,0,0,0,0,
+aea-rct,AEARCTR-0004975,W3014122176,,"Public goods, location choice and the voting decisions of the urban poor in Delhi",122564,0,0,0,0,0,
+aea-rct,AEARCTR-0004963,W3211833147,,Loan Officer Incentives in Microfinance Institutions,150152,0,0,0,0,0,
+aea-rct,AEARCTR-0004977,W2998516735,,EFFECTS OF INTERVENTIONS TO RAISE VOLUNTARY ENROLLMENT IN A SOCIAL HEALTH INSURANCE SCHEME IN THE PHILIPPINES,100968,0,0,0,0,0,
+aea-rct,AEARCTR-0005023,W4387759075,,Nudging Debtors to Pay their Debt: A Randomized Control Trial,18104,0,0,0,0,0,
+aea-rct,AEARCTR-0005011,W4287188720,,Signals from On High and the Power of “Growth Mindset”: A Field Experiment in Workplace Diversity,137159,0,0,0,0,0,
+aea-rct,AEARCTR-0004983,W3155820565,,Consumers’ Willingness to Pay for a Climate Surcharge in Restaurants to Support a Carbon Emission Reduction Program,82446,0,0,0,0,0,
+aea-rct,AEARCTR-0005029,W4221151977,,Welfare Impacts of Micro-Loans in Nigeria,88310,0,0,0,0,0,
+aea-rct,AEARCTR-0005072,W3082350357,,Daft.ie-TCD Energy Cost Labeling Trial,74631,0,0,0,0,0,
+aea-rct,AEARCTR-0005137,W4387246973,,Street Police Patrols and Gender-Based Violence in Public Spaces: Experimental Evidence from Urban India,176890,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005142,W3165645411,,The Effect of Self-awareness on Dishonesty (Full study),94066,0,0,0,0,0,
+aea-rct,AEARCTR-0005955,W3165645411,,The Effect of Self-awareness on Dishonesty (Wave 2),94066,0,0,0,0,0,
+aea-rct,AEARCTR-0005023,W4241201271,,Nudging Debtors to Pay their Debt: A Randomized Control Trial,18104,0,0,0,0,0,
+aea-rct,AEARCTR-0005183,W4410897158,,Leadership and Organizational Structure in Trade Unions in Myanmar,197321,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005183,W4400265794,,Leadership and Organizational Structure in Trade Unions in Myanmar,132798,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005175,W4400356135,,Threshold public good games under uncertainty with different summation technologies,64335,0,0,0,0,0,
+aea-rct,AEARCTR-0005150,W3002818722,,Knowledge Heterogeneity: Experimental Evidence on Information Barriers to Oil Seed Adoption in Uganda,133426,0,0,0,0,0,
+aea-rct,AEARCTR-0005200,W4224231693,,Labor Demand for Workers with a Criminal Conviction,123456,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0005142,W4411970069,,The Effect of Self-awareness on Dishonesty (Full study),77802,0,0,0,0,0,
+aea-rct,AEARCTR-0005955,W4411970069,,The Effect of Self-awareness on Dishonesty (Wave 2),77802,0,0,0,0,0,
+aea-rct,AEARCTR-0005214,W4306816420,,"Fostering innovation: Experimental evidence on the
+effectiveness of behavioral interventions",58636,5,1,0,1,7,0.5714285714285714
+aea-rct,AEARCTR-0005189,W3210612446,,"Income, cognition, and decision-making among urban traders",93507,0,0,0,0,0,
+aea-rct,AEARCTR-0005231,W3128005619,,Follow-up: How Do People Trade Off Resources Between High and Low Ability Learners?,94921,0,0,0,0,0,
+aea-rct,AEARCTR-0005185,W3119265677,,The effect of Self-Control on Debt Taking,108892,0,0,0,0,0,
+aea-rct,AEARCTR-0005291,W3187796959,,Information provision and consumer behaviour: Does CO2 emission awareness make us more climate friendly?,102690,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0005292,W4286933573,,An Economic Experiment on Preferences for Redistribution,78887,0,0,0,0,0,
+aea-rct,AEARCTR-0005308,W3212762271,,Excuses and Social Image (Part 1: Expression of Stigmatized Views),136577,0,0,0,0,0,
+aea-rct,AEARCTR-0005462,W3212762271,,Excuses and Social Image (Part 2: Interpretation of Stigmatized Expression),136577,0,0,0,0,0,
+aea-rct,AEARCTR-0005316,W3216372961,,An Economic Experiment on Preferences for In-Group vs Out-Group Cooperation,122076,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005288,W2905912205,,Education for All? A Nationwide Audit Study of School Choice,111362,0,0,0,0,0,
+aea-rct,AEARCTR-0005333,W4390894078,,A Pilot Study to Increase Take-up of Overdose Reversal Drugs,97362,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005335,W4200465168,,Evaluating consumer demand for the online streaming of TV programs,174651,0,0,0,0,0,
+aea-rct,AEARCTR-0005203,W4400640418,,"Marginal rates of substitution, technology adoption, and welfare",103184,0,0,0,0,0,
+aea-rct,AEARCTR-0005348,W4410888797,,Using Information and Communication Technologies to Reduce Exposure to Air Pollution in Bogota,94488,0,0,0,0,0,
+aea-rct,AEARCTR-0005351,W3087969576,,Nudging Timely Wage Reporting: Field Experimental Evidence from the SSI Program,99725,0,0,0,0,0,
+aea-rct,AEARCTR-0005308,W3095155389,,Excuses and Social Image (Part 1: Expression of Stigmatized Views),136577,0,0,0,0,0,
+aea-rct,AEARCTR-0005462,W3095155389,,Excuses and Social Image (Part 2: Interpretation of Stigmatized Expression),136577,0,0,0,0,0,
+aea-rct,AEARCTR-0005368,W3109165156,,An Experiment on Information Avoidance with Respect to Intention,113643,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0005370,W3089936769,,Age Sets and Accountability,352700,0,0,0,0,0,
+aea-rct,AEARCTR-0005378,W4318174421,,FORWARD GUIDANCE AND HOUSEHOLD EXPECTATIONS,128286,0,0,0,0,0,
+aea-rct,AEARCTR-0005444,W4392787908,,"Early Childhood Development in the Slums of Cuttack, Odisha, India. A follow up",66422,0,0,0,0,0,
+aea-rct,AEARCTR-0005460,W4297294300,,Career goals and investments in education: Experimental evidence from Cambodia,144259,0,0,0,0,0,
+aea-rct,AEARCTR-0005460,W4294754969,,Career goals and investments in education: Experimental evidence from Cambodia,116870,0,0,0,0,0,
+aea-rct,AEARCTR-0005442,W4407817551,,Breaking the Negative Spiral of Disruptive School Behavior – Experimental Evidence about how an Exogenous Shock to Primary School Students’ School Behavior Affects their Achievement,37787,0,0,0,0,0,
+aea-rct,AEARCTR-0005471,W4389149679,,Effect of Blended Rational Emotive Occupational Health Coaching on Job-Stress among Teachers of Children with Autism,88804,0,0,0,0,0,
+aea-rct,AEARCTR-0005532,W4313560088,,Stress management among University Lecturers: Effects of Cognitive Behavioral Therapy with Yoga,76446,0,0,0,0,0,
+aea-rct,AEARCTR-0005538,W3135126094,,A (Free) Ticket to Ride: Experimental Evidence on the Effects of Means-Tested Public Transportation Subsidies,63324,0,0,0,0,0,
+aea-rct,AEARCTR-0005551,W4387026635,,"Women's Mobility in Riyadh, Saudi Arabia",160613,0,0,0,0,0,
+aea-rct,AEARCTR-0005460,W4280542686,,Career goals and investments in education: Experimental evidence from Cambodia,118807,0,0,0,0,0,
+aea-rct,AEARCTR-0005579,W3047941127,,How to increase preventative measures to stop the spread of communicable diseases?,98450,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005582,W3036079357,,Curbing the spread of COVID-19 through effective messaging,66685,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0005576,W3165573315,,Willingness to vaccinate against the coronavirus,78592,0,0,0,0,0,
+aea-rct,AEARCTR-0005595,W3139835638,2020-05-25 00:00:00,One-sided evidence and information acquisition,8531,0,0,0,0,0,
+aea-rct,AEARCTR-0005587,W3015558130,,Willigness to test for the coronavirus,50934,0,0,0,0,0,
+aea-rct,AEARCTR-0005399,W3022514285,,"Is there a link between wealth inequality and deception? – 
+An experimental analysis of different subject pools",103013,0,0,0,0,0,
+aea-rct,AEARCTR-0005601,W4392295937,,Citizen Participation and Government Accountability: Experimental Evidence from Environmental Complaints in China,121456,0,0,0,0,0,
+aea-rct,AEARCTR-0005611,W3031835884,,Effects of COVID-19 Information Cues on Social Distancing,58540,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0005566,W7113133028,,The Welfare Effects of Woodwork Effects,478158,0,0,0,0,0,
+aea-rct,AEARCTR-0005612,W3042086603,,Encouraging Social Distancing,40238,0,0,0,0,0,
+aea-rct,AEARCTR-0005609,W3139886749,,"Civil Liberties, Economic Slowdown, and Public Health during the time of Pandemic: A Cross-Country Randomized Trial",114156,0,0,0,0,0,
+aea-rct,AEARCTR-0005609,W3093319005,,"Civil Liberties, Economic Slowdown, and Public Health during the time of Pandemic: A Cross-Country Randomized Trial",114156,0,0,0,0,0,
+aea-rct,AEARCTR-0005648,W4229077607,,Social preferences during the COVID-19 pandemic: Health vs Wealth trade-off.,43074,0,0,0,0,0,
+aea-rct,AEARCTR-0005644,W3164343127,,Social distancing and leisure activities after COVID-19,133510,0,0,0,0,0,
+aea-rct,AEARCTR-0005632,W4205267388,,Polarization and Public Health: Partisan Differences in Social Distancing during COVID-19,112234,0,0,0,0,0,
+aea-rct,AEARCTR-0005724,W4394818789,,Outreach to Domestic Abuse Victims during Quarantine,73669,0,0,0,0,0,
+aea-rct,AEARCTR-0005724,W4310985559,,Outreach to Domestic Abuse Victims during Quarantine,60795,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0005772,W4206154817,,The Voice of the Emperor and Personalized Messages during the COVID-19 Pandemic,47875,0,0,0,0,0,
+aea-rct,AEARCTR-0005737,W3049580858,,Social recognition in a click for charity online experiment,236852,0,0,0,0,0,
+aea-rct,AEARCTR-0005707,W4387759062,,Testing the impact of information and quality ratings on SME use of professional business services,57724,0,0,0,0,0,
+aea-rct,AEARCTR-0005712,W3207317320,,"A Dynamic Investigation of Stereotypes, Belief Updating, and Behavior",159029,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0005776,W7154790215,,Measuring the impact of psychological therapy – an experimental approach,97379,0,0,0,0,0,
+aea-rct,AEARCTR-0005806,W4238575264,2020-05-05 00:00:00,ESG and Corporate Bailouts,7174,0,0,0,0,0,
+aea-rct,AEARCTR-0005777,W4385982940,,What Do Workers Want From (Private) Government? Experimental Evidence from the United States,86719,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W4385505724,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",10360,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W4384520232,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",10360,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W4384305533,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",10360,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W4384305532,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",10360,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W3179618906,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",130670,0,0,0,0,0,
+aea-rct,AEARCTR-0005806,W4230856863,2020-05-05 00:00:00,ESG and Corporate Bailouts,7174,0,0,0,0,0,
+aea-rct,AEARCTR-0005850,W3131147312,2020-05-13 00:00:00,Motivated beliefs and information selection during a pandemic,177413,0,0,0,0,0,
+aea-rct,AEARCTR-0005876,W4312091475,2020-05-20 00:00:00,"Young Adult Compliance with Covid19 Mitigation Policies in Bogotá, Colombia",79967,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0005929,W3083982327,2020-05-26 00:00:00,The Black-White Recognition Gap in Award Nominations,97302,0,0,0,0,0,
+aea-rct,AEARCTR-0005933,W4405624795,,Gender gaps in earnings and economic empowerment: Experimental evidence from 4 countries,71573,0,0,0,0,0,
+aea-rct,AEARCTR-0005933,W4205893350,,Gender gaps in earnings and economic empowerment: Experimental evidence from 4 countries,71573,0,0,0,0,0,
+aea-rct,AEARCTR-0005862,W4385502680,2020-05-26 00:00:00,"Combatting COVID-19: Measuring and Changing Beliefs, Knowledge and Behaviors",10360,0,0,0,0,0,
+aea-rct,AEARCTR-0005941,W4386914525,2020-05-29 00:00:00,Resilience to economic shocks through continued electricity access in Kenya,73229,0,0,0,0,0,
+aea-rct,AEARCTR-0005939,W4412225842,,Education Quality in Daycare,340725,0,0,0,0,0,
+aea-rct,AEARCTR-0005941,W3185486232,2020-05-29 00:00:00,Resilience to economic shocks through continued electricity access in Kenya,70122,0,0,0,0,0,
+aea-rct,AEARCTR-0005946,W4400649382,,The Influence of Stress and Failure on Economic Decision Making: An Online Experiment,55309,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0005948,W3167278650,,A Brief Telecounselling Intervention During COVID-19 for Women in Rural Bangladesh,113266,0,0,0,0,0,
+aea-rct,AEARCTR-0005949,W3124705876,,Physical Activity and Mental Health during Covid-19,129122,0,0,0,0,0,
+aea-rct,AEARCTR-0005946,W4388480557,,The Influence of Stress and Failure on Economic Decision Making: An Online Experiment,119903,0,0,0,0,0,
+aea-rct,AEARCTR-0005949,W4287694951,,Physical Activity and Mental Health during Covid-19,130822,0,0,0,0,0,
+aea-rct,AEARCTR-0005987,W2788376707,,Pre-analysis plan for additional long run results for “Does Integration Change Gender Attitudes?”,120726,1,1,0,0,2,0.0
+aea-rct,AEARCTR-0005987,W4298443149,,Pre-analysis plan for additional long run results for “Does Integration Change Gender Attitudes?”,120726,1,1,0,0,2,0.0
+aea-rct,AEARCTR-0006003,W7117459243,,Mobilisation for Skill Training: Experimental Evidence from Bihar,82355,0,0,0,0,0,
+aea-rct,AEARCTR-0005977,W4319997202,,Water Treatment and Child Survival: A Meta-Analysis,185109,0,0,1,1,2,0.0
+aea-rct,AEARCTR-0005985,W4206278878,,Attention and Salience in Preference Reversals,74544,3,0,0,0,3,1.0
+aea-rct,AEARCTR-0005988,W4206278878,,Salience and Preference Reversals (Online Study),74544,3,0,0,0,3,1.0
+aea-rct,AEARCTR-0006044,W3109644532,,Stemming Learning Loss During the Pandemic: A Rapid Randomized Trial of a Low-Tech Interventions In Botswana,65961,0,0,0,0,0,
+aea-rct,AEARCTR-0006044,W4282594162,,Stemming Learning Loss During the Pandemic: A Rapid Randomized Trial of a Low-Tech Interventions In Botswana,88589,0,0,0,0,0,
+aea-rct,AEARCTR-0006089,W3200407228,,"The impact of i-PUSH on maternal and child health outcomes, health care utilization and financial protection: a cluster randomised controlled trial based on Financial and Health Diaries data",58956,0,0,0,0,0,
+aea-rct,AEARCTR-0006089,W4384277106,,"The impact of i-PUSH on maternal and child health outcomes, health care utilization and financial protection: a cluster randomised controlled trial based on Financial and Health Diaries data",76928,0,0,0,0,0,
+aea-rct,AEARCTR-0006037,W7133012863,,The Antecedents to CEO Political Stances,323509,0,0,0,0,0,
+aea-rct,AEARCTR-0006044,W3142175416,,Stemming Learning Loss During the Pandemic: A Rapid Randomized Trial of a Low-Tech Interventions In Botswana,66482,0,0,0,0,0,
+aea-rct,AEARCTR-0006039,W4380563761,,VC in China,129932,0,0,0,0,0,
+aea-rct,AEARCTR-0006098,W4399105855,,"Targeting men, women or both? Changing outcomes for adolescent girls",162217,0,0,0,0,0,
+aea-rct,AEARCTR-0006089,W4415972280,,"The impact of i-PUSH on maternal and child health outcomes, health care utilization and financial protection: a cluster randomised controlled trial based on Financial and Health Diaries data",65878,0,0,0,0,0,
+aea-rct,AEARCTR-0006101,W4402121071,,Measuring Algorithmic Bias in Online Job Recommendation Systems,232351,0,0,0,0,0,
+aea-rct,AEARCTR-0006104,W4386426557,,Communication During a Pandemic,114734,0,0,0,0,0,
+aea-rct,AEARCTR-0006100,W4324346011,,"LGBTQ+ individuals, social preferences, and cooperation",125545,0,0,0,0,0,
+aea-rct,AEARCTR-0006133,W3112815780,,Heard immunity: effective messaging for a future COVID-19 vaccine,48896,0,0,0,0,0,
+aea-rct,AEARCTR-0006142,W3123880900,,"Demand for ""Safe Spaces"": Avoiding Harassment and Stigma",152747,0,0,0,0,0,
+aea-rct,AEARCTR-0006174,W3203877824,,Subjective Probability and Prizes,164448,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0006133,W4235835322,,Heard immunity: effective messaging for a future COVID-19 vaccine,48896,0,0,0,0,0,
+aea-rct,AEARCTR-0006189,W4206564661,,Gay Attitudes in the Developing World,95042,0,0,0,0,0,
+aea-rct,AEARCTR-0006264,W3146128295,,Autonomy and Specificity in Agricultural Technology Adoption: Evidence from Mexico,209523,0,0,0,0,0,
+aea-rct,AEARCTR-0006264,W3187805406,,Autonomy and Specificity in Agricultural Technology Adoption: Evidence from Mexico,209523,0,0,0,0,0,
+aea-rct,AEARCTR-0006264,W3049251208,,Autonomy and Specificity in Agricultural Technology Adoption: Evidence from Mexico,209523,0,0,0,0,0,
+aea-rct,AEARCTR-0006190,W4246693804,,How Does It Feel to Be in Refugees’ Shoes? Prejudice Impacts of a Role-Play Online Experiment,119798,0,0,0,0,0,
+aea-rct,AEARCTR-0006275,W4387548962,,The Role of Mobile Banking for Small and Microenterprises amid the COVID-19 Crisis in Ghana,82818,0,0,0,0,0,
+aea-rct,AEARCTR-0006304,W3132604253,,Cost-effective public good provision under consequential uncertainty,79698,0,0,0,0,0,
+aea-rct,AEARCTR-0006322,W4404709016,,Neuroeconomics for development: Eye-tracking to understand migrant remittances,121277,0,0,0,0,0,
+aea-rct,AEARCTR-0006271,W4390779591,,"Unconditional cash transfers in Kiryandongo refugee settlement, Uganda",172330,0,0,0,0,0,
+aea-rct,AEARCTR-0006295,W3192423457,,"Female Empowerment, Bank Savings Product Design, and Agricultural Development in Ethiopia",150627,0,0,0,0,0,
+aea-rct,AEARCTR-0006361,W4387043927,,Demand and supply factors constraining the emergence and sustainability of an efficient seed system - three experiments in Uganda,134573,0,0,0,0,0,
+aea-rct,AEARCTR-0006363,W4403114066,,Traditional and distance training programs to develop female community animal health workers in Nepal,87668,0,0,0,0,0,
+aea-rct,AEARCTR-0006363,W4399527574,,Traditional and distance training programs to develop female community animal health workers in Nepal,87668,0,0,0,0,0,
+aea-rct,AEARCTR-0006361,W4389662680,,Demand and supply factors constraining the emergence and sustainability of an efficient seed system - three experiments in Uganda,119095,0,0,0,0,0,
+aea-rct,AEARCTR-0006363,W4399527556,,Traditional and distance training programs to develop female community animal health workers in Nepal,87668,0,0,0,0,0,
+aea-rct,AEARCTR-0006376,W4367315577,,Mortgage and Debt Illusion,105090,0,0,0,0,0,
+aea-rct,AEARCTR-0006395,W3193506395,,Educational inequality and parental involvement during the COVID-19 pandemic: Randomised controlled experiment of a telementoring program in rural Bangladesh,91009,0,0,0,0,0,
+aea-rct,AEARCTR-0006390,W4404518833,,Santa Clara Public Defender Pre-Arraignment Representation &amp; Review Team (PARR) Pilot,64839,0,0,0,0,0,
+aea-rct,AEARCTR-0006395,W4391055270,,Educational inequality and parental involvement during the COVID-19 pandemic: Randomised controlled experiment of a telementoring program in rural Bangladesh,138066,0,0,0,0,0,
+aea-rct,AEARCTR-0006425,W4285063850,,Average Inflation Targeting,149348,0,0,0,0,0,
+aea-rct,AEARCTR-0006460,W2996078225,,Your Place in the World - The Demand for National and Global Redistribution,121737,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006460,W3160490483,,Your Place in the World - The Demand for National and Global Redistribution,121737,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006470,W4402665396,,"Understanding the Impact of Customer Feedback: 
+Evidence from a Field Experiment with Entrepreneurs in Rwanda",147776,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006470,W4385061617,,"Understanding the Impact of Customer Feedback: 
+Evidence from a Field Experiment with Entrepreneurs in Rwanda",147776,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006519,W3147772625,,By chance or by choice: Biased attribution of others' outcomes (Online Experiments),92163,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006523,W4401213639,,Family Intervention for Empowerment through Reading and Education (FIERCE),50410,0,0,0,0,0,
+aea-rct,AEARCTR-0006523,W4390916564,,Family Intervention for Empowerment through Reading and Education (FIERCE),51510,0,0,0,0,0,
+aea-rct,AEARCTR-0006552,W4382051370,,Is it the Message or the Messenger? Examining Bias in Immigration Beliefs,198010,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0006558,W4389844057,,The Labor Productivity Cost of Worrying About an Epidemic,182592,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0006558,W4389844018,,The Labor Productivity Cost of Worrying About an Epidemic,182592,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0006560,W3113334345,,"Race, Ethnicity and Gender Identity Discrimination in Access to Mental Health Care",94285,0,0,0,0,0,
+aea-rct,AEARCTR-0006565,W3207514727,,The Public Engagement of Academics – Experimental Evidence on the Attitudes of Professors,85299,0,0,0,0,0,
+aea-rct,AEARCTR-0006560,W4387194780,,"Race, Ethnicity and Gender Identity Discrimination in Access to Mental Health Care",135895,0,0,0,0,0,
+aea-rct,AEARCTR-0006564,W3139401108,,"COVID-19, fake news and religious tensions: experimental evidence from India",149106,0,0,0,0,0,
+aea-rct,AEARCTR-0006582,W4390748519,,Community-based Governance and Monitoring: A Randomized Field Experiment in Ethiopia,87290,0,0,0,0,0,
+aea-rct,AEARCTR-0006569,W4366816101,,Direct and Spillover Effects of a Paperless Billing Randomized Communication Campaign,149661,0,0,0,0,0,
+aea-rct,AEARCTR-0006560,W4380359136,,"Race, Ethnicity and Gender Identity Discrimination in Access to Mental Health Care",25347,0,0,0,0,0,
+aea-rct,AEARCTR-0006569,W4406973289,,Direct and Spillover Effects of a Paperless Billing Randomized Communication Campaign,169476,0,0,0,0,0,
+aea-rct,AEARCTR-0006579,W4396718609,,Training Entrepreneurs to Act like Scientists: A Field Experiment with Start-ups in Turin,136791,0,0,0,0,0,
+aea-rct,AEARCTR-0006613,W4287339466,,Effects of One-to-One Mentoring on Disadvantaged Adolescents – Evidence from a Field Experiment,297258,0,0,0,0,0,
+aea-rct,AEARCTR-0006582,W4388878659,,Community-based Governance and Monitoring: A Randomized Field Experiment in Ethiopia,92082,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0006664,W3123211482,,Political Preferences and Expected Economic Outcomes,111968,0,0,0,0,0,
+aea-rct,AEARCTR-0006692,W4313527992,,The impact of descriptive social norms on parental leave take-up among fathers,66963,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0006838,W4313527992,,The Impact of Descriptive Social Norms on Parental Leave Take-up Among Mothers,66963,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0006706,W4366989468,,Employing the unemployed of Marienthal: Evaluation of a guaranteed job program,130252,0,0,0,0,0,
+aea-rct,AEARCTR-0006736,W4280621489,,The Long Run Effects of a Program Aimed At Reducing Crime and Violence: Experimental Evidence from Cognitive Behavioral Therapy in Liberia,114283,0,0,0,0,0,
+aea-rct,AEARCTR-0006747,W4388647974,,The Effects of Information on Consumer Surplus in Resource Consumption,118439,0,0,0,0,0,
+aea-rct,AEARCTR-0006664,W3097327684,,Political Preferences and Expected Economic Outcomes,111968,0,0,0,0,0,
+aea-rct,AEARCTR-0006750,W4404907766,,The causal effects of sustained unconditional cash transfers: Experimental evidence from two U.S. states,146120,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0006755,W7154725320,,Local food in times of crisis: the impact of Covid-19,82522,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0006800,W4287061431,,Long-Term Double Fortiﬁed Salt Usage for Child Health in Rural Bihar,58432,0,0,0,0,0,
+aea-rct,AEARCTR-0006750,W4412535923,,The causal effects of sustained unconditional cash transfers: Experimental evidence from two U.S. states,246135,0,0,0,0,0,
+aea-rct,AEARCTR-0006804,W4413766951,,"Understanding, Attitudes and Behaviour: Old-age Security in Germany",104323,0,0,0,0,0,
+aea-rct,AEARCTR-0006819,W4245399444,,"Biased Beliefs about Immigration, Economic Concerns, and Information Provision",19919,0,0,0,0,0,
+aea-rct,AEARCTR-0006819,W4200109675,,"Biased Beliefs about Immigration, Economic Concerns, and Information Provision",19919,0,0,0,0,0,
+aea-rct,AEARCTR-0006821,W3196277730,,COVID-19 Thanksgiving Messaging at Scale,62691,1,0,1,0,2,0.5
+aea-rct,AEARCTR-0006821,W3176758615,,COVID-19 Thanksgiving Messaging at Scale,40485,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0006837,W4391328919,,Digital Information Provision and Farmer Behavior: Lessons from Six Experiments in East Africa,277002,0,0,0,0,0,
+aea-rct,AEARCTR-0006916,W3197060860,,COMAPRISON OF INTRA OPERATIVEHEMORRHAGE BY BLUNT AND SHARP EXPANSION OF UTERINE INCISION AT CESAREAN SECTION,23741,0,0,0,0,0,
+aea-rct,AEARCTR-0006969,W3161958558,,Zooming to Class?: Evidence from a Randomized Control Trial on the Effects of Online Learning on College Student Academic Achievement,77744,0,0,0,0,0,
+aea-rct,AEARCTR-0007000,W4237895772,,Using Online and Text Message Coaching to Improve Student Outcomes During the COVID-19 Pandemic,38482,0,0,0,0,0,
+aea-rct,AEARCTR-0006999,W3163031666,,Efficiency and Equity Impacts of Energy Subsidies,195577,0,0,0,0,0,
+aea-rct,AEARCTR-0007000,W4252925205,,Using Online and Text Message Coaching to Improve Student Outcomes During the COVID-19 Pandemic,38482,0,0,0,0,0,
+aea-rct,AEARCTR-0007007,W4205200009,,Political Endorsements and Trust in Science during the COVID-19 Pandemic,42786,0,0,0,0,0,
+aea-rct,AEARCTR-0007010,W4319863547,,Government employee and beneficiary preferences about redistribution,56006,0,0,0,0,0,
+aea-rct,AEARCTR-0006750,W4400871359,,The causal effects of sustained unconditional cash transfers: Experimental evidence from two U.S. states,338571,0,0,0,0,0,
+aea-rct,AEARCTR-0006790,W4377098251,,The Effect of  Citizenship on Financial Outcomes,182686,0,0,0,0,0,
+aea-rct,AEARCTR-0007148,W4377098251,,The Effect of Access to Citizenship on Immigrant Integration and Health,182686,0,0,0,0,0,
+aea-rct,AEARCTR-0007119,W7125677151,,ChinaREACH,19174,0,0,0,0,0,
+aea-rct,AEARCTR-0007071,W3128730853,,Tax Filing and Take-Up: Experimental Evidence on Tax Preparation Outreach and EITC Participation,53368,1,0,0,1,2,0.5
+aea-rct,AEARCTR-0007119,W3149244556,,ChinaREACH,72793,0,0,0,0,0,
+aea-rct,AEARCTR-0007119,W3034586909,,ChinaREACH,72793,0,0,0,0,0,
+aea-rct,AEARCTR-0007138,W4360995011,,The effectiveness of online tutoring in secondary school: Evidence from a randomized controlled trial,136710,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0007138,W4392432662,,The effectiveness of online tutoring in secondary school: Evidence from a randomized controlled trial,136710,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0007018,W4385219221,,Simplifying police bail notices to increase court attendance,53671,0,0,0,0,0,
+aea-rct,AEARCTR-0007119,W7129015255,,ChinaREACH,103646,0,0,0,0,0,
+aea-rct,AEARCTR-0007238,W4412601595,,Contact in the Workplace and Social Cohesion: Experimental Evidence from Uganda,96345,0,0,0,0,0,
+aea-rct,AEARCTR-0007147,W4365442629,,Self-control and working from home,61970,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0007257,W4402643196,,Gender Differences in Negotiation Behavior and the Role of Information,353676,0,0,0,0,0,
+aea-rct,AEARCTR-0007237,W4392163447,,Can nudges encourage people to download the COVID-19 contact tracing apps?,79275,0,0,0,0,0,
+aea-rct,AEARCTR-0007161,W4377229977,,Promoting Infant-Directed Speech in Northern Ghana,122885,0,0,0,0,0,
+aea-rct,AEARCTR-0007298,W4409386392,,Increasing mobile banking use among rural populations in Ghana,126826,0,0,0,0,0,
+aea-rct,AEARCTR-0007300,W4285807277,,Public Acceptability of Climate Change Mitigation Policies,453378,0,0,0,0,0,
+aea-rct,AEARCTR-0007285,W4226359642,,Do saliency of extreme actions to secure a COVID-19 vaccine increase demand for the vaccine?,31260,0,0,0,0,0,
+aea-rct,AEARCTR-0007656,W4226359642,2021-05-10 00:00:00,The public's opinions on the effect on COVID-19 vaccine intentions from information about people's extreme actions to get vaccinated,31260,0,0,0,0,0,
+aea-rct,AEARCTR-0007319,W4413029877,,Social Ties and Gender Differences in Preferences for Competition,94444,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0007396,W4281737302,,Effects of information on vaccination intentions and decisions,74329,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0007269,W4285294389,,Advisors' resources and impact of advice,75750,0,0,0,0,0,
+aea-rct,AEARCTR-0007372,W4407100887,2021-05-26 00:00:00,The effect of regulatory complexity on individual voluntary climate action behavior: A representative online field experiment in Germany,41008,0,0,0,0,0,
+aea-rct,AEARCTR-0007461,W4372272926,,The microfinance disappointment: an explanation based on risk aversion,98752,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0007478,W4285011634,,Can targeted messages reduce COVID-19 vaccination hesitancy? A randomized trial,71027,0,1,1,1,3,-0.3333333333333333
+aea-rct,AEARCTR-0007567,W7134104385,,Role Model Mentoring and Children's Aspirations,326658,0,0,0,0,0,
+aea-rct,AEARCTR-0007564,W4392787866,,Sharing with Friends: Job Information and Social Networks,95384,0,0,0,0,0,
+aea-rct,AEARCTR-0007581,W4229800930,,Optimal Targeting in Fundraising: A Causal Machine-Learning Approach,136982,0,0,0,0,0,
+aea-rct,AEARCTR-0007581,W3202102174,,Optimal Targeting in Fundraising: A Causal Machine-Learning Approach,136982,0,0,0,0,0,
+aea-rct,AEARCTR-0007548,W4406170137,,Fostering Non-Cognitive Skills in Active Labor Market Programs,116834,0,0,0,0,0,
+aea-rct,AEARCTR-0007577,W4390643977,,Self-serving redistributive preferences among natives and immigrants in the UK,108301,0,0,0,0,0,
+aea-rct,AEARCTR-0007621,W4405172946,2021-05-21 00:00:00,"Effects of an Unconditional Cash Transfer on the Economic and Psychological Well-being of Low-Income Households in Compton, CA",171661,0,0,3,0,3,0.0
+aea-rct,AEARCTR-0007581,W3166396702,,Optimal Targeting in Fundraising: A Causal Machine-Learning Approach,136982,0,0,0,0,0,
+aea-rct,AEARCTR-0007621,W7161057842,2021-05-21 00:00:00,"Effects of an Unconditional Cash Transfer on the Economic and Psychological Well-being of Low-Income Households in Compton, CA",116495,0,0,0,0,0,
+aea-rct,AEARCTR-0007684,W4415591404,,Public Goods Provision and Government Size,86173,0,0,0,0,0,
+aea-rct,AEARCTR-0007693,W4403782854,,Forest conservation on a budget: Redesigning payments for ecosystem services in Mexico to increase cost-effectiveness,56427,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0007738,W4387026604,2021-05-27 00:00:00,The Effects of Cash Transfers on Social Preferences,173177,0,0,0,0,0,
+aea-rct,AEARCTR-0007714,W4391116943,,"Ends versus Means: Kantians, Utilitarians and Moral Decisions",184040,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0007693,W4400640408,,Forest conservation on a budget: Redesigning payments for ecosystem services in Mexico to increase cost-effectiveness,53824,2,0,1,0,3,0.6666666666666666
+aea-rct,AEARCTR-0007839,W4406774269,,Losses make you think,81433,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0007836,W4391836916,,Theory of Mind in Learning to Forecast Experiments,86418,1,0,1,0,2,0.5
+aea-rct,AEARCTR-0007666,W4389819674,2021-05-12 00:00:00,Job Characteristics and Attraction to Public Sector Employment: The Moderating Effects of Public Service Motivation and Self-Efficacy,79035,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0007947,W4394872374,,Exploring the validity of a new version of the ‘Inclusion of the Other in the Self’ (IOS) task.,42965,0,0,0,0,0,
+aea-rct,AEARCTR-0007980,W3204672404,,The effectiveness of personalised versus generic information in changing behavior: Evidence from an indoor air quality experiment,103055,0,0,0,0,0,
+aea-rct,AEARCTR-0007701,W4409769151,,Vouchers to increase the affordability of fruits and vegetables in Nigeria and Vietnam,76328,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008161,W4408746791,,ShambaChat: an SMS platform for farmer-to-farmer extension,147700,0,0,0,0,0,
+aea-rct,AEARCTR-0007947,W4387695253,,Exploring the validity of a new version of the ‘Inclusion of the Other in the Self’ (IOS) task.,42612,0,0,0,0,0,
+aea-rct,AEARCTR-0008183,W3201316458,,Measuring the Welfare Cost of Asymmetric Information in Consumer Credit Markets,142927,0,0,0,0,0,
+aea-rct,AEARCTR-0008216,W4280652368,,Vaccination as personal public-good provision,75898,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008266,W4380361507,,Promoting non-violent parenting through a virtual parenting program in Jamaica,120446,0,0,0,0,0,
+aea-rct,AEARCTR-0007980,W4405212817,,The effectiveness of personalised versus generic information in changing behavior: Evidence from an indoor air quality experiment,105528,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0008216,W4224280683,,Vaccination as personal public-good provision,89745,0,0,0,0,0,
+aea-rct,AEARCTR-0008272,W4414682320,,Self-selective Belief Updating: A Survey Experiment on COVID-19 Vaccine Information,112264,0,0,0,0,0,
+aea-rct,AEARCTR-0008292,W4414715076,,The Effects of SME Digital Training and Loan Access on Business Practices and Growth,104410,0,0,0,0,0,
+aea-rct,AEARCTR-0008286,W4414529214,,Co-producing environmental conservation and social equity: Is conditionality in Payments for Ecosystem Services a necessity or impediment?,86350,4,2,1,0,7,0.2857142857142857
+aea-rct,AEARCTR-0008361,W4404709001,,Gender-based Violence and School Achievement,123681,0,0,0,0,0,
+aea-rct,AEARCTR-0008317,W4393549109,,(Un)bounded rationality of inequality recognition: Perception through the use of the stratification index and percentiles,48916,0,0,0,0,0,
+aea-rct,AEARCTR-0008427,W4385521254,,Do Expectations About Government Benefits Affect Human Capital Investment?,146239,0,0,0,0,0,
+aea-rct,AEARCTR-0008449,W7112974386,,Impact of a Nurse Mentorship and Digital Health Package Intervention for Maternal and Newborn Health in Kenya: A Cluster Randomized Controlled Trial,236697,0,0,0,0,0,
+aea-rct,AEARCTR-0008556,W4312197074,,Risk Management and Effort Fungibility Experiment,65337,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008507,W4321075981,,Voters’ preferences for a meat tax: Evidence from a referendum choice experiment,96659,0,0,0,0,0,
+aea-rct,AEARCTR-0008592,W4387111606,,The ECB's 2021 Monetary Policy Reform in the Eyes of the German Population,65646,0,0,0,0,0,
+aea-rct,AEARCTR-0008331,W4401504604,,"Citizen and Politician Surveys on Corruption in Italy, Brazil, Colombia and Pakistan",117385,0,1,0,0,1,-1.0
+aea-rct,AEARCTR-0008670,W4200355308,,"Randomization for Causality, Ethnography for Mechanisms: Illiquid Savings for Liquor in an Autarkic Society",118655,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008708,W4378879782,,"Neighborhoods, Perceptions, and Preferences for Redistribution",160591,0,0,0,0,0,
+aea-rct,AEARCTR-0008711,W4308381339,,Increasing the Efficacy &amp; Diffusion of Covid-19 Messaging for Vaccination,72045,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0008902,W4308381339,,Increasing the Efficacy &amp; Diffusion of Covid-19 Messaging for Vaccination: Evidence from France,72045,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0008739,W4389087080,,Defaults in Education,112598,0,0,0,0,0,
+aea-rct,AEARCTR-0008601,W4391147468,,Promoting Vaccination Take-up at the Last Mile: Evidence from a Randomized Controlled Trial in Rural Indonesia,105553,0,0,2,1,3,0.0
+aea-rct,AEARCTR-0008726,W4412193252,,Building trust through an SMS intervention to encourage attendance to early childhood services in Colombia,89083,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0008672,W4387718117,,"Higher program take-up? The role of awareness, bottlenecks, and trust",100555,0,0,0,0,0,
+aea-rct,AEARCTR-0008764,W4205434771,,Moral preferences of Investors,70642,0,0,0,0,0,
+aea-rct,AEARCTR-0008768,W4327924014,,Pivotal or Popular: The effects of social information and feeling pivotal on civic actions,61346,0,0,0,0,0,
+aea-rct,AEARCTR-0008775,W4367595586,,Ghana COVID-19 Vaccinations and Financial Incentives,121153,0,0,0,0,0,
+aea-rct,AEARCTR-0008775,W4396237795,,Ghana COVID-19 Vaccinations and Financial Incentives,8230,0,0,0,0,0,
+aea-rct,AEARCTR-0008775,W4396534500,,Ghana COVID-19 Vaccinations and Financial Incentives,8230,0,0,0,0,0,
+aea-rct,AEARCTR-0008790,W4400497462,,Text Message Mobilization of Young Voters,94233,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008790,W7137447014,,Text Message Mobilization of Young Voters,75233,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0008797,W4402927944,,Quality upgrading in the street food market: are better infrastructure and training sufficient?,166933,0,0,0,0,0,
+aea-rct,AEARCTR-0008797,W4414834191,,Quality upgrading in the street food market: are better infrastructure and training sufficient?,166933,0,0,0,0,0,
+aea-rct,AEARCTR-0008820,W4296309243,,Attitudes towards LGBT individuals and discrimination,97610,0,0,0,0,0,
+aea-rct,AEARCTR-0008822,W4386831064,,"COVID Arm: A Random Shock to Trust in Science, Medicine, and Authorities",61913,0,0,0,0,0,
+aea-rct,AEARCTR-0008846,W4392787849,,The value of forecasts: Experimental evidence from developing-country agriculture,277665,0,0,0,0,0,
+aea-rct,AEARCTR-0008904,W4405082838,,Information avoidance in moral decisions: an experiment on meat consumption,69250,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0008904,W7124250946,,Information avoidance in moral decisions: an experiment on meat consumption,377986,0,0,0,0,0,
+aea-rct,AEARCTR-0010214,W7124250946,,The Effect of Motivated Beliefs on the Demand for Information About Meat,377986,0,0,0,0,0,
+aea-rct,AEARCTR-0008709,W4311666202,,Visual imagery skills and risk attitude,39316,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0008906,W4402348940,,"Incentives, economic preferences and vaccination uptake",195231,0,0,0,0,0,
+aea-rct,AEARCTR-0009012,W4379519338,,Rental Market Discrimination Against Gay and Transgender People in Latin America: A Correspondence Study,124821,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0009052,W4283820805,,Media coverage of police: Prolific Online Survey,177156,0,0,0,0,0,
+aea-rct,AEARCTR-0009024,W4405429880,,Determinants of Redistributive Preferences in Contemporary China,123714,0,0,0,0,0,
+aea-rct,AEARCTR-0013928,W4405429880,,Not My Money to Touch: Experimental Evidence on Redistributive Preferences under Market Transition in China,123714,0,0,0,0,0,
+aea-rct,AEARCTR-0009057,W7104257142,,Social Dilemma Aversion and Information Avoidance,74293,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0009068,W4312910956,,"Trust in hiring algorithms: causal effect of beliefs about humans’ discrimination for workers, and self-confidence for managers",88128,0,0,0,0,0,
+aea-rct,AEARCTR-0009017,W4406100374,,To the Depths of the Sunk Cost: an Experiment Revisiting the Elusive Fallacy (Prolific),94214,0,0,4,0,4,0.0
+aea-rct,AEARCTR-0010157,W4406100374,,To the Depths of the Sunk Cost: an Experiment Revisiting the Elusive Fallacy (Field Study),94214,0,0,4,0,4,0.0
+aea-rct,AEARCTR-0009062,W4360985577,,Indirect Consumer Inflation Expectations and Income Expectations,136984,0,0,0,0,0,
+aea-rct,AEARCTR-0009115,W4388532100,2022-05-15 00:00:00,"Effectiveness of conditional cash transfers, subsidized child care, and life skills training on adolescent mothers' school reentry, sexual and reproductive health, and mental health in Malawi and Burkina Faso: The PROMOTE Project pilot randomized control trial",56838,0,0,0,0,0,
+aea-rct,AEARCTR-0009134,W4229440256,2022-05-06 00:00:00,Understanding the Impact of Online Food Advertisements and Emotions on Adolescents’ Food Choices,49763,0,0,0,0,0,
+aea-rct,AEARCTR-0009128,W4327924805,,"Consumer Inattention, Disclosure Reminders, and the Refinancing Channel",148355,0,0,0,0,0,
+aea-rct,AEARCTR-0009186,W4414390923,,Attitudes Towards Inherited Inequality II,87684,0,0,0,0,0,
+aea-rct,AEARCTR-0009142,W4372403073,,A survey experiment among politicians,75554,0,0,0,0,0,
+aea-rct,AEARCTR-0009326,W4389580036,,The Semblance of Success in Nudging Consumers to Pay Down Credit Card Debt,147469,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0009438,W4396601185,,The value of online credentials in the labor market,120035,0,0,0,0,0,
+aea-rct,AEARCTR-0009501,W4403996651,2022-05-30 00:00:00,Gaming or Gambling? On Selection Neglect and Loot Boxes (Additional Treatments),52554,0,0,0,0,0,
+aea-rct,AEARCTR-0009477,W4301261561,2022-05-22 00:00:00,The Impact of Team Incentives on Performance in Graduate School: Evidence from Two Pilot RCTs,18489,0,0,4,0,4,0.0
+aea-rct,AEARCTR-0009536,W4404231584,,The Variability of Conditional Cooperation in Sequential Prisoner’s Dilemmas,77378,0,0,0,0,0,
+aea-rct,AEARCTR-0009496,W4414573439,2022-05-25 00:00:00,"Cultural Adaptation and Feasibility Evaluation	of Listen Protect Connect, A School-based Program of Psychological First Aid for School Students in Pakistan: A Cluster Randomized Control Trial",43473,0,0,0,0,0,
+aea-rct,AEARCTR-0009510,W4414573247,2022-05-29 00:00:00,Cultural Adaptation and Feasibility Evaluation of Metacognitive Training for Patients with Schizophrenia in Pakistan: A Randomized Controlled Trial,41677,0,0,5,0,5,0.0
+aea-rct,AEARCTR-0009601,W7111756114,,Choice under risk,216121,0,0,0,0,0,
+aea-rct,AEARCTR-0009551,W4401707765,,Feasibility Evaluation of Intervention for Anxiety using CBT among Secondary School Children in Pakistan: A randomized Controlled Trial,44711,0,0,0,0,0,
+aea-rct,AEARCTR-0009687,W7140133824,,Incentives and payment mechanisms in preference elicitation,61097,0,0,0,0,0,
+aea-rct,AEARCTR-0009704,W4396633619,,Preempting Polarization: An Experiment on Formation of Opinions about Net Neutrality,99119,1,0,2,0,3,0.3333333333333333
+aea-rct,AEARCTR-0011471,W4396633619,2023-05-23 00:00:00,Preempting Polarization: An Experiment on Opinion Formation (Democrats),99119,1,0,2,0,3,0.3333333333333333
+aea-rct,AEARCTR-0009646,W4387666476,,Assesment of the Covid-19 pandemic,170826,0,0,0,0,0,
+aea-rct,AEARCTR-0009706,W4378220317,,(Re-) Inventing the Traffic Light: Designing Recommendation Devices for Play of Strategic Games,112956,0,0,0,0,0,
+aea-rct,AEARCTR-0009728,W4376604661,,Removing Barriers to Program Enrollment: Experimental Evidence from SNAP,92263,0,0,0,0,0,
+aea-rct,AEARCTR-0009713,W4391392502,,Ambiguity attitudes for natural and artificial sources and real behaviors under ambiguity,62990,0,0,0,0,0,
+aea-rct,AEARCTR-0009600,W7113778467,,Encouraging active transport: an RCT on mobile devices,77837,0,0,0,0,0,
+aea-rct,AEARCTR-0009770,W7113899152,,Bring in the Clowns - The Effect of Humor on Health Care,78896,0,0,0,0,0,
+aea-rct,AEARCTR-0009719,W4321349485,,Technological Change and Preferences for Redistribution,107910,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0009791,W4392145539,,Attitudes towards refugees and identity,92604,0,0,2,0,2,0.0
+aea-rct,AEARCTR-0009779,W7128715214,,Education in Emergencies: Evidence from Large-Scale Randomized Trials in Five Countries,199674,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0009801,W4405323475,,How to cold call firms? An application of multi-armed bandit optimization in corporate web surveys,101225,0,0,0,0,0,
+aea-rct,AEARCTR-0009837,W4403405011,,Estimating Preferences from Strictly Concave Budget Restrictions,315428,0,0,0,0,0,
+aea-rct,AEARCTR-0009838,W4416764124,,Calorie Information avoidance and food temptation,44972,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0009798,W4390017554,,Nutrition-Sensitive Food Distribution Amidst Inflationary Shock: Evidence from a Randomized Intervention in Egypt,171515,0,0,0,0,0,
+aea-rct,AEARCTR-0009896,W4390588215,,Gender gaps in financial literacy: Potential remedies,107398,3,0,0,0,3,1.0
+aea-rct,AEARCTR-0009973,W4399365548,,Examining responses to advertising on misinformation websites,129702,0,0,0,0,0,
+aea-rct,AEARCTR-0010049,W4415755458,,Macroprudential Policy and Housing Market Expectations,108934,0,0,0,0,0,
+aea-rct,AEARCTR-0009999,W4392737072,,Network formation and efficiency in linear-quadratic games: An experimental study,122305,0,0,0,0,0,
+aea-rct,AEARCTR-0010078,W4389101102,,"A study of the effectiveness, scalability, and sustainability of early childhood development services in rural China",62928,0,0,0,0,0,
+aea-rct,AEARCTR-0010185,W4402349275,,Understanding the Impact of Offering Loans on Forced Labor,107831,0,0,0,0,0,
+aea-rct,AEARCTR-0010102,W4416245246,,"Gender, competitiveness and reaction to defeat",429515,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0010467,W4416245246,,Messages to promote a walking habit: a large-scale experiment,429515,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0013113,W4416245246,,Perceptions of inequality: When the grass is less green on the other side,429515,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0010023,W4313389719,,Fairness of the crowd,76730,0,0,0,0,0,
+aea-rct,AEARCTR-0010282,W4386426572,,Incentives vs nudges to shift EV charging behaviour,68276,0,0,0,0,0,
+aea-rct,AEARCTR-0010116,W4413264539,,Random experiment on relative performance feedback in Higher Education at URJC,60804,0,0,0,0,0,
+aea-rct,AEARCTR-0010356,W4402956188,,Saving Maternal and Infant Lives with Affordable Technology,159223,0,0,0,0,0,
+aea-rct,AEARCTR-0010469,W4395680581,,MajorChoice,25638,4,0,0,0,4,1.0
+aea-rct,AEARCTR-0010557,W4388798859,,Patent Wavier and Motivations for R&amp;D,37554,0,0,0,0,0,
+aea-rct,AEARCTR-0010447,W4400154904,,The Impact of Formative Assessment of Behavior-Based Socioemotional Skills on Students' Outcomes in the Short and Long Run,131923,0,0,0,0,0,
+aea-rct,AEARCTR-0010417,W4390523524,,Inflation Experience and the Anchoring of Expectations: a Comparison of Lab and Survey Experiments,164161,0,0,0,0,0,
+aea-rct,AEARCTR-0010628,W4402479875,,Tax morale and local government,83296,0,0,0,0,0,
+aea-rct,AEARCTR-0010632,W4415405088,,The impact of a personalized support program on social inclusion: A pilot study with Cáritas in Spain,213115,0,0,0,0,0,
+aea-rct,AEARCTR-0010730,W7124438635,,"Edutainment, social network, and ethnic discrimination in rural Bangladesh",288558,0,0,0,0,0,
+aea-rct,AEARCTR-0010670,W4388647962,,Forecasting the Impact of Racial Uprisings on Stocks,202225,0,0,0,0,0,
+aea-rct,AEARCTR-0010710,W4388579813,,Credibility Gains from Communicating with the Public: Evidence from the ECB’s new Monetary Policy Strategy,102722,0,0,0,0,0,
+aea-rct,AEARCTR-0010757,W4404075251,,Nudging the Poor: Increasing Energy Efficiency Investments of Low-Income Households,115310,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0010775,W4414022697,,The Role of Gender and Decision-Making Structure in Hiring Decisions,104361,0,0,0,0,0,
+aea-rct,AEARCTR-0010898,W4414368407,,"Feedback, Motivation, and Performance",73363,0,0,0,0,0,
+aea-rct,AEARCTR-0010902,W7111692042,,Re-imagining Education: Do Science Experiments Deliver Quality Education?,192799,0,0,0,0,0,
+aea-rct,AEARCTR-0011118,W4404233257,,BioLife Behavioral Change Program,76667,0,0,0,0,0,
+aea-rct,AEARCTR-0011166,W4386426562,,How People Use Statistics,162035,0,0,0,0,0,
+aea-rct,AEARCTR-0011299,W4402300635,,‘Growing Up Without Violence’: a cluster randomised trial to evaluate the impact of a school-based intervention to prevent sexual exploitation of adolescents,50353,0,0,0,0,0,
+aea-rct,AEARCTR-0011184,W4389195940,,Long-term Effects of Index-Based Livestock Insurance,206447,0,0,0,0,0,
+aea-rct,AEARCTR-0011214,W4390686269,,The Hopkins Business of Health Initiative Health System Trust Index,111749,0,0,0,0,0,
+aea-rct,AEARCTR-0011352,W4388098271,2023-05-02 00:00:00,Willingness-to-Pay for Attributes of High-Profile Jobs,13773,0,0,0,0,0,
+aea-rct,AEARCTR-0011464,W7130386561,2023-05-22 00:00:00,"Social Media, Well-being, and Political Attitudes: The Causal Effects of Recommender Algorithms",94250,0,0,0,0,0,
+aea-rct,AEARCTR-0011370,W4415675761,,Self-Preferencing and Consumer Welfare: Evidence from a Field Experiment,194638,0,0,0,0,0,
+aea-rct,AEARCTR-0011352,W4412105446,2023-05-02 00:00:00,Willingness-to-Pay for Attributes of High-Profile Jobs,13773,0,0,0,0,0,
+aea-rct,AEARCTR-0011730,W4386619252,,A Cognitive View of Policing,212914,0,0,0,0,0,
+aea-rct,AEARCTR-0011742,W4399402077,,U.S. Landmark Names Study,28259,0,0,0,0,0,
+aea-rct,AEARCTR-0011478,W4412347776,,"""Can you hear me now?"": Experimental evidence on improving public service delivery through non-electoral citizen participation",19880,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0011478,W4384940711,,"""Can you hear me now?"": Experimental evidence on improving public service delivery through non-electoral citizen participation",19880,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0011750,W4377864699,,Measuring Economic Rationality Using Budgetary Experiment,178653,0,0,0,0,0,
+aea-rct,AEARCTR-0011735,W2902028654,,Incentives and team identity in a gamified environment,159159,0,0,0,0,0,
+aea-rct,AEARCTR-0011822,W4402122292,,Financial Incentives to Shift Electric Vehicle Charging: Time-of-Use versus Managed,71238,0,0,0,0,0,
+aea-rct,AEARCTR-0011747,W7134230651,,Improving Childcare Quality Through Social Franchising,37409,0,0,0,0,0,
+aea-rct,AEARCTR-0011839,W7154504705,,+ que Emple-A,166529,0,0,0,0,0,
+aea-rct,AEARCTR-0011845,W4400871384,,Superstar Billionaires: Public Image and Demand For Taxation,148602,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0011882,W4401690826,,Nudging prosumers to conserve energy,56304,0,0,0,0,0,
+aea-rct,AEARCTR-0011948,W4406965358,,Time variation in Inattention,124273,0,0,0,0,0,
+aea-rct,AEARCTR-0012258,W7125413930,,Identifying management skill,130240,0,0,0,0,0,
+aea-rct,AEARCTR-0011942,W4402501168,,AI and strategic decision-making (generation experiment),117028,0,0,0,0,0,
+aea-rct,AEARCTR-0012029,W4409250813,,Information about future skill shortage and firm expectations,73261,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0012258,W4400871013,,Identifying management skill,90388,0,0,0,0,0,
+aea-rct,AEARCTR-0012260,W7147047539,,Labour market information &amp; human capital investments: The effect of message framing on training behaviour,503763,0,0,0,0,0,
+aea-rct,AEARCTR-0015036,W7147047539,,"The effect of framed labor market messages on training behavior: exploring the role of emotions, beliefs and expectations as well as economic preferences",503763,0,0,0,0,0,
+aea-rct,AEARCTR-0012387,W4400680633,,Empathy for the Devil: Can AI-Illustrated Vignettes Manipulate Affective Polarization and Democratic Values?,133622,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0012431,W4389559460,,The Power to Conserve: A Field Experiment on Electricity Use in Qatar,121365,0,0,0,0,0,
+aea-rct,AEARCTR-0012431,W4389579604,,The Power to Conserve: A Field Experiment on Electricity Use in Qatar,117636,0,0,0,0,0,
+aea-rct,AEARCTR-0012586,W7133014798,,Do Firms Like STARs? Measuring Demand for Job Candidates Skilled Through Alternative Routes,324507,0,0,0,0,0,
+aea-rct,AEARCTR-0012706,W4396240520,,Inflation preferences,86624,0,0,0,0,0,
+aea-rct,AEARCTR-0012944,W7118051587,,Financial and Prosocial Incentives for Physical Activity: A Field Experiment,111157,0,0,0,0,0,
+aea-rct,AEARCTR-0013032,W4411324720,,Assessing Front-of-Package Health Labeling Under New FDA Proposed Guidelines,20642,0,0,0,0,0,
+aea-rct,AEARCTR-0012668,W4410491522,,"Using Response Times in Surveys, Study 2",164625,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0013077,W4414397470,,A large-scale field experiment to disentangle sources of statistical discrimination in a social setting,56234,0,0,0,0,0,
+aea-rct,AEARCTR-0013210,W4403384933,,Slack and Development,231208,0,0,0,0,0,
+aea-rct,AEARCTR-0013093,W7154625041,,Effect of Virtual Reality on Intraoperative Anxiety and Stress among Palestinian Patients undergoing Regional Anesthesia,47915,0,0,0,0,0,
+aea-rct,AEARCTR-0013186,W4412698073,,Effect of Question Order on the Statistical Relationship between Investors' Recall and Their Expectations,149703,0,0,0,0,0,
+aea-rct,AEARCTR-0013344,W4405302734,,Politics of Food,179489,1,0,1,0,2,0.5
+aea-rct,AEARCTR-0013399,W4417474599,,"The Big Unknown: A Journey into Generative AI's Transformative Effect on Professions, starting with Medical Practitioners",48172,0,0,0,0,0,
+aea-rct,AEARCTR-0013423,W4415559106,,Assessing the Impact of Community Center Interventions on Social Cohesion in Conflict-Affected Areas of Tripoli,74459,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0013521,W4410640522,,Leveraging Technology to Prioritize Environmental Enforcement in Bangladesh,73591,0,0,0,0,0,
+aea-rct,AEARCTR-0013715,W4410479900,2024-05-29 00:00:00,Extreme Heat and the Value of a Statistical Life,103991,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0013584,W4405593323,2024-05-09 00:00:00,The Level of Trust Study in Sources of Information Among Teenagers,46813,0,0,0,0,0,
+aea-rct,AEARCTR-0013743,W4403160079,,Scaling Laws for Economic Impacts,37913,0,0,0,0,0,
+aea-rct,AEARCTR-0013733,W4401066691,,"Family Planning, Now and Later: Infertility Fears and Contraceptive Take-Up",226417,0,0,0,0,0,
+aea-rct,AEARCTR-0013764,W4400404714,,College Students and Career Aspirations: Nudging Student Interest in Teaching,100553,0,0,0,0,0,
+aea-rct,AEARCTR-0013740,W4416992667,,Social movements and preferences for redistribution,126443,0,0,0,0,0,
+aea-rct,AEARCTR-0013908,W4416397604,,The “Digital Plus” Approach to Upscaling Early Childhood Development Services: Evaluating the Effectiveness of a Mixed Online-Offline Caregiver Education Program in Rural China,76977,0,0,0,0,0,
+aea-rct,AEARCTR-0013743,W7117339710,,Scaling Laws for Economic Impacts,88664,0,0,0,0,0,
+aea-rct,AEARCTR-0014349,W4411672116,,Anchoring climate-friendly food options,88641,0,0,0,0,0,
+aea-rct,AEARCTR-0014227,W7116924766,,Social media advertising loads as prices,153751,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0014308,W7128864483,,Reference Dependent or Independent Labour Supply among Street Paper Sellers,95592,1,0,0,0,1,1.0
+aea-rct,AEARCTR-0014628,W4412846523,,Personal Risk Preference Survey,78494,2,0,0,0,2,1.0
+aea-rct,AEARCTR-0014566,W4403819481,,"Political polarization, expectations formation and central bank communication",109617,0,0,0,0,0,
+aea-rct,AEARCTR-0014664,W4416121936,,The Role of Tailored Information on Household Heat Pump Demand,416134,0,0,0,0,0,
+aea-rct,AEARCTR-0014922,W4409468444,,The Impact of Teaching at the Right Level in Zambia: With and Without Additional Continuous Professional Development for Teachers,84607,0,0,0,1,1,0.0
+aea-rct,AEARCTR-0015387,W4417347498,,What is the most effective format for delivering online training?,66213,0,0,0,0,0,
+aea-rct,AEARCTR-0015006,W4415233958,,Improving on-time submission rates for charity Annual Information Statements,62593,0,0,0,0,0,
+aea-rct,AEARCTR-0015056,W4417067410,,Cigarette Taxes and the Household Budget,126754,0,0,0,0,0,
+aea-rct,AEARCTR-0015226,W4415819110,,Can Feedback from a Large Language Model Improve Health Care Quality?,114720,0,0,0,0,0,
+aspredicted,22b5x,W4317746730,2018-07-16 23:40:00,Exposure to virtual nature,67417,0,0,1,0,1,0.0
+aea-rct,AEARCTR-0015448,W4414903544,,Are Elites Meritocratic and Efficiency-Seeking? Evidence from MBA Students,142373,0,0,0,0,0,
+aspredicted,22b5x,W3211717257,2018-07-16 23:40:00,Exposure to virtual nature,70556,2,0,0,0,2,1.0
+aspredicted,22b5x,W4313526349,2018-07-16 23:40:00,Exposure to virtual nature,67506,0,0,0,0,0,
+aspredicted,22b5x,W4387734639,2018-07-16 23:40:00,Exposure to virtual nature,61858,0,0,2,0,2,0.0
+aspredicted,22tr8,W4399594376,2024-05-25 19:59:00,study 3a,37607,0,0,3,0,3,0.0
+aspredicted,22b5x,W2898448375,2018-07-16 23:40:00,Exposure to virtual nature,51217,0,0,2,0,2,0.0
+aspredicted,22b5x,W4416330102,2018-07-16 23:40:00,Exposure to virtual nature,73606,0,0,0,0,0,
+aspredicted,25K_F7H,W4403828008,2022-12-11 13:08:00,Real-World Estimation Taps Into Basic Numeric Abilities.,62936,0,0,0,0,0,
+aspredicted,5n4c-jv3z,W4403828008,2022-12-11 13:08:00,Real-World Estimation Taps Into Basic Numeric Abilities.,62936,0,0,0,0,0,
+aspredicted,26B_T73,W4226262014,2021-03-26 02:26:00,Effects of positive and negative expectations on depressive symptoms,41696,0,0,1,0,1,0.0
+aspredicted,2ic94,W4226262014,2021-03-26 02:26:00,Effects of positive and negative expectations on depressive symptoms,41696,0,0,1,0,1,0.0
+aspredicted,2FK_XS6,W4322758355,2021-06-30 03:38:00,Effects of Inductive Learning and Gamification on News Veracity Discernment,124499,0,0,2,0,2,0.0
+aspredicted,2f7h7q,W2922153820,2018-05-29 22:17:00,"The preference for distributed helping - Unpacked / packed, May 2018",148449,0,0,1,0,1,0.0
+aspredicted,2dr78,W4388850794,2021-04-18 11:55:00,"COVID pandemic, interpersonal touch behaviors and distance preferences",62125,0,1,0,0,1,-1.0
+aspredicted,2gd5s,W3141984075,2019-05-01 14:15:00,Slide study,65664,0,0,0,0,0,
+aspredicted,2sr7u,W4396721167,2023-10-09 09:52:00,Prediction,89694,0,0,0,0,0,
+aspredicted,2sr7u,W4390221451,2023-10-09 09:52:00,Prediction,49738,0,0,0,0,0,
+aspredicted,2yx96,W3130287405,2020-07-31 17:37:00,Effects of face masks on speech recognition,39948,1,0,1,0,2,0.5
+aspredicted,2yx96,W4281565265,2020-07-31 17:37:00,Effects of face masks on speech recognition,61219,0,0,0,0,0,
+aspredicted,4bh7d,W4281565265,2021-06-16 11:50:00,Effects of experience on recognition of speech produced with a face mask,61219,0,0,0,0,0,
+aspredicted,2sy8f,W4327966034,2022-06-04 02:26:00,Understanding Left-Wing Authoritarianism – Study 2,86083,0,0,0,0,0,
+aspredicted,38kd8,W2930554497,2017-03-17 06:57:00,REPLICATION: Communication-induced memory biases in preverbal infants,51794,0,0,0,0,0,
+aspredicted,3dv29,W4382602675,2023-07-15 21:21:00,Study 2,51027,0,0,0,0,0,
+aspredicted,3dp3y,W2968294328,2019-01-04 01:55:00,Unmet needs for contraception,44071,0,0,0,0,0,
+aspredicted,3dv29,W4315436518,2023-07-15 21:21:00,Study 2,78824,0,0,0,0,0,
+aspredicted,3mp8c,W4324138162,2020-03-20 09:02:00,"Dark Factor, Epistemic Beliefs, and Covid-19",48191,0,0,0,0,0,
+aspredicted,6886q,W4324138162,2020-02-06 01:31:00,Dark Factor of Personality and epistemic beliefs,48191,0,0,0,0,0,
+aspredicted,3dv29,W4319869884,2023-07-15 21:21:00,Study 2,56373,0,0,0,0,0,
+aspredicted,3ty9x,W4324344263,2021-07-09 02:21:00,Effects of perceptual decoupling during smooth pursuit eye movements,95531,1,0,0,0,1,1.0
+aspredicted,44si22,W4313429028,2017-05-05 02:40:00,Individual Differences in Receptivity to Scientific Bullshit: Study 1,61084,0,1,0,0,1,-1.0
+aspredicted,7g3v6,W4313429028,2018-11-15 02:52:00,Individual Differences in Receptivity to Scientific Bullshit: Study 3,61084,0,1,0,0,1,-1.0
+aspredicted,73ev8s,W4313429028,2017-07-24 13:19:00,Individual Differences in Receptivity to Scientific Bullshit: Study 2,61084,0,1,0,0,1,-1.0
+aspredicted,3zz4u,W2997844397,2019-04-04 02:29:00,Validity of portable devices to measure sit-to-stand power,34464,0,0,0,0,0,
+aspredicted,47sg-dqnn,W4414757183,2025-01-19 12:29:00,Effect of Learning Incentives,59226,0,0,0,0,0,
+aspredicted,4X6_6X6,W4403928882,2024-09-07 09:48:00,LLMs for Divergent Thinking,89337,1,0,1,0,2,0.5
+aspredicted,4q75-bskd,W4403928882,2024-09-07 09:58:00,LLMs for Convergent Thinking,89337,1,0,1,0,2,0.5
+aspredicted,4e8zc,W4392153984,2023-06-19 13:39:00,Generative AI and Persuasion,88329,1,0,1,0,2,0.5
+aspredicted,8ZH_T9L,W4392153984,2023-06-19 13:39:00,Generative AI and Persuasion,88329,1,0,1,0,2,0.5
+aspredicted,3zz4g,W3096049790,2019-04-23 06:23:00,"MAPPinfo, mapping quality of health information – a validation study",42024,0,0,0,0,0,
+aspredicted,4pk9q,W4391326805,2022-02-14 10:07:00,Autism and ADHD in Adults,96099,0,0,0,0,0,
+aspredicted,4i22q,W4387106123,2022-07-09 06:18:00,Validation of a German version of the Interpersonal Cognitive Distortions Scale,76386,1,0,0,0,1,1.0
+aspredicted,764fi,W4220730316,2021-01-20 12:07:00,Varieties of Ignorance,87826,0,0,0,0,0,
+aspredicted,79nh2,W4407421654,2022-10-28 07:23:00,"Mini-Publics, (Lack of) Representativeness, and Legitimacy Beliefs",44325,0,0,0,0,0,
+aspredicted,9nj6i,W4387539046,2022-11-03 07:29:00,Workplace Ghosting,41126,0,1,0,0,1,-1.0
+aspredicted,b3p76,W2903816647,2018-01-17 06:10:00,Procedural Justice Outcomes of Sexual Rejection.,7160,0,0,0,0,0,
+aspredicted,dq9h9,W4289730966,2021-07-22 07:44:00,Predictors of induction and generalization of placebo and nocebo effects,53136,0,0,0,0,0,
+aspredicted,f4qq7,W4321372763,2021-11-17 01:31:00,Immersion and Migration Decisions for Agent-Based Modelling: A Cautionary Tale,31588,0,0,0,0,0,
+aspredicted,fcvg-g5n9,W4396606760,2023-03-29 01:15:00,Comparing the effectiveness of animated videos and talking head videos,54990,0,0,5,0,5,0.0
+aspredicted,56N_DXH,W4387796525,2023-08-24 02:39:00,Large language models can replicate cross-cultural differences in personality,57557,0,0,0,0,0,
+aspredicted,hx2wg,W3168099434,2020-02-06 01:36:00,"System Justification, Emotion Regulation, and Collective Action",39737,0,0,0,0,0,
+aspredicted,k8j3a,W4362468953,2021-02-08 04:47:00,Are ANS representations numerical?,63362,4,0,0,0,4,1.0
+aspredicted,mi888,W3023516238,2019-04-05 07:45:00,Assessing hypoalgesic effects of novel “swear” words.,52632,0,0,0,0,0,
+aspredicted,mg3fj,W4306929844,2022-04-29 10:41:00,COVID-19 vaccine attitudinal spillover onto general vaccine attitudes experiment,61524,0,0,0,0,0,
+aspredicted,889_FFJ,W4306929844,2022-04-29 10:41:00,COVID-19 vaccine attitudinal spillover onto general vaccine attitudes experiment,61524,0,0,0,0,0,
+aspredicted,bq2y2r,W4224881297,2019-07-28 09:35:00,Power-Posing Robots,48438,0,0,0,0,0,
+aspredicted,nc8mn,W4415669115,2021-03-25 03:17:00,Discrepancy Attribution in the Word Frequency Mirror Effect,73364,2,0,3,0,5,0.4
+aspredicted,ks4v9,W4400950553,2024-06-05 07:00:00,Eating Freely: feasibility of an online group intervention for emotional eating,59923,0,0,0,0,0,
+aspredicted,mg3v4,W3217368432,2020-12-08 09:32:00,Blatant Dehumanization,47024,0,0,3,0,3,0.0
+aspredicted,nn2as,W4308045282,2022-03-14 05:04:00,The Association Between Vaccination Status Identification and Societal Polarization,61016,0,0,0,0,0,
+aspredicted,rc9vn,W4311759605,2021-06-20 22:21:00,On the robustness of gender differences in economic behavior,63292,0,0,0,0,0,
+aspredicted,sh5yd,W4402386009,2024-02-13 11:35:00,Conversational AI & False Memories,65352,0,0,0,0,0,
+aspredicted,sx6yd,W4391528611,2018-03-12 01:46:00,Preverbal infants' understanding of social norms,55194,1,0,0,0,1,1.0
+aspredicted,t2rf9,W4402828922,2024-03-02 12:10:00,The Email Conservation Task,59913,1,0,2,0,3,0.3333333333333333
+aspredicted,t2rf9,W4394762996,2024-03-02 12:10:00,The Email Conservation Task,43699,2,0,1,0,3,0.6666666666666666
+aspredicted,qk7xw,W4402922703,2022-07-20 11:42:00,Student mental health – sociodemographic disparities,99450,0,0,0,0,0,
+aspredicted,nn2iz,W3006754994,2019-01-21 08:19:00,Alertness and Cognitive Control in Spatial Stroop Tasks,70554,0,0,0,0,0,
+aspredicted,ug9zw,W3168452305,2020-09-24 06:29:00,Automatic Imitation and group membership.,58854,0,0,1,3,4,0.0
+aspredicted,4th98,W4386824376,2023-11-01 01:45:00,"Alone but Not Lonely, Awe Fosters Positive Attitudes Toward Solitude Study 5",63521,1,0,3,0,4,0.25
+aspredicted,4v6rg,W3193667397,2018-10-12 08:13:00,MACMAN2,42396,0,0,0,0,0,
+aspredicted,64kb7,W4310493786,2021-06-11 13:37:00,The effects of moral suasion on charitable giving,45445,0,0,2,0,2,0.0
+aspredicted,67u7z7,W4233121771,2020-04-28 11:39:00,Acceptance/Adoption of Protective Measures During the Covid-19 Pandemic,70781,0,0,0,0,0,
+aspredicted,67u7z7,W3111936309,2020-04-28 11:39:00,Acceptance/Adoption of Protective Measures During the Covid-19 Pandemic,60388,1,1,0,0,2,0.0
+aspredicted,6QK_X59,W4405688799,2023-01-20 10:27:00,Generalizability of IR Experiments,90974,0,0,3,0,3,0.0
+aspredicted,6QK_X59,W4377244913,2023-01-20 10:27:00,Generalizability of IR Experiments,159444,0,0,0,0,0,
+aspredicted,6QK_X59,W4392906365,2023-01-20 10:27:00,Generalizability of IR Experiments,190918,0,0,1,0,1,0.0
+aspredicted,6QK_X59,W4380325051,2023-01-20 10:27:00,Generalizability of IR Experiments,159729,0,0,0,0,0,
+aspredicted,6qx4m,W4391260933,2022-08-01 01:21:00,Effects of natural vs. urban environment on stress in mothers and their infants,92946,0,2,2,0,4,-0.5
+aspredicted,6zj4b,W3181538568,2021-03-13 07:03:00,Uncertainty visualizations on myopic loss aversion in retirement investing,73666,0,0,0,0,0,
+aspredicted,749ut,W4387737445,2022-07-07 04:06:00,Neurodevelopmental Changes in Adolescence,78604,0,0,1,2,3,0.0
+aspredicted,7DH_8LF,W4387895026,2023-06-23 12:48:00,The Reliability and Validity of the PiCD and IPiC in Older Adults,34004,0,0,0,0,0,
+aspredicted,7ge6b,W4388634756,2022-02-07 05:17:00,Meta-Analysis of Experiments on Solidarity with People of Color,34675,0,0,0,0,0,
+aspredicted,7ht5z,W4313423816,2021-04-05 01:46:00,Question framings & response modes study,83234,0,0,0,2,2,0.0
+aspredicted,88T_47W,W4401865851,2022-09-01 18:34:00,Distress and susceptibility to misinformation,84202,1,0,0,0,1,1.0
+aspredicted,8gf5b,W4380872404,2021-06-30 08:08:00,"Leisure reading, prosocial behavior, and social adjustment - NEPS (update)",97568,0,0,1,0,1,0.0
+aspredicted,9ab3q,W3164166555,2019-05-23 07:07:00,People serve larger portions before a social meal,39436,0,0,0,0,0,
+aspredicted,9ay2w,W3185202387,2020-01-06 15:34:00,Mechanistic Learning Goals,39462,0,0,0,0,0,
+aspredicted,9QM_3X8,W4407591618,2022-03-08 10:49:00,Winners Restraint,79968,1,0,0,0,1,1.0

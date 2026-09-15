@@ -1,0 +1,16 @@
+{
+  "id": "22dq47",
+  "url": "https://aspredicted.org/22dq47",
+  "title": "Effects of social media on academic productivity",
+  "authors": "Jane Doe, John Smith and Alice Roe",
+  "hypothesis": "Reducing social media use will improve productivity.",
+  "dependent_variable": "Hours spent on academic work per week",
+  "conditions": "Two conditions: control vs. social media block",
+  "analyses": "OLS regression of hours on condition",
+  "outliers": "Exclude participants with > 80 hrs/week",
+  "sample_size": "200 students",
+  "study_type": "Class project",
+  "created_date": "2021-03-15T10:00:00",
+  "crawled_at": "2025-01-01T12:00:00",
+  "source": "live"
+}

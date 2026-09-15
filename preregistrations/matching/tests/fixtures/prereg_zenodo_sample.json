@@ -1,0 +1,14 @@
+{
+  "id": 987654,
+  "doi": "10.5281/zenodo.987654",
+  "concept_doi": "10.5281/zenodo.987653",
+  "title": "Pre-registration: novel treatment for X",
+  "description": "A pre-analysis plan.",
+  "creators": [
+    {"name": "Garcia, Maria", "affiliation": "Univ A"},
+    {"name": "Lee, David", "affiliation": "Univ B"}
+  ],
+  "publication_date": "2022-04-10",
+  "keywords": ["clinical trial", "pre-analysis"],
+  "url": "https://zenodo.org/records/987654"
+}

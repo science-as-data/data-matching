@@ -1,0 +1,14 @@
+{
+  "id": "https://openalex.org/W2741809807",
+  "doi": "https://doi.org/10.1234/example.2021.001",
+  "display_name": "Effects of social media on academic productivity",
+  "publication_year": 2021,
+  "authorships": [
+    {"author": {"id": "https://openalex.org/A1", "display_name": "Jane Doe"}},
+    {"author": {"id": "https://openalex.org/A2", "display_name": "John Smith"}}
+  ],
+  "primary_location": {
+    "source": {"id": "https://openalex.org/S1", "display_name": "Journal of Examples"}
+  },
+  "open_access": {"is_oa": true, "oa_url": "https://example.org/paper.pdf"}
+}

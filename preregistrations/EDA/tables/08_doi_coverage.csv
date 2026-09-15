@@ -1,0 +1,4 @@
+prereg_platform,positive_source,doi_coverage_pct
+aea-rct,openalex,94.9
+aspredicted,openalex,87.9
+aspredicted,serpapi_google,18.8

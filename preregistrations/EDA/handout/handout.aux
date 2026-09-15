@@ -1,0 +1,100 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\@writefile{toc}{\contentsline {section}{Data gathering}{1}{section*.1}\protected@file@percent }
+\newlabel{sec:gathering}{{}{1}{Data gathering}{section*.1}{}}
+\newpmemlabel{^_1}{1}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Platforms in the repository. ``Implemented'' means there is a working crawler producing JSONL / Postgres rows we can analyse; the rest ship with a stub README documenting the blocker.}}{1}{section*.1}\protected@file@percent }
+\newlabel{tab:platforms}{{1}{1}{Data gathering}{section*.1}{}}
+\@writefile{toc}{\contentsline {section}{Matching procedures}{2}{section*.2}\protected@file@percent }
+\newlabel{sec:matching}{{}{2}{Matching procedures}{section*.2}{}}
+\newpmemlabel{^_2}{2}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Six-source orchestrator (OpenAlex's body-text index, the AEA workhorse).}}{2}{section*.2}\protected@file@percent }
+\newlabel{fig:orch}{{1}{2}{Matching procedures}{section*.2}{}}
+\@writefile{toc}{\contentsline {subsection}{Scoring}{2}{subsection*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{Positives}{2}{subsection*.4}\protected@file@percent }
+\newpmemlabel{^_3}{2}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces The positives dataset (one row per (pre-reg, paper) link).}}{3}{subsection*.4}\protected@file@percent }
+\newlabel{tab:counts}{{2}{3}{Positives}{subsection*.4}{}}
+\@writefile{toc}{\contentsline {section}{Exploratory analysis: the positives}{3}{section*.5}\protected@file@percent }
+\newlabel{sec:eda}{{}{3}{Exploratory analysis: the positives}{section*.5}{}}
+\newpmemlabel{^_4}{3}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces The AsPredicted bar is dominated by the URL-citation route because AsPredicted preregs are publicly cite-able by a stable slug, which Google indexes inside paper bodies. AEA's \texttt  {identifier\_fulltext\_aea\_rct} on OpenAlex does the same job through OpenAlex's fulltext index.}}{3}{section*.5}\protected@file@percent }
+\newpmemlabel{^_5}{3}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Both populations skew strongly post-2020, consistent with the growth of the pre-registration practice itself. SerpAPI rows lack a year so are excluded.}}{3}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{AEA: pre-reg $\to $ publication lag}{3}{subsection*.6}\protected@file@percent }
+\newpmemlabel{^_6}{3}
+\@writefile{toc}{\contentsline {subsection}{Top venues}{3}{subsection*.7}\protected@file@percent }
+\newpmemlabel{^_7}{3}
+\newpmemlabel{^_8}{3}
+\@writefile{toc}{\contentsline {subsection}{Publishers and field families}{3}{subsection*.8}\protected@file@percent }
+\newpmemlabel{^_9}{3}
+\newpmemlabel{^_10}{3}
+\newpmemlabel{^_11}{3}
+\newpmemlabel{^_12}{3}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Median lag is \textbf  {2 years} (IQR 1--3) on the small subset of AEA preregs with a parseable date. The pile at 0 is consistent with prereg-amendments filed after the paper had been drafted.}}{4}{subsection*.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces AEA matches concentrate on SSRN + NBER preprint servers and economics-discipline journals.}}{4}{subsection*.7}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces DOI coverage by stream. The SerpAPI route is URL-anchored, so most hits do not surface a DOI directly.}}{4}{subsection*.8}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces AsPredicted concentrates on OSF + general psychology / social-science outlets, with a long tail of single-paper journals omitted.}}{5}{subsection*.7}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Economics and preprint registrants carry AEA; multidisciplinary publishers (Wiley, Elsevier, OUP) and social-science / psychology registrants carry AsPredicted.}}{5}{subsection*.8}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Half the AsPredicted SerpAPI hits land on traditional publisher domains (Sage, Wiley, ScienceDirect, Frontiers, \ldots  ); ResearchGate, institutional repositories, and preprint servers make up the rest.}}{6}{subsection*.8}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces The top tag is the catch-all ``Behavior''. After that, the classical development-economics agenda: education, health, labour, gender, welfare, governance.}}{6}{subsection*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Preliminary results: topic alignment over time}{7}{section*.9}\protected@file@percent }
+\newlabel{sec:temporal}{{}{7}{Preliminary results: topic alignment over time}{section*.9}{}}
+\newpmemlabel{^_13}{7}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces For each calendar quarter we draw up to 400 preregs at random, compute every pairwise MiniLM cosine distance, and report the mean. Higher = more topically diverse. AsPredicted holds steady around 0.74--0.78 with no detectable LLM-era inflection; AEA drifts gently up through 2024--25, but with a much sparser per-quarter sample. \textit  {Dashed:} \leavevmode {\color  {grayish}GPT-3 (Jun\nobreakspace  {}20)}, \leavevmode {\color  {redcolor}ChatGPT (Nov\nobreakspace  {}22)}, \leavevmode {\color  {purplecolor}Claude\nobreakspace  {}3.5 (Jun\nobreakspace  {}24)}, \leavevmode {\color  {aeacolor}Claude\nobreakspace  {}4 (May\nobreakspace  {}25)}.}}{7}{section*.9}\protected@file@percent }
+\newpmemlabel{^_14}{8}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces AEA series trends mildly upward; AsPredicted is bouncy with small per-year $n$. The 2026 drop is on 5 papers and not interpretable. \textit  {Dashed:} \leavevmode {\color  {grayish}GPT-3 (Jun\nobreakspace  {}20)}, \leavevmode {\color  {redcolor}ChatGPT (Nov\nobreakspace  {}22)}, \leavevmode {\color  {purplecolor}Claude\nobreakspace  {}3.5 (Jun\nobreakspace  {}24)}, \leavevmode {\color  {aeacolor}Claude\nobreakspace  {}4 (May\nobreakspace  {}25)}.}}{8}{section*.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{Pre/post-ChatGPT (title-only)}{8}{subsection*.10}\protected@file@percent }
+\newpmemlabel{^_15}{8}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Pre/post-ChatGPT (2022-11-30) means, title-based metrics.}}{8}{subsection*.10}\protected@file@percent }
+\newlabel{tab:prepost_title}{{4}{8}{Pre/post-ChatGPT (title-only)}{subsection*.10}{}}
+\@writefile{toc}{\contentsline {section}{Preliminary results: full-text PDF alignment}{8}{section*.11}\protected@file@percent }
+\newlabel{sec:pdf}{{}{8}{Preliminary results: full-text PDF alignment}{section*.11}{}}
+\newpmemlabel{^_16}{8}
+\newpmemlabel{^_17}{8}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Median (IQR) cosine by platform and PDF-text resolution.}}{8}{section*.11}\protected@file@percent }
+\newlabel{tab:pdf_summary}{{5}{8}{Preliminary results: full-text PDF alignment}{section*.11}{}}
+\@writefile{toc}{\contentsline {subsection}{Pre/post-ChatGPT (PDF-grounded)}{8}{subsection*.12}\protected@file@percent }
+\newpmemlabel{^_18}{8}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Compared to the title-only baseline, every PDF-derived resolution shifts the distribution \emph  {right}. The chunk-max ``best-matching passage'' is the strongest signal because the registered hypothesis often surfaces in the paper's methods or discussion text, not the title. Curves are smoothed traces consistent with the reported quartiles in Table\nobreakspace  {}\ref  {tab:pdf_summary}.}}{9}{section*.11}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Pre/post-ChatGPT means, PDF-grounded metrics.}}{9}{subsection*.12}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Preliminary results: causal-graph similarity}{9}{section*.13}\protected@file@percent }
+\newlabel{sec:causal}{{}{9}{Preliminary results: causal-graph similarity}{section*.13}{}}
+\newpmemlabel{^_19}{9}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Graph-size and matching summary across 638 (pre-reg, paper) pairs. Papers carry an order of magnitude more triples than pre-regs --- Jaccard is therefore structurally dampened; recall is the cleaner per-pair number.}}{9}{section*.13}\protected@file@percent }
+\newpmemlabel{^_20}{9}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces The extracted graphs are not just measuring background English prevalence: real matched pairs share roughly an order of magnitude more prereg-side concepts (node recall $\sim 0.11$--$0.13$) than two randomly-paired graphs do. Edge match is rarer because both endpoints must fuzz-match and the direction must agree.}}{10}{section*.13}\protected@file@percent }
+\newpmemlabel{^_21}{11}
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Both platforms peak around mid-2022 and fall toward the random-baseline floor (dotted) post-ChatGPT, but the post-2022 sample is thin (6 AEA, 25 AsPredicted pairs). The drop is suggestive, not established. Dashed verticals are GPT-3 (2020-06) and \leavevmode {\color  {redcolor}ChatGPT (2022-11)}.}}{11}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{Pre/post-ChatGPT (causal Jaccard / recall)}{12}{subsection*.14}\protected@file@percent }
+\newpmemlabel{^_22}{12}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces Pre/post-ChatGPT shifts in causal-graph metrics.}}{12}{subsection*.14}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Preliminary results: confirmation rhetoric}{12}{section*.15}\protected@file@percent }
+\newlabel{sec:conf}{{}{12}{Preliminary results: confirmation rhetoric}{section*.15}{}}
+\newpmemlabel{^_23}{12}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces Marker coverage by platform.}}{12}{section*.15}\protected@file@percent }
+\newpmemlabel{^_24}{12}
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces Null-result language dominates every year. Explicit ``contrary to our prediction'' rhetoric is rare and concentrated in a handful of papers. Confirmation rhetoric is stable in absolute volume.}}{12}{section*.15}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{Pre/post-ChatGPT (confirmation)}{12}{subsection*.16}\protected@file@percent }
+\newpmemlabel{^_25}{12}
+\@writefile{lot}{\contentsline {table}{\numberline {10}{\ignorespaces Pre/post-ChatGPT shifts in confirmation-marker counts per paper.}}{13}{subsection*.16}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Limitations and next steps}{13}{section*.17}\protected@file@percent }
+\newlabel{sec:limits}{{}{13}{Limitations and next steps}{section*.17}{}}
+\ttl@finishall
+\gdef \@abspage@last{13}

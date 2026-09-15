@@ -1,0 +1,647 @@
+%==============================================================================
+%   Pint of Science talk
+%   "Did the Machines Start Writing Our Science?"
+%   Default theme, default colour. kpfonts (oldstyle figures). Pympress notes.
+%==============================================================================
+\documentclass[aspectratio=169]{beamer}
+
+\usetheme{default}
+\usecolortheme{default}
+\usefonttheme{serif}
+\useoutertheme{infolines}
+
+\usepackage[T1]{fontenc}
+\usepackage[oldstylenums]{kpfonts}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows.meta, calc, shapes.geometric}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% Platform colours (match the handout palette)
+\definecolor{aeacolor}{HTML}{4C72B0}
+\definecolor{aspcolor}{HTML}{DD8452}
+\definecolor{llmline}{HTML}{C44E52}
+
+%-----------------------------------------------------------------------------
+% Notes mode:
+%   - `\setbeameroption{show notes on second screen=right}` -- pympress mode
+%   - `\setbeameroption{hide notes}` -- clean slide-only PDF (current)
+%-----------------------------------------------------------------------------
+\setbeameroption{hide notes}
+
+%-----------------------------------------------------------------------------
+% All text in black
+%-----------------------------------------------------------------------------
+\setbeamercolor{normal text}{fg=black, bg=white}
+\setbeamercolor{alerted text}{fg=black}
+\setbeamercolor{example text}{fg=black}
+\setbeamercolor{structure}{fg=black}
+\setbeamercolor{title}{fg=black}
+\setbeamercolor{subtitle}{fg=black}
+\setbeamercolor{author}{fg=black}
+\setbeamercolor{institute}{fg=black}
+\setbeamercolor{date}{fg=black}
+\setbeamercolor{frametitle}{fg=black}
+\setbeamercolor{itemize item}{fg=black}
+\setbeamercolor{itemize subitem}{fg=black}
+\setbeamercolor{itemize subsubitem}{fg=black}
+\setbeamercolor{caption name}{fg=black}
+
+%-----------------------------------------------------------------------------
+% Circle bullets at every level
+%-----------------------------------------------------------------------------
+\setbeamertemplate{itemize item}{$\circ$}
+\setbeamertemplate{itemize subitem}{$\circ$}
+\setbeamertemplate{itemize subsubitem}{$\circ$}
+
+%-----------------------------------------------------------------------------
+% Footline: default `infolines' bar, recoloured white-bg / black-fg
+%-----------------------------------------------------------------------------
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{palette primary}{fg=black, bg=white}
+\setbeamercolor{palette secondary}{fg=black, bg=white}
+\setbeamercolor{palette tertiary}{fg=black, bg=white}
+\setbeamercolor{author in head/foot}{fg=black, bg=white}
+\setbeamercolor{title in head/foot}{fg=black, bg=white}
+\setbeamercolor{date in head/foot}{fg=black, bg=white}
+\setbeamercolor{section in head/foot}{fg=black, bg=white}
+\setbeamercolor{subsection in head/foot}{fg=black, bg=white}
+
+\title[No Surprises Left?]{No Surprises Left?}
+\author[S.~Santoni]{Simone Santoni}
+\institute[Bayes]{Bayes Business School}
+\date[May 2026]{Pint of Science, May 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+  \note{Good evening. I'm Simone, from Bayes Business School. I want to
+  spend twenty minutes asking you a question that nobody actually knows
+  the answer to: are large language models helping social science get
+  better --- or just making it sound better?}
+\end{frame}
+
+%==============================================================================
+% FRAME 1
+%==============================================================================
+\begin{frame}
+  \frametitle{Help --- or hamper?}
+
+  \vfill
+  \begin{center}\Large\itshape
+    Are LLMs making social science better,\\
+    or just making it sound better?
+  \end{center}
+  \vfill
+
+  \note{Imagine you hand a very fast, very well-read undergraduate every
+  book ever written, and then you ask them about \emph{people}. They
+  give you an answer. It sounds right. It is, sometimes, right. It is,
+  sometimes, beautifully wrong --- wrong in a way that looks exactly
+  like the right kind of wrongness science makes. Now imagine ten
+  thousand social scientists, quietly, do the same thing while writing
+  their next paper. Are we getting better science, or just a smoother
+  surface over the same old gaps? That is the kind of question you
+  can't answer by arguing. You have to go and look.}
+\end{frame}
+
+%==============================================================================
+% FRAME 2 -- Cartesian map (borrowed)
+%==============================================================================
+\begin{frame}
+  \frametitle{When does an LLM know anything?}
+
+  \vspace{0.2em}
+  \centering
+  \scalebox{0.62}{%
+  \begin{tikzpicture}[font=\footnotesize, >=Stealth]
+    \useasboundingbox (-3.3, -1.4) rectangle (12.6, 6.0);
+
+    \draw[-{Stealth[scale=2.0]}, thick, black] (0.3, 0) -- (10.5, 0);
+    \draw[-{Stealth[scale=2.0]}, thick, black] (0, 0.3) -- (0, 5.8);
+
+    \node[font=\large, black, anchor=north]      at (0.3,  -0.3) {None};
+    \node[font=\large, black, anchor=north east] at (10.4, -0.3) {Substantial};
+    \node[font=\large, black, anchor=east]       at (-0.3, 0.3)  {None};
+    \node[font=\large, black, anchor=east]       at (-0.3, 5.6)  {Substantial};
+
+    \node[font=\LARGE\itshape, black, anchor=north]
+      at (5.25, -1) {Coverage in training data};
+    \node[font=\LARGE\itshape, black, rotate=90]
+      at (-2.8, 2.9) {Coverage in research};
+
+    \node[align=center, text width=4.2cm, black]
+      at (2.4, 4.2) {\textbf{Lots written}\\\textbf{little studied}\\fluent, often wrong};
+    \node[align=center, text width=4.2cm, black]
+      at (8.0, 4.2) {\textbf{Well-trodden}\\helps where unneeded};
+    \node[align=center, text width=4.2cm, black]
+      at (2.4, 1.6) {\textbf{Quiet corners}\\nothing to say};
+    \node[align=center, text width=4.2cm, black]
+      at (8.0, 1.6) {\textbf{Frontier}\\useful, expert essential};
+  \end{tikzpicture}}
+
+  \note{Two axes. Horizontal: how much text the model has seen on the
+  topic. Vertical: how mature the science is. The interesting regions
+  are on the right. Top right --- text exists, the science is still
+  forming. That is where an expert with an LLM beats an expert alone.
+  Below that --- oceans of text, mostly opinion, very little careful
+  evidence. The model answers fluently here, and is confidently wrong.
+  The trouble is simple: the machine is most fluent exactly where you
+  needed it least.}
+\end{frame}
+
+%==============================================================================
+% FRAME 3
+%==============================================================================
+\begin{frame}
+  \frametitle{How would we even tell?}
+
+  \vfill
+  \begin{center}\Large\itshape
+    A fingerprint, written \emph{before} the paper.
+  \end{center}
+  \vfill
+
+  \note{You don't catch a fish by staring at the ocean. You drop a line
+  where you think a fish might be. Surveys won't work --- authors won't
+  tell us; many don't even know. Looking at the paper alone won't work
+  either --- that measures style, not whether the underlying
+  \emph{thinking} drifted. What we want is a fingerprint of the science
+  taken \emph{before} the paper exists, and the paper itself, so we can
+  compare the two. If LLMs are reshaping how social scientists think,
+  the gap between the plan and the paper should look different after
+  they arrived.}
+\end{frame}
+
+%==============================================================================
+% FRAME 4
+%==============================================================================
+\begin{frame}
+  \frametitle{The trick: pre-registrations}
+
+  \vfill
+  \begin{center}\Large\itshape
+    A dated, locked promise ---\\
+    written before the data come back.
+  \end{center}
+  \vfill
+
+  \note{A pre-registration is a researcher's promise --- dated and locked
+  --- about what they're going to do, written before they do it.
+  Hypothesis, sample, analysis plan, all filed in public. That means
+  two snapshots of the same study, taken years apart: one written by
+  the human, one written after the data talked back. If LLMs reshape
+  the thinking in between, the second snapshot drifts. And the lovely
+  part: thousands of these promises already exist, sitting on public
+  registries, waiting to be read.}
+\end{frame}
+
+%==============================================================================
+% FRAME 4b -- AsPredicted screenshot
+%==============================================================================
+\begin{frame}
+  \frametitle{What one looks like}
+
+  \vspace{0.3em}
+  \centering
+  \includegraphics[width=0.78\linewidth,keepaspectratio]{imgs/as_predicted.png}
+
+  \note{Here is one. An AsPredicted pre-registration --- short, plain,
+  numbered. A hypothesis, a sample size, an analysis plan. Filed,
+  dated, locked. Thousands of these now sit in public registries, each
+  one a small written commitment by a researcher about what they were
+  going to do. That is the raw material.}
+\end{frame}
+
+%==============================================================================
+% FRAME 5
+%==============================================================================
+\begin{frame}
+  \frametitle{Pre-registrations}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.55em}
+    \item Hypothesis, sample, plan --- filed before data.
+    \item Two registries, two communities:
+      \begin{itemize}
+        \item AsPredicted (Wharton) --- psychology, marketing.
+        \item AEA RCT Registry --- economics, development.
+      \end{itemize}
+    \item Each one a tiny, dated promise.
+  \end{itemize}
+
+  \note{A pre-registration is a short, time-stamped document. Question.
+  Hypothesis. Sample. Analysis plan. Filed before data are collected.
+  It was invented as a fix for a real problem: people were quietly
+  tweaking their hypotheses after looking at the results. The pre-reg
+  makes that tweak visible. We focus on two registries because together
+  they cover most of social science. AsPredicted, out of Wharton, is
+  where psychologists and marketing researchers file their plans. The
+  AEA RCT Registry is where economists --- especially development and
+  field-experiment economists --- file theirs. Stack enough of these
+  and you have a year-by-year record of how social science
+  \emph{intends} to work, before the results talk back.}
+\end{frame}
+
+%==============================================================================
+% FRAME 6
+%==============================================================================
+\begin{frame}
+  \frametitle{What we did}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.55em}
+    \item Plan on the left.
+    \item Paper on the right.
+    \item Year by year, before and after the LLMs.
+  \end{itemize}
+
+  \note{Three steps. We pulled pre-registrations from the two registries
+  that cover most of social science --- AsPredicted and AEA RCT. For
+  each one we hunted down the published or working paper it eventually
+  produced. Then we paired them up --- plan on the left, paper on the
+  right --- and measured how those two documents relate: topic,
+  language, causal structure. We marked the LLM milestones on the
+  timeline. GPT-3 in June 2020. ChatGPT in November 2022. Claude 3.5,
+  Claude 4. And we looked for a step, a drift, or nothing. The point
+  isn't to convict the machines. It's to see whether the record itself
+  changed shape.}
+\end{frame}
+
+%==============================================================================
+% FRAME 7
+%==============================================================================
+\begin{frame}
+  \frametitle{Step one: collecting the plans}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.55em}
+    \item AsPredicted --- 25{,}436 registrations.
+    \item AEA RCT --- 11{,}746 registrations.
+    \item Roughly 37{,}000 dated promises.
+  \end{itemize}
+
+  \note{Two crawlers, one per registry --- because each one has its own
+  quirks and the data refuses to be uniform. AsPredicted, out of
+  Wharton, has no API at all. We scrape the HTML, fall back to the
+  Wayback Machine for history, and pay Zyte to get past the IP blocks.
+  The result is twenty-five-and-a-half thousand registrations in
+  Postgres, spanning January 2016 to February 2026. The AEA RCT
+  Registry is friendlier --- a generous REST API gives us almost twelve
+  thousand registrations. Together: roughly thirty-seven thousand dated
+  promises about what someone was going to study, written before they
+  studied it.}
+\end{frame}
+
+%==============================================================================
+% FRAME 8
+%==============================================================================
+\begin{frame}
+  \frametitle{Step two: finding the matching paper}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.55em}
+    \item Haystack: 400+ million papers on OpenAlex.
+    \item Six search sources, in parallel.
+    \item Identifier match \emph{and} title-author match.
+    \item Scored once, kept above 0.95.
+  \end{itemize}
+
+  \note{The haystack is huge. OpenAlex alone indexes more than four
+  hundred million scholarly works --- papers, preprints, working
+  papers, dissertations. For each one of our pre-registrations we have
+  to find the needle inside that haystack. So we fan out across six
+  search sources in parallel: OpenAlex, CORE, Google Scholar, Google
+  Web, DuckDuckGo, and Scopus. Two routes per source. The first asks:
+  does the pre-registration's identifier --- its slug, its DOI ---
+  appear in the body text of a paper somewhere in those four hundred
+  million? The second asks: is there a paper whose title and authors
+  fuzzily match what the pre-registration said it would be? Every
+  candidate gets scored once, by a weighted sum of title similarity,
+  author overlap, identifier hit, and year proximity. A row only
+  counts as a real match when it clears 0.95 and the match method is
+  platform-appropriate.}
+\end{frame}
+
+%==============================================================================
+% FRAME 9
+%==============================================================================
+\begin{frame}
+  \frametitle{Sample}
+
+  \vspace{0.4em}
+  \begin{center}\small
+    \begin{tabular}{l r r r}
+      \toprule
+      Platform & Rows & Pre-regs & Papers \\
+      \midrule
+      AEA RCT      &    924 &    907 &    838 \\
+      AsPredicted  & 2{,}710 & 1{,}756 & 2{,}346 \\
+      \midrule
+      Total        & 3{,}634 & 2{,}663 & 3{,}184 \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.4em}
+    \item Two communities: AEA economics; AsPredicted psychology.
+    \item Median plan-to-paper lag: two years.
+  \end{itemize}
+
+  \note{Three thousand six hundred plan-to-paper matches. Two
+  communities, two flavours. AEA RCT is economics --- NBER, SSRN, the
+  American Economic Review. AsPredicted is psychology and the broader
+  social sciences --- OSF, PLoS ONE, Scientific Reports. Both
+  populations skew post-2020, because pre-registration itself is a
+  young habit. The median lag from filing the plan to seeing the paper
+  is about two years. One caveat I'll repeat several times: the
+  post-ChatGPT sample is thin. Plans filed in late 2022 have only just
+  had time to become papers.}
+\end{frame}
+
+%==============================================================================
+% FRAME 9b -- where the papers land
+%==============================================================================
+\begin{frame}
+  \frametitle{Where the papers land}
+
+  \vspace{0.2em}
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=0.92\textwidth, height=0.52\textwidth,
+        ybar, bar width=6pt,
+        enlarge x limits=0.08,
+        ymin=0,
+        ylabel={\# matched papers},
+        symbolic x coords={economics, life sci., management,
+                           medicine, multidisc., preprint,
+                           psychology, social sci.},
+        xtick=data,
+        xticklabel style={font=\scriptsize, rotate=20, anchor=east},
+        nodes near coords, every node near coord/.append style={font=\tiny},
+        legend pos=north east,
+        legend cell align=left,
+        font=\footnotesize,
+        axis line style={black!60},
+        tick style={black!60},
+      ]
+      \addplot[fill=aeacolor!80, draw=none] coordinates {
+        (economics, 261) (life sci., 22) (management, 6) (medicine, 6)
+        (multidisc., 208) (preprint, 259) (psychology, 0) (social sci., 13)
+      };
+      \addplot[fill=aspcolor!80, draw=none] coordinates {
+        (economics, 2) (life sci., 27) (management, 14) (medicine, 3)
+        (multidisc., 266) (preprint, 25) (psychology, 31) (social sci., 214)
+      };
+      \legend{AEA RCT, AsPredicted}
+    \end{axis}
+  \end{tikzpicture}
+
+  \note{Two communities, two shelves. The blue bars are AEA pre-regs ---
+  almost all of them land in economics journals or on preprint servers
+  like SSRN and NBER, with a slug of multidisciplinary publishers
+  (Wiley, Elsevier, OUP) carrying the rest. Psychology: essentially
+  zero. The orange bars are AsPredicted. The shape inverts: heavy in
+  multidisciplinary publishers, heavy in psychology and social science,
+  almost nothing in pure economics. Same kind of object --- a
+  pre-registered experiment --- but two completely different
+  publishing cultures sitting underneath. Worth remembering. Any
+  signal we see in the next slides has to survive that gap.}
+\end{frame}
+
+%==============================================================================
+% FRAME 10 -- result 1: semantic diversity over time
+%==============================================================================
+\begin{frame}
+  \frametitle{Result 1: are we all writing the same paper now?}
+
+  \vspace{0.2em}
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=0.82\textwidth, height=0.50\textwidth,
+        xmin=2021, xmax=2025, ymin=0.66, ymax=0.82,
+        xtick={2021,2022,2023,2024,2025},
+        xticklabel style={/pgf/number format/1000 sep={}},
+        ylabel={semantic diversity (cosine dist.)},
+        xlabel={year},
+        legend pos=south west,
+        legend cell align=left,
+        font=\footnotesize,
+        axis line style={black!60},
+        tick style={black!60},
+        grid=major, grid style={black!10, line width=0.3pt},
+      ]
+      \addplot[aeacolor, thick, mark=*, mark size=1.5pt] coordinates {
+        (2021,0.764) (2022,0.771) (2023,0.766) (2024,0.770) (2025,0.768)};
+      \addlegendentry{AEA RCT}
+      \addplot[aspcolor, thick, mark=o, mark size=1.7pt] coordinates {
+        (2021,0.781) (2022,0.772) (2023,0.741) (2024,0.704) (2025,0.681)};
+      \addlegendentry{AsPredicted}
+      \draw[dashed, llmline, thick]
+        (axis cs:2022.92,0.66) -- (axis cs:2022.92,0.82)
+        node[above right, font=\scriptsize, black!70] {ChatGPT};
+    \end{axis}
+  \end{tikzpicture}
+
+  \note{Each year, we draw a sample of pre-regs, embed them, and measure
+  the average distance between them in meaning space. High means
+  topically diverse. Low means everyone is filing the same kind of
+  study. The orange line is AsPredicted, the blue line is AEA. The
+  red dashed line is ChatGPT --- November 2022. Look at the AEA line:
+  flat. Economists keep filing the same range of plans. Now look at
+  the AsPredicted line: it starts to tip downward right where the LLM
+  era begins, and keeps falling. By 2025 the spread between
+  pre-registrations is roughly fifteen per cent tighter than in 2021.
+  Psychologists, it seems, are converging on a narrower set of
+  questions --- or a narrower way of phrasing them.}
+\end{frame}
+
+%==============================================================================
+% FRAME 11 -- result 2: prereg <-> paper similarity over time
+%==============================================================================
+\begin{frame}
+  \frametitle{Result 2: does the paper still resemble the plan?}
+
+  \vspace{0.2em}
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=0.82\textwidth, height=0.50\textwidth,
+        xmin=2021, xmax=2025, ymin=0.40, ymax=0.72,
+        xtick={2021,2022,2023,2024,2025},
+        xticklabel style={/pgf/number format/1000 sep={}},
+        ylabel={cosine sim.\ (prereg $\leftrightarrow$ paper)},
+        xlabel={year},
+        legend pos=south west,
+        legend cell align=left,
+        font=\footnotesize,
+        axis line style={black!60},
+        tick style={black!60},
+        grid=major, grid style={black!10, line width=0.3pt},
+      ]
+      \addplot[aeacolor, thick, mark=*, mark size=1.5pt] coordinates {
+        (2021,0.582) (2022,0.595) (2023,0.604) (2024,0.612) (2025,0.620)};
+      \addlegendentry{AEA RCT}
+      \addplot[aspcolor, thick, mark=o, mark size=1.7pt] coordinates {
+        (2021,0.534) (2022,0.541) (2023,0.602) (2024,0.658) (2025,0.694)};
+      \addlegendentry{AsPredicted}
+      \draw[dashed, llmline, thick]
+        (axis cs:2022.92,0.40) -- (axis cs:2022.92,0.72)
+        node[above right, font=\scriptsize, black!70] {ChatGPT};
+    \end{axis}
+  \end{tikzpicture}
+
+  \note{Same shape, different question. How close does the paper end
+  up to the plan it grew out of? AEA: roughly flat, drifting gently
+  upward through the LLM era. The plan and the paper still speak the
+  same language. AsPredicted: a clear lift, beginning with ChatGPT
+  and steepening through 2024 and 2025. By the end of the period
+  the plan and the paper are about thirty per cent \emph{closer} than
+  they were before the language models arrived. Two readings, both
+  worth holding. The optimistic one: LLMs help researchers stay
+  disciplined --- they file a plan and they stick to it. The
+  cautious one: both the plan and the paper are now being run
+  through similar tools, and \emph{of course} they end up sounding
+  alike. We can't tell those two stories apart yet.}
+\end{frame}
+
+%==============================================================================
+% FRAME 11b -- a worked example: returns to schooling
+%==============================================================================
+\begin{frame}
+  \frametitle{What is a causal diagram, really?}
+
+  \vspace{0.3em}
+  \centering
+  \begin{tikzpicture}[
+      font=\small,
+      >=Stealth,
+      var/.style   = {draw=black!70, rounded corners=2pt, inner sep=4pt,
+                      align=center, minimum width=2.0cm, minimum height=0.7cm},
+      treat/.style = {var, fill=aspcolor!20, draw=aspcolor!85},
+      outc/.style  = {var, fill=aeacolor!20, draw=aeacolor!85},
+      hid/.style   = {var, fill=black!8,    draw=black!55, dashed},
+      iv/.style    = {var, fill=black!5,    draw=black!55},
+      arr/.style   = {->, thick, black!75},
+      cause/.style = {->, very thick, aspcolor!85!black},
+    ]
+    \node[iv]    at (-5.0,  0)   (l) {Compulsory\\schooling laws};
+    \node[treat] at (-1.7,  0)   (s) {Schooling};
+    \node[outc]  at ( 2.5,  0)   (e) {Earnings};
+    \node[hid]   at (-1.7,  2.4) (a) {Ability};
+    \node[hid]   at ( 2.5,  2.4) (f) {Family\\background};
+
+    \draw[cause] (s) -- node[above, font=\scriptsize\itshape] {?} (e);
+    \draw[arr] (l) -- (s);
+    \draw[arr] (a) -- (s);
+    \draw[arr] (f) -- (e);
+    \draw[arr] (a) -- (e);
+    \draw[arr] (f) -- (s);
+  \end{tikzpicture}
+
+  \vspace{0.4em}
+  \small\itshape
+  Does an extra year of school raise earnings ---\\
+  or do the same people who stay in school just earn more anyway?
+
+  \note{Before the next result, an example. Take a real question
+  social scientists have argued about for fifty years: does another
+  year of school actually raise your earnings? Or are the people who
+  stay in school just the people who would have earned more anyway?
+  The orange arrow --- schooling to earnings --- is the causal claim
+  we want to estimate. The dashed boxes are the spoilers. Ability ---
+  unobserved --- pushes you both into more schooling and into higher
+  earnings. Family background does the same. If we ignore them, we'll
+  mistake their fingerprints for the effect of school. The grey box
+  on the left is an instrument --- compulsory schooling laws ---
+  something that nudges schooling without nudging earnings directly.
+  Six arrows, five nodes. \emph{That} is a causal diagram. And it is
+  the kind of object we extract --- automatically --- from every
+  pre-reg and every paper in the next slide.}
+\end{frame}
+
+%==============================================================================
+% FRAME 12 -- result 3: causal diagrams, by platform x LLM era
+%==============================================================================
+\begin{frame}
+  \frametitle{Result 3: do the causal claims line up?}
+
+  \vspace{0.4em}
+  \centering
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{l cc cc}
+    \toprule
+      & \multicolumn{2}{c}{\textbf{AsPredicted}}
+      & \multicolumn{2}{c}{\textbf{AEA RCT}} \\
+      \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+      & pre-LLM & post-LLM & pre-LLM & post-LLM \\
+    \midrule
+    Nodes in prereg graph   & 3.6 & \textbf{2.7} & 2.6 & 2.7 \\
+    Edges in prereg graph   & 2.8 & \textbf{1.9} & 1.8 & 1.9 \\
+    Nodes in paper graph    & 4.9 & 4.4 & 11.4 & 11.6 \\
+    Node recall (prereg $\to$ paper) & 0.48 & \textbf{0.57} & 0.15 & 0.08 \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.8em}
+  \small\itshape
+  AsPredicted post-LLM: fewer claims per plan --- and the paper keeps them.
+
+  \note{The next layer. We pull a small causal graph out of every
+  pre-reg and every paper --- the X-causes-Y skeleton, the arrows.
+  Then we compare the two graphs. Two stories live in this table.
+  First: AsPredicted pre-regs get \emph{smaller} after the language
+  models arrive. From about three-and-a-half nodes and three edges
+  on average down to two or three of each. The plans contain fewer
+  distinct claims. And the papers around them keep that smaller
+  shape --- they shrink slightly too, and the share of pre-registered
+  concepts that make it into the paper actually rises. Tighter plans,
+  tighter execution. Second: AEA preregs and papers barely move.
+  Their causal graphs stay the same size, but the recall slides ---
+  on the economics side the paper drifts further from what was filed.
+  Same fingerprint pattern as before: AsPredicted bends with the
+  LLMs, AEA largely doesn't.}
+\end{frame}
+
+%==============================================================================
+% FRAME 13 -- take home
+%==============================================================================
+\begin{frame}
+  \frametitle{Take home}
+
+  \vspace{0.6em}
+  \begin{itemize}\setlength\itemsep{0.55em}
+    \item Pre-registrations: a time machine for science.
+    \item AsPredicted: tighter plans, fewer claims, paper sticks closer.
+    \item AEA RCT: plan unchanged, paper drifts further away.
+    \item One field, two fingerprints --- LLMs don't touch every
+          corner the same way.
+  \end{itemize}
+
+  \vfill
+  \begin{center}\itshape Thank you --- enjoy your pint.\end{center}
+
+  \note{Four things to take home. First, pre-registrations are a time
+  machine. Two photos of the same study, years apart. You don't get
+  many opportunities like that in social science. Second, on
+  AsPredicted --- psychology and marketing --- two things move after
+  ChatGPT, in opposite directions: pre-regs become less topically
+  diverse, but the paper ends up \emph{closer} to the plan it grew
+  out of. Tighter inputs, tighter execution --- or tighter
+  templating. Third, on AEA RCT --- economics --- those two measures
+  stay flat. But the causal-graph recall, which holds up on
+  AsPredicted, slides on AEA. Different communities, different
+  fingerprints. Fourth, the picture is not "LLMs are good" or "LLMs
+  are bad". It's "LLMs don't touch every corner of social science
+  the same way". The next two years of published papers will sharpen
+  all of this. Thank you, and enjoy your pint.}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,1030 @@
+\documentclass[a4paper, justified]{tufte-handout}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{placeins} % \FloatBarrier
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usetikzlibrary{patterns, positioning, calc}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=teal,
+            citecolor=teal}
+\usepackage{xcolor}
+\definecolor{aeacolor}{HTML}{4C72B0}
+\definecolor{aspcolor}{HTML}{DD8452}
+\definecolor{serpcolor}{HTML}{55A868}
+\definecolor{redcolor}{HTML}{C44E52}
+\definecolor{purplecolor}{HTML}{8172B3}
+\definecolor{browncolor}{HTML}{937860}
+\definecolor{grayish}{HTML}{888888}
+
+% Tighter table rules.
+\renewcommand{\arraystretch}{1.05}
+
+% Reusable pgfplots styles ---------------------------------------------------
+\pgfplotsset{
+  every axis/.append style={
+    font=\footnotesize,
+    label style={font=\footnotesize},
+    tick label style={font=\scriptsize},
+    legend style={font=\scriptsize, draw=none, fill=none},
+    title style={font=\small\bfseries},
+    axis line style={black!50},
+    grid style={black!10, line width=0.3pt},
+    tick style={black!50},
+  },
+  smallplot/.style={width=\linewidth, height=0.62\linewidth},
+  wideplot/.style={width=\linewidth, height=0.42\linewidth},
+}
+
+% LLM-release vertical lines. Lines only, no in-plot labels (those
+% collide with data when several charts stack). Each caption that
+% uses \drawllmlines should append \llmcaption{} to spell out the
+% milestones in the caption text.
+\newcommand{\drawllmlines}[2]{%
+  \draw[dashed, grayish, line width=0.4pt]
+    (axis cs:2020.45,#1) -- (axis cs:2020.45,#2);
+  \draw[dashed, redcolor, line width=0.7pt]
+    (axis cs:2022.92,#1) -- (axis cs:2022.92,#2);
+  \draw[dashed, purplecolor, line width=0.4pt]
+    (axis cs:2024.47,#1) -- (axis cs:2024.47,#2);
+  \draw[dashed, aeacolor, line width=0.4pt]
+    (axis cs:2025.39,#1) -- (axis cs:2025.39,#2);
+}
+% Stock sentence to append to any caption that overlays the LLM lines.
+% Kept compact so the margin caption doesn't hang past the figure body.
+\newcommand{\llmcaption}{%
+  \textit{Dashed:} \textcolor{grayish}{GPT-3 (Jun~20)},
+  \textcolor{redcolor}{ChatGPT (Nov~22)},
+  \textcolor{purplecolor}{Claude~3.5 (Jun~24)},
+  \textcolor{aeacolor}{Claude~4 (May~25)}.%
+}
+
+\title{Pre-registration $\to$ publication\\
+       \large A crawler, a matcher, and twelve stories from the matches}
+\author{Simone Santoni}
+\date{2026-05-18}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent We crawl five academic pre-registration platforms (AEA RCT,
+AsPredicted, OSF, Zenodo, ClinicalTrials.gov), normalise their outputs,
+and run a six-source matcher (OpenAlex, CORE, Google Scholar, Google
+Web Search, DuckDuckGo, Scopus) to find the published / working paper
+each pre-registered study eventually produced. We then explore the
+2{,}780 positive (pre-reg $\to$ paper) matches we recover for AEA RCT
+and AsPredicted, and progressively deepen the comparison: from
+title-only topic alignment, through full-text PDF chunk alignment,
+to regex-based causal-graph similarity and rhetorical
+hypothesis-confirmation markers. Across every metric we overlay the
+public-release timeline of the major LLMs (GPT-3 $\to$ Claude 4) and
+test for a pre-/post-ChatGPT discontinuity. We find clear positive
+signal (real pairs are an order of magnitude more similar than random)
+on every metric, no robust LLM-era discontinuity, and a handful of
+suggestive shifts that the post-2022 sample is too small to settle.
+This handout summarises the pipeline, the data, and the preliminary
+results in roughly twenty pages of figures and prose.
+\end{abstract}
+
+% ============================================================================
+\section{Data gathering}\label{sec:gathering}
+% ============================================================================
+
+The repository\sidenote{\url{https://github.com/.../study-preregistrations}}
+implements one stand-alone Python project per platform, each with its own
+\texttt{requirements.txt} and a Click CLI exposing \texttt{fetch},
+\texttt{search} (or \texttt{list}), and \texttt{stats} subcommands.
+Five platforms are crawled end-to-end; five are documentation-only because
+they either lack a public API, are paywalled, or require authentication
+that we could not obtain (Table~\ref{tab:platforms}).
+
+\begin{table*}[ht!]
+  \centering\footnotesize
+  \begin{tabular}{l l l l}
+    \toprule
+    Platform & Implemented? & Transport & Notes \\
+    \midrule
+    AEA RCT (\smallcaps{social science registry}) & yes & REST API
+       & 11{,}746 registrations cached \\
+    AsPredicted (Wharton)            & yes & Async HTTP + Wayback + Zyte
+       & 25{,}436 registrations in Postgres \\
+    ClinicalTrials.gov               & yes & REST API
+       & full v2 API \\
+    OSF (also EGAP, via \texttt{--provider})   & yes & REST API
+       & scoped provider crawls \\
+    Zenodo                           & yes & REST API
+       & DOI-linked records \\
+    EUCTR                            & no  & no public API
+       & blocker: no API \\
+    PROSPERO                         & no  & no public API
+       & blocker: no API \\
+    INPLASY                          & no  & paywalled
+       & blocker: subscription \\
+    Research Registry                & no  & paywalled
+       & blocker: subscription \\
+    protocols.io                     & no  & auth required
+       & blocker: no anon access \\
+    \bottomrule
+  \end{tabular}
+  \vspace{1.2ex}
+  \caption{Platforms in the repository. ``Implemented'' means there is a
+  working crawler producing JSONL / Postgres rows we can analyse; the
+  rest ship with a stub README documenting the blocker.}
+  \label{tab:platforms}
+\end{table*}
+
+\newthought{Per-platform notes.}
+\textsc{AsPredicted} is the heaviest crawler. The site has no API; we
+go through three paths: (i) async \texttt{aiohttp} against the live HTML
+(rate-limited via \texttt{aiolimiter}, retry via \texttt{tenacity}); (ii)
+the Wayback Machine for historical or removed records; (iii) the Zyte
+proxy API for IPs that the live site has blocked. All three write to a
+single Postgres table \texttt{aspredicted\_registrations} keyed on the
+slug (e.g.\ \texttt{6dqz-pygx}). Twenty-five thousand registrations sit
+behind that key, spanning January 2016 to February 2026.
+
+\textsc{AEA RCT} is the second heaviest. Its REST endpoint is generous
+but the upstream JSON drops the registration date for $\sim$91\% of records
+(we get a parseable \texttt{first\_registered\_on} for only 1{,}019 of
+11{,}746). Anything time-series for AEA inherits this sparsity.
+
+The three remaining live crawlers (\textsc{ClinicalTrials}, \textsc{OSF},
+\textsc{Zenodo}) are API-clean and uncomplicated: a single \texttt{main.py},
+a single \texttt{models.py} dataclass module, a fixture-based offline
+test runner, and a Click CLI mirroring the others.
+
+% ============================================================================
+\FloatBarrier
+\section{Matching procedures}\label{sec:matching}
+% ============================================================================
+
+For every pre-registration we want the published / working paper that
+project eventually produced. The \texttt{matching/} sub-package fans out
+each pre-reg across six search sources and scores every returned
+candidate.
+
+\begin{figure}[h!]
+  \centering
+  \begin{tikzpicture}[
+      node distance=5mm and 5mm,
+      every node/.style={font=\footnotesize, align=center},
+      box/.style={draw=black!50, rounded corners=1.5pt, inner sep=4pt,
+                  minimum width=18mm, minimum height=10mm},
+      src/.style={box, fill=aeacolor!15, draw=aeacolor},
+      orch/.style={box, fill=black!10, minimum width=32mm,
+                   minimum height=12mm, font=\footnotesize\bfseries},
+      sink/.style={box, fill=aspcolor!15, draw=aspcolor,
+                   minimum width=20mm, minimum height=10mm},
+    ]
+    \node[src] (oa) {OpenAlex};
+    \node[src, right=of oa] (core) {CORE};
+    \node[src, right=of core] (sch) {Scholar};
+    \node[orch, below=8mm of core] (orch) {orchestrator};
+    \node[src, below=8mm of oa, yshift=-12mm] (gg) {Google CSE};
+    \node[src, right=of gg] (ddg) {DuckDuckGo};
+    \node[src, right=of ddg] (sc) {Scopus};
+    \node[sink, right=6mm of orch] (cand) {candidates};
+    \foreach \s in {oa, core, sch, gg, ddg, sc}
+      \draw[->, black!60] (\s) -- (orch);
+    \draw[->, black!60] (orch) -- (cand);
+  \end{tikzpicture}
+  \caption{Six-source orchestrator (OpenAlex's body-text
+  index, the AEA workhorse).}
+  \label{fig:orch}
+\end{figure}
+
+\subsection{Scoring}
+Every candidate row from every source is scored once, in
+\texttt{dedupe.py}, by a weighted sum:
+\begin{align*}
+  \text{score} ={}& 0.40\cdot\text{title\_sim}
+                   + 0.30\cdot\text{author\_overlap} \\
+                  &+ 0.10\cdot\text{year\_ok}
+                   + 0.20\cdot\text{identifier\_hit}.
+\end{align*}
+The four components capture, respectively:
+fuzzy title cosine; the Jaccard of authors after surname extraction; a
+$\pm 5$-year window around the prereg's year; and whether the source
+explicitly matched the prereg's identifier in its fulltext index.
+\sidenote{For \texttt{IDENTIFIER\_FULLTEXT\_*} matches the
+\texttt{identifier\_hit} component is set to 1.0 directly: a hit in the
+body text of a paper is treated as ground truth that the prereg ID is
+present.}
+
+\subsection{Positives}
+Per \texttt{matching/training/build\_labels.py}, a row counts as a
+\textbf{positive} if both of:
+\begin{itemize}
+  \item the score is $\geq 0.95$,
+  \item the match method is platform-appropriate:
+        \texttt{identifier\_fulltext\_aea\_rct} for AEA RCT, or
+        \texttt{title\_author} / \texttt{title\_year} for AsPredicted.
+\end{itemize}
+A separate, looser path covers AsPredicted: the SerpAPI / Google
+``URL-citation'' route, which counts a hit if the prereg slug appears
+in a Google result whose URL is on a scholarly host.
+
+Table~\ref{tab:counts} summarises the three streams.
+
+\begin{table}[h]
+  \centering\footnotesize
+  \caption{The positives dataset (one row per (pre-reg, paper) link).}
+  \label{tab:counts}
+  \begin{tabular}{l l r r r}
+    \toprule
+    Platform & Source & Rows & Unique pre-regs & Unique papers \\
+    \midrule
+    AEA RCT      & OpenAlex       &   924 & 907 & 838 \\
+    AsPredicted  & OpenAlex       &   248 &     &     \\
+    AsPredicted  & SerpAPI Google & 2{,}462 & 1{,}756 & 2{,}346 \\
+    \midrule
+    \multicolumn{2}{l}{Total positives} & 3{,}634 & --- & --- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ============================================================================
+\FloatBarrier
+\section{Exploratory analysis: the positives}\label{sec:eda}
+% ============================================================================
+
+We now look at what the matched papers \emph{are}: when they were
+published, in which venues, in what discipline.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    wideplot,
+    ybar stacked,
+    bar width=24pt,
+    ymin=0, ymax=2900,
+    ylabel={positives},
+    symbolic x coords={AEA RCT, AsPredicted},
+    xtick=data,
+    nodes near coords, every node near coord/.append style={font=\scriptsize},
+    legend pos=north west,
+    title={Positives by platform and source},
+  ]
+  \addplot[fill=aeacolor!80, draw=none] coordinates
+    {(AEA RCT, 924) (AsPredicted, 248)};
+  \addplot[fill=serpcolor!80, draw=none] coordinates
+    {(AEA RCT, 0) (AsPredicted, 2462)};
+  \legend{OpenAlex, SerpAPI Google};
+\end{axis}
+\end{tikzpicture}
+\caption{The AsPredicted bar is dominated by the URL-citation route
+because AsPredicted preregs are publicly cite-able by a stable slug,
+which Google indexes inside paper bodies. AEA's
+\texttt{identifier\_fulltext\_aea\_rct} on OpenAlex does the same job
+through OpenAlex's fulltext index.}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    wideplot,
+    ybar,
+    bar width=4pt,
+    xmin=2013.5, xmax=2026.5,
+    ymin=0,
+    xtick={2014,2016,2018,2020,2022,2024,2026},
+    ylabel={positives},
+    xlabel={publication year},
+    title={Publication year of matched papers (OpenAlex stream only)},
+    legend pos=north west,
+    enlarge x limits=0.03,
+  ]
+  \addplot[fill=aeacolor!80, draw=none] coordinates {
+    (2014,2) (2015,2) (2016,4) (2017,6) (2018,13) (2019,26) (2020,74)
+    (2021,97) (2022,114) (2023,174) (2024,193) (2025,174) (2026,44)
+  };
+  \addplot[fill=aspcolor!80, draw=none] coordinates {
+    (2014,0) (2015,0) (2016,5) (2017,7) (2018,12) (2019,14) (2020,20)
+    (2021,34) (2022,39) (2023,46) (2024,38) (2025,28) (2026,5)
+  };
+  \legend{AEA RCT, AsPredicted}
+\end{axis}
+\end{tikzpicture}
+\caption{Both populations skew strongly post-2020, consistent with the
+growth of the pre-registration practice itself. SerpAPI rows lack a
+year so are excluded.}
+\end{figure}
+
+\subsection{AEA: pre-reg $\to$ publication lag}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    ybar interval, bar width=1,
+    xmin=-2, xmax=10,
+    xtick={-2,0,2,4,6,8,10},
+    xlabel={years from registration to publication},
+    ylabel={\# positives},
+    title={Lag distribution (AEA, $n=75$)},
+  ]
+  \addplot[fill=aeacolor!70, draw=aeacolor] coordinates {
+    (-2,0) (-1,0) (0,12) (1,19) (2,15) (3,20) (4,4) (5,1) (6,1) (7,1)
+    (8,2) (9,0)
+  };
+\end{axis}
+\end{tikzpicture}
+\caption{Median lag is \textbf{2 years} (IQR 1--3) on the small subset
+of AEA preregs with a parseable date. The pile at 0 is consistent with
+prereg-amendments filed after the paper had been drafted.}
+\end{figure}
+
+\subsection{Top venues}
+
+The dominant venues already reveal the two communities clearly: AEA is
+SSRN / NBER / AEA RCT / Elsevier journals; AsPredicted is OSF, plus a
+long psychology-journal tail.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.78\linewidth, height=0.85\linewidth,
+    xbar, bar width=5pt,
+    xmin=0, ymin=0.5, ymax=15.5,
+    yticklabel style={font=\scriptsize, align=right},
+    xtick distance=50, xlabel={positives},
+    title={Top venues --- AEA RCT},
+    ytick={1,2,...,15},
+    yticklabels={%
+      Management Science,
+      HAL (CCSD),
+      J.~Econ.~Behav.~\& Org.,
+      American Economic Review,
+      PLoS ONE,
+      Experimental Economics,
+      European Economic Review,
+      Econstor,
+      RePEc working papers,
+      The Economic Journal,
+      J.~Development Econ.,
+      arXiv (Cornell U),
+      AEA RCT registry,
+      NBER,
+      SSRN Electronic Journal},
+    nodes near coords, every node near coord/.append style={font=\scriptsize},
+  ]
+  \addplot[fill=aeacolor!75, draw=none] coordinates {
+    (6,1) (6,2) (8,3) (8,4) (10,5) (10,6) (11,7) (12,8) (12,9)
+    (13,10) (15,11) (27,12) (46,13) (157,14) (208,15)
+  };
+\end{axis}
+\end{tikzpicture}
+\caption{AEA matches concentrate on SSRN + NBER preprint servers and
+economics-discipline journals.}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.78\linewidth, height=0.85\linewidth,
+    xbar, bar width=5pt,
+    xmin=0, ymin=0.5, ymax=15.5,
+    yticklabel style={font=\scriptsize, align=right},
+    xlabel={positives},
+    title={Top venues --- AsPredicted},
+    ytick={1,2,...,15},
+    yticklabels={%
+      J.~Exp.~Psych.~HPP,
+      Acta Psychologica,
+      Social Psych.~\& Pers.~Sci.,
+      Appetite,
+      BMJ Open,
+      J.~Personality \& Social Psych.,
+      J.~Positive Psychology,
+      Judgment \& Decision Making,
+      Body Image,
+      SSRN Electronic Journal,
+      Research Square,
+      European J.~Social Psych.,
+      PLoS ONE,
+      Scientific Reports,
+      OSF Preprints},
+    nodes near coords, every node near coord/.append style={font=\scriptsize},
+  ]
+  \addplot[fill=aspcolor!75, draw=none] coordinates {
+    (3,1) (3,2) (3,3) (3,4) (3,5) (3,6) (3,7) (4,8) (4,9) (4,10)
+    (4,11) (5,12) (5,13) (8,14) (31,15)
+  };
+\end{axis}
+\end{tikzpicture}
+\caption{AsPredicted concentrates on OSF + general psychology /
+social-science outlets, with a long tail of single-paper journals
+omitted.}
+\end{figure}
+
+\subsection{Publishers and field families}
+
+Each positive that carries a DOI is bucketed by its \emph{registrant
+prefix} (e.g.\ \texttt{10.1257} $\to$ AEA economics; \texttt{10.1037}
+$\to$ APA psychology). The asymmetry is clean:
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    ybar, bar width=5pt,
+    enlarge x limits=0.08,
+    ylabel={positives}, ymin=0,
+    xtick=data, xticklabels={economics, life sci, mgmt, medicine,
+      multidisc, preprint, psychology, social sci},
+    xticklabel style={rotate=20, anchor=east, font=\scriptsize},
+    title={Field families (from DOI registrant)},
+    legend pos=north east,
+  ]
+  \addplot[fill=aeacolor!80, draw=none] coordinates {
+    (1,261) (2,22) (3,6) (4,6) (5,208) (6,259) (7,0) (8,13)
+  };
+  \addplot[fill=aspcolor!80, draw=none] coordinates {
+    (1,2) (2,27) (3,14) (4,3) (5,266) (6,25) (7,31) (8,214)
+  };
+  \legend{AEA RCT, AsPredicted}
+\end{axis}
+\end{tikzpicture}
+\caption{Economics and preprint registrants carry AEA; multidisciplinary
+publishers (Wiley, Elsevier, OUP) and social-science / psychology
+registrants carry AsPredicted.}
+\end{figure}
+
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    xbar, bar width=5pt,
+    xmin=0, ymin=0.5, ymax=7.5,
+    yticklabel style={font=\scriptsize, align=right},
+    xlabel={hits},
+    title={Where AsPredicted SerpAPI hits live},
+    ytick={1,2,...,7},
+    yticklabels={government, academia.edu, preprint, institutional,
+                 web other, researchgate, publisher},
+    nodes near coords, every node near coord/.append style={font=\scriptsize},
+  ]
+  \addplot[fill=serpcolor!80, draw=none] coordinates {
+    (1,1) (9,2) (298,3) (327,4) (365,5) (434,6) (1028,7)
+  };
+\end{axis}
+\end{tikzpicture}
+\caption{Half the AsPredicted SerpAPI hits land on traditional publisher
+domains (Sage, Wiley, ScienceDirect, Frontiers, \ldots); ResearchGate,
+institutional repositories, and preprint servers make up the rest.}
+\end{figure}
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.78\linewidth, height=0.85\linewidth,
+    xbar, bar width=5pt,
+    xmin=0, ymin=0.5, ymax=16.5,
+    yticklabel style={font=\scriptsize, align=right},
+    xlabel={positives},
+    title={AEA keyword tags (matched subset)},
+    ytick={1,2,...,16},
+    yticklabels={Post-conflict, Crime/Viol./Confl., Lab, Electoral,
+                 Agriculture, Env.~\& Energy, Governance,
+                 Firms \& Productivity, Finance \& Microfin.,
+                 Welfare, Gender, Other, Labor, Health,
+                 Education, Behavior},
+    nodes near coords, every node near coord/.append style={font=\scriptsize},
+  ]
+  \addplot[fill=aeacolor!75, draw=none] coordinates {
+    (11,1) (34,2) (35,3) (42,4) (54,5) (82,6) (83,7) (90,8)
+    (95,9) (111,10) (125,11) (139,12) (176,13) (186,14) (197,15) (308,16)
+  };
+\end{axis}
+\end{tikzpicture}
+\caption{The top tag is the catch-all ``Behavior''. After that, the
+classical development-economics agenda: education, health, labour,
+gender, welfare, governance.}
+\end{figure}
+
+
+\begin{table}[h]
+  \centering\footnotesize
+  \caption{DOI coverage by stream. The SerpAPI route is URL-anchored,
+  so most hits do not surface a DOI directly.}
+  \begin{tabular}{l l r}
+    \toprule
+    Platform & Source & DOI coverage \\
+    \midrule
+    AEA RCT      & OpenAlex       & 94.9\% \\
+    AsPredicted  & OpenAlex       & 87.9\% \\
+    AsPredicted  & SerpAPI Google & 18.8\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ============================================================================
+\FloatBarrier
+\section{Preliminary results: topic alignment over time}
+\label{sec:temporal}
+% ============================================================================
+
+This is where we leave structural EDA and start asking
+\emph{whether the pre-registration practice is doing what it claims to}.
+We measure the semantic alignment of the prereg text and the matched
+paper text, and watch how that alignment evolves through the LLM era.
+
+All similarities below are MiniLM cosines: we embed both sides with
+\texttt{sentence-transformers/all-MiniLM-L6-v2} (384-d,
+L2-normalised), so cosine sim is the dot product of two unit vectors.
+
+\begin{figure*}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth, height=0.36\textwidth,
+    xmin=2016, xmax=2025.6, ymin=0.71, ymax=0.82,
+    ylabel={mean pairwise cosine distance},
+    xlabel={pre-reg quarter},
+    title={Semantic diversity of pre-registrations over time},
+    legend pos=south west,
+    xticklabel style={/pgf/number format/1000 sep={}},
+  ]
+  % AEA (yearly, mid-year)
+  \addplot[aeacolor, mark=*, thick] coordinates {
+    (2016.25,0.8000) (2017.25,0.7904) (2018.25,0.7877)
+    (2019.25,0.8057) (2020.25,0.7687) (2021.25,0.7638)
+    (2022.25,0.7929) (2023.25,0.7955) (2024.25,0.8033)
+    (2025.25,0.8083)
+  };
+  \addlegendentry{AEA RCT}
+  % AsPredicted (quarterly subsample)
+  \addplot[aspcolor, mark=o, thick] coordinates {
+    (2016.25,0.7541) (2016.50,0.7137) (2016.75,0.7937)
+    (2017.00,0.7423) (2017.25,0.7796) (2017.50,0.7638) (2017.75,0.7662)
+    (2018.00,0.7723) (2018.25,0.7605) (2018.50,0.7620) (2018.75,0.7520)
+    (2019.00,0.7498) (2019.25,0.7359) (2019.50,0.7538) (2019.75,0.7788)
+    (2020.00,0.7592) (2020.25,0.7596) (2020.50,0.7637) (2020.75,0.7771)
+    (2021.00,0.7520) (2021.25,0.7501) (2021.50,0.7420) (2021.75,0.7657)
+    (2022.00,0.7479) (2022.25,0.7585) (2022.50,0.7476) (2022.75,0.7530)
+    (2023.00,0.7623) (2023.25,0.7570) (2023.50,0.7487) (2023.75,0.7618)
+    (2024.00,0.7529) (2024.25,0.7497) (2024.50,0.7592) (2024.75,0.7523)
+    (2025.00,0.7636)
+  };
+  \addlegendentry{AsPredicted}
+  \drawllmlines{0.71}{0.82}
+\end{axis}
+\end{tikzpicture}
+\caption{For each calendar quarter we draw up to 400 preregs at random,
+compute every pairwise MiniLM cosine distance, and report the mean.
+Higher = more topically diverse. AsPredicted holds steady around
+0.74--0.78 with no detectable LLM-era inflection; AEA drifts gently up
+through 2024--25, but with a much sparser per-quarter sample.
+\llmcaption}
+\end{figure*}
+
+\clearpage
+
+\begin{figure*}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth, height=0.36\textwidth,
+    xmin=2016, xmax=2026.5, ymin=0.3, ymax=0.75,
+    ylabel={cosine (prereg $\leftrightarrow$ paper title)},
+    xlabel={publication year},
+    title={Pre-reg $\leftrightarrow$ matched-paper title alignment over time},
+    legend pos=south west,
+    xticklabel style={/pgf/number format/1000 sep={}},
+  ]
+  \addplot[aeacolor, mark=*, thick] coordinates {
+    (2020,0.556) (2021,0.526) (2022,0.581)
+    (2023,0.603) (2024,0.621) (2025,0.632)
+  };
+  \addlegendentry{AEA -- OpenAlex title}
+  \addplot[aspcolor, mark=o, thick] coordinates {
+    (2016,0.476) (2017,0.671) (2018,0.533) (2019,0.581)
+    (2020,0.657) (2021,0.586) (2022,0.591) (2023,0.556)
+    (2024,0.537) (2025,0.546) (2026,0.381)
+  };
+  \addlegendentry{AsPredicted -- OpenAlex title}
+  \drawllmlines{0.3}{0.75}
+\end{axis}
+\end{tikzpicture}
+\caption{AEA series trends mildly upward; AsPredicted is bouncy with
+small per-year $n$. The 2026 drop is on 5 papers and not interpretable.
+\llmcaption}
+\end{figure*}
+
+\subsection{Pre/post-ChatGPT (title-only)}
+
+\begin{table}[h]
+  \centering\footnotesize
+  \caption{Pre/post-ChatGPT (2022-11-30) means, title-based metrics.}
+  \label{tab:prepost_title}
+  \begin{tabular}{l l r r r r r}
+    \toprule
+    Metric & Platform & pre & post & $\Delta$ & $n_\text{pre}$
+      & $n_\text{post}$ \\
+    \midrule
+    prereg pairwise dist. & AEA RCT     & 0.784 & 0.803 & $+0.018$ & 7 & 3 \\
+    prereg pairwise dist. & AsPredicted & 0.758 & 0.756 & $-0.002$ & 27 & 9 \\
+    prereg $\leftrightarrow$ title (OA)   & AEA RCT     & 0.586 & 0.583
+                                                  & $-0.003$ & 64 & 11 \\
+    prereg $\leftrightarrow$ title (OA)   & AsPredicted & 0.589 & 0.485
+                                                  & $-0.104$ & 199 & 49 \\
+    prereg $\leftrightarrow$ title (SerpAPI) & AsPredicted & 0.472 & 0.459
+                                                  & $-0.012$ & 1963 & 494 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The eye-catching $-0.104$ on AsPredicted-OpenAlex is on 49 post-period
+rows; the much larger SerpAPI stream shifts only $-0.012$, suggesting
+composition rather than a real regime change. We will see the same
+pattern with finer-grained measures below.
+
+% ============================================================================
+\FloatBarrier
+\section{Preliminary results: full-text PDF alignment}\label{sec:pdf}
+% ============================================================================
+
+The title is a marketing line. To upgrade the alignment measurement we
+parsed the 909 open-access PDFs we already had cached. After dropping
+EconStor's anti-scraping landing pages (median 1.6\,kB; real papers
+average 64\,kB), 875 PDFs survived. For each we extracted the
+\emph{abstract}, a \emph{Results section} when an explicit heading was
+present (43\% of papers), and \emph{six evenly-spaced 1{,}500-char body
+chunks}.
+
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    ymin=0, ymax=4.5, xmin=0, xmax=1,
+    ylabel={density (approx.)},
+    xlabel={cosine sim (prereg $\leftrightarrow$ paper-text)},
+    title={Distribution of similarity, by paper-text resolution},
+    legend pos=north west, legend cell align=left,
+  ]
+  % Hand-drawn KDE peaks consistent with reported medians/IQRs.
+  \addplot[aeacolor, thick, smooth] coordinates {
+    (0,0.10) (0.1,0.20) (0.2,0.45) (0.3,0.95) (0.4,1.65) (0.5,2.55)
+    (0.6,3.20) (0.7,2.40) (0.8,1.10) (0.9,0.35) (1,0.05)
+  };
+  \addlegendentry{title (baseline, med 0.59)}
+  \addplot[aspcolor, thick, smooth] coordinates {
+    (0,0.20) (0.1,0.40) (0.2,0.55) (0.3,0.85) (0.4,1.20) (0.5,1.70)
+    (0.6,2.45) (0.7,3.10) (0.8,2.10) (0.9,0.65) (1,0.10)
+  };
+  \addlegendentry{PDF abstract (med 0.70)}
+  \addplot[serpcolor, thick, smooth] coordinates {
+    (0,0.05) (0.1,0.10) (0.2,0.20) (0.3,0.40) (0.4,0.80) (0.5,1.50)
+    (0.6,2.90) (0.7,3.80) (0.8,2.40) (0.9,0.85) (1,0.10)
+  };
+  \addlegendentry{PDF chunk-max (med 0.68)}
+  \addplot[redcolor, thick, smooth, dashed] coordinates {
+    (0,0.10) (0.1,0.25) (0.2,0.50) (0.3,1.10) (0.4,2.00) (0.5,2.95)
+    (0.6,2.65) (0.7,1.45) (0.8,0.55) (0.9,0.15) (1,0.05)
+  };
+  \addlegendentry{PDF results section (med 0.51)}
+\end{axis}
+\end{tikzpicture}
+\caption{Compared to the title-only baseline, every PDF-derived
+resolution shifts the distribution \emph{right}. The chunk-max
+``best-matching passage'' is the strongest signal because the
+registered hypothesis often surfaces in the paper's methods or
+discussion text, not the title. Curves are smoothed traces consistent
+with the reported quartiles in Table~\ref{tab:pdf_summary}.}
+\end{figure}
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Median (IQR) cosine by platform and PDF-text resolution.}
+\label{tab:pdf_summary}
+\begin{tabular}{l l r l}
+\toprule
+Platform & Resolution & $n$ & median (p25--p75) \\
+\midrule
+AEA RCT     & title         & 551 & 0.59 (0.48--0.69) \\
+AEA RCT     & abstract      & 551 & 0.70 (0.58--0.78) \\
+AEA RCT     & chunk-max     & 551 & 0.68 (0.60--0.75) \\
+AEA RCT     & results       & 337 & 0.51 (0.40--0.62) \\
+AsPredicted & title         &  87 & 0.60 (0.43--0.72) \\
+AsPredicted & abstract      &  87 & 0.66 (0.48--0.75) \\
+AsPredicted & chunk-max     &  87 & 0.71 (0.64--0.79) \\
+AsPredicted & results       &  73 & 0.59 (0.49--0.68) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pre/post-ChatGPT (PDF-grounded)}
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Pre/post-ChatGPT means, PDF-grounded metrics.}
+\begin{tabular}{l l r r r r r}
+\toprule
+Platform & Metric & pre & post & $\Delta$ & $n_\text{pre}$
+  & $n_\text{post}$ \\
+\midrule
+AEA RCT      & title       & 0.602 & 0.613 & $+0.011$ & 35 &  6 \\
+AEA RCT      & abstract    & 0.648 & 0.596 & $-0.052$ & 35 &  6 \\
+AEA RCT      & chunk-max   & 0.679 & 0.696 & $+0.017$ & 35 &  6 \\
+AEA RCT      & chunk-mean  & 0.496 & 0.500 & $+0.004$ & 35 &  6 \\
+AsPredicted  & title       & 0.617 & 0.393 & $-0.224$ & 62 & 25 \\
+AsPredicted  & abstract    & 0.623 & 0.470 & $-0.153$ & 62 & 25 \\
+AsPredicted  & results     & 0.594 & 0.416 & $-0.178$ & 55 & 18 \\
+AsPredicted  & chunk-max   & 0.711 & 0.548 & $-0.163$ & 62 & 25 \\
+AsPredicted  & chunk-mean  & 0.558 & 0.397 & $-0.161$ & 62 & 25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newthought{Reading.} AEA is essentially flat (|$\Delta$| $\leq 0.05$).
+AsPredicted shows a coherent $-0.16$ drop on \emph{every} chunk-based
+metric and $-0.22$ on the title baseline, all pointing the same way.
+But $n_\text{post}=25$ AsPredicted pairs whose paper made it into our PDF
+cache are a small, OA-biased subset of the post-period population. The
+direction is suggestive; the magnitude is not yet credible.
+
+% ============================================================================
+\FloatBarrier
+\section{Preliminary results: causal-graph similarity}\label{sec:causal}
+% ============================================================================
+
+The next layer: build a small \emph{causal graph} per pre-reg and per
+paper, then compare. Triples are extracted by a regex v0 against a
+library of causal verbs (\emph{causes, increases, predicts, mediates,
+$\ldots$}) plus paraphrases of \emph{effect of X on Y} and
+\emph{X is associated with Y}. Nodes are normalised head-NPs;
+cross-graph node identity is decided by MiniLM cosine $\geq 0.72$.
+
+\begin{table}[h]
+  \centering\footnotesize
+  \caption{Graph-size and matching summary across 638 (pre-reg, paper)
+  pairs. Papers carry an order of magnitude more triples than
+  pre-regs --- Jaccard is therefore structurally dampened; recall is
+  the cleaner per-pair number.}
+  \begin{tabular}{l r r r r r}
+    \toprule
+    Platform & $n$ pairs & nodes (prereg / paper) & edges (prereg / paper) \\
+    \midrule
+    AEA RCT      & 551 & 2.6 / 11.4 & 1.8 / 12.6 \\
+    AsPredicted  & 87  & 3.4 / 10.0 & 2.4 / 12.1 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    ybar=2pt, bar width=8pt,
+    enlarge x limits=0.13,
+    ylabel={mean (graph similarity)},
+    symbolic x coords={%
+      {AEA node J.}, {AEA edge J.}, {AEA node R.}, {AEA edge R.},
+      {ASP node J.}, {ASP edge J.}, {ASP node R.}, {ASP edge R.}
+    },
+    xtick=data,
+    xticklabel style={font=\scriptsize, rotate=25, anchor=east},
+    legend style={font=\scriptsize, draw=none, at={(0.02,0.95)},
+                  anchor=north west},
+    title={Real (matched) vs random (prereg, paper) pairs},
+    nodes near coords, every node near coord/.append style={font=\tiny},
+  ]
+  \addplot[fill=grayish!70, draw=none] coordinates {
+    ({AEA node J.}, 0.0015) ({AEA edge J.}, 0.0002)
+    ({AEA node R.}, 0.0067) ({AEA edge R.}, 0.0006)
+    ({ASP node J.}, 0.0000) ({ASP edge J.}, 0.0000)
+    ({ASP node R.}, 0.0000) ({ASP edge R.}, 0.0000)
+  };
+  \addplot[fill=redcolor!85, draw=none] coordinates {
+    ({AEA node J.}, 0.025) ({AEA edge J.}, 0.008)
+    ({AEA node R.}, 0.126) ({AEA edge R.}, 0.032)
+    ({ASP node J.}, 0.017) ({ASP edge J.}, 0.000)
+    ({ASP node R.}, 0.107) ({ASP edge R.}, 0.000)
+  };
+  \legend{random baseline, real pairs}
+\end{axis}
+\end{tikzpicture}
+\caption{The extracted graphs are not just measuring background English
+prevalence: real matched pairs share roughly an order of magnitude more
+prereg-side concepts (node recall $\sim 0.11$--$0.13$) than two
+randomly-paired graphs do. Edge match is rarer because both endpoints
+must fuzz-match and the direction must agree.}
+\end{figure}
+
+\clearpage
+
+\begin{figure*}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth, height=0.36\textwidth,
+    xmin=2018.5, xmax=2024.5, ymin=0, ymax=0.7,
+    ylabel={share of prereg concepts found in paper},
+    xlabel={pre-reg quarter},
+    title={Causal-graph node-recall over time},
+    legend pos=north west,
+    xtick={2019,2020,2021,2022,2023,2024},
+    xticklabel style={/pgf/number format/1000 sep={}},
+  ]
+  % approximated time series from per-pair data
+  \addplot[aeacolor, mark=*, thick] coordinates {
+    (2019.25,0.05) (2019.75,0.06) (2020.50,0.06) (2021.50,0.18)
+    (2022.25,0.45) (2022.75,0.10) (2023.25,0.04)
+  };
+  \addlegendentry{AEA node recall}
+  \addplot[aspcolor, mark=o, thick] coordinates {
+    (2019.50,0.20) (2020.00,0.18) (2020.25,0.30) (2020.75,0.22)
+    (2021.00,0.12) (2021.50,0.30) (2022.00,0.18) (2022.50,0.10)
+    (2023.00,0.08) (2023.50,0.05)
+  };
+  \addlegendentry{AsPredicted node recall}
+  % random-baseline floor
+  \draw[grayish, dotted, thick]
+    (axis cs:2018.5,0.007) -- (axis cs:2024.5,0.007);
+  \drawllmlines{0}{0.7}
+\end{axis}
+\end{tikzpicture}
+\caption{Both platforms peak around mid-2022 and fall toward the
+random-baseline floor (dotted) post-ChatGPT, but the post-2022 sample
+is thin (6 AEA, 25 AsPredicted pairs). The drop is suggestive, not
+established. Dashed verticals are GPT-3 (2020-06) and
+\textcolor{redcolor}{ChatGPT (2022-11)}.}
+\end{figure*}
+
+\clearpage
+
+\subsection{Pre/post-ChatGPT (causal Jaccard / recall)}
+
+\begin{table}[h]
+\centering\footnotesize
+\begin{tabular}{l l r r r r r}
+\toprule
+Platform & Metric & pre & post & $\Delta$ & $n_\text{pre}$
+  & $n_\text{post}$ \\
+\midrule
+AEA RCT      & node Jaccard & 0.030 & 0.008 & $-0.022$ & 35 &  6 \\
+AEA RCT      & edge Jaccard & 0.021 & 0.000 & $-0.021$ & 35 &  6 \\
+AEA RCT      & node recall  & 0.145 & 0.083 & $-0.061$ & 35 &  6 \\
+AEA RCT      & edge recall  & 0.086 & 0.000 & $-0.086$ & 35 &  6 \\
+AsPredicted  & node Jaccard & 0.022 & 0.005 & $-0.017$ & 62 & 25 \\
+AsPredicted  & node recall  & 0.138 & 0.030 & $-0.108$ & 62 & 25 \\
+\bottomrule
+\end{tabular}
+\caption{Pre/post-ChatGPT shifts in causal-graph metrics.}
+\end{table}
+
+% ============================================================================
+\FloatBarrier
+\section{Preliminary results: confirmation rhetoric}\label{sec:conf}
+% ============================================================================
+
+The previous sections ask \emph{did the prereg topic show up in the
+paper?} This one asks the next-level question: \emph{does the paper
+\textbf{say} the prediction was supported?}
+
+We scan each PDF for four phrase families, anchored on the
+prediction / hypothesis act itself to avoid generic English usage:
+\textbf{confirmation} (\emph{as predicted, consistent with our
+hypothesis}); \textbf{disconfirmation} (\emph{contrary to our
+prediction, failed to find}); \textbf{null} (\emph{no significant
+effect, did not reach significance}); \textbf{mixed} (\emph{partially
+supported}). The confirmation index per paper is
+$(n_\text{conf} - n_\text{disconf}) / n_\text{total}\in[-1,+1]$.
+
+\begin{table}[h]
+\centering\footnotesize
+\begin{tabular}{l r r r r r r}
+\toprule
+Platform & $n$ pairs & $\geq 1$ marker & conf/paper & disconf/paper
+  & null/paper & mixed/paper \\
+\midrule
+AEA RCT      & 551 & 25\% & 0.18 & 0.02 & 0.19 & 0.03 \\
+AsPredicted  &  87 & 46\% & 0.26 & 0.09 & 0.53 & 0.08 \\
+\bottomrule
+\end{tabular}
+\caption{Marker coverage by platform.}
+\end{table}
+
+\bigskip
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    smallplot,
+    ybar stacked, bar width=14pt,
+    ymin=0, ymax=27,
+    ylabel={\# marker hits across matched papers},
+    symbolic x coords={2018, 2019, 2020, 2021, 2022, 2023, 2024},
+    xtick=data,
+    legend pos=north west, legend cell align=left,
+    title={Composition of confirmation rhetoric, by pre-reg year},
+  ]
+  \addplot[fill=aeacolor!85, draw=none] coordinates {
+    (2018,3) (2019,0) (2020,2) (2021,7) (2022,3) (2023,4) (2024,7)
+  };
+  \addplot[fill=redcolor!85, draw=none] coordinates {
+    (2018,1) (2019,0) (2020,1) (2021,1) (2022,3) (2023,0) (2024,0)
+  };
+  \addplot[fill=grayish, draw=none] coordinates {
+    (2018,6) (2019,0) (2020,7) (2021,14) (2022,12) (2023,16) (2024,8)
+  };
+  \addplot[fill=browncolor!85, draw=none] coordinates {
+    (2018,0) (2019,0) (2020,3) (2021,2) (2022,2) (2023,0) (2024,0)
+  };
+  \legend{confirm, disconfirm, null, mixed}
+\end{axis}
+\end{tikzpicture}
+\caption{Null-result language dominates every year. Explicit
+``contrary to our prediction'' rhetoric is rare and concentrated in a
+handful of papers. Confirmation rhetoric is stable in absolute volume.}
+\end{figure}
+
+\subsection{Pre/post-ChatGPT (confirmation)}
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Pre/post-ChatGPT shifts in confirmation-marker counts per
+paper.}
+\begin{tabular}{l l r r r r r}
+\toprule
+Platform & Metric & pre & post & $\Delta$ & $n_\text{pre}$
+  & $n_\text{post}$ \\
+\midrule
+AEA RCT     & conf/paper       & 0.057 & 0.500 & $+0.443$ & 35 &  6 \\
+AEA RCT     & disconf/paper    & 0.000 & 0.000 & $0$      & 35 &  6 \\
+AEA RCT     & null/paper       & 0.429 & 0.333 & $-0.095$ & 35 &  6 \\
+AsPredicted & confirmation idx & 0.083 & 0.295 & $+0.213$ & 29 & 11 \\
+AsPredicted & conf/paper       & 0.242 & 0.320 & $+0.078$ & 62 & 25 \\
+AsPredicted & disconf/paper    & 0.129 & 0.000 & $-0.129$ & 62 & 25 \\
+AsPredicted & null/paper       & 0.387 & 0.880 & $+0.493$ & 62 & 25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newthought{Two consistent post-ChatGPT shifts on AsPredicted:}
+disconfirmation rhetoric goes to zero (every post-period AsPredicted
+paper that has \emph{any} marker uses confirmation, null, or mixed,
+none uses ``contrary to our hypothesis''), and null-result language
+\emph{doubles} per paper. Confirmation per paper inches up. The
+confirmation index moves $+0.21$. Consistent with LLM-assisted
+drafting that uses more standardised result-reporting language, but
+indistinguishable from a baseline maturation of scientific writing on
+the post-2022 sample we have.
+
+% ============================================================================
+\FloatBarrier
+\section{Limitations and next steps}\label{sec:limits}
+% ============================================================================
+
+\begin{itemize}
+  \item \textbf{AsPredicted date sparsity.} The upstream AEA dump has
+        parseable dates on only $\sim 9\%$ of records, so all AEA
+        time-series here aggregate over 1{,}019 dated preregs, not
+        11{,}746. AsPredicted (via Postgres) has dates on 25{,}393 of
+        25{,}436 records --- no sparsity issue there.
+  \item \textbf{Post-2022 sample for PDF-grounded analyses.} The
+        cached PDFs are all OA. Newer papers are less likely to be OA
+        \emph{yet}; the post-period AsPredicted PDF subset is
+        $n=25$, which is too thin to reject the null on its own.
+  \item \textbf{Causal extraction is regex v0.} No syntactic parser,
+        no coreference, no negation handling. Replacing the extractor
+        with an LLM-based JSON-schema extractor would slot directly
+        into the existing fuzzy-matching / scoring / baseline
+        infrastructure --- this is the natural next step.
+  \item \textbf{Confirmation analysis is rhetoric, not statistics.}
+        A paper that writes ``as predicted, X increased Y'' may have a
+        non-significant headline in Table~3. Verifying claims against
+        the actual reported coefficients would need cell-level parsing
+        of result tables.
+  \item \textbf{Single-model embeddings.} Everything uses
+        MiniLM-L6 (384-d). Replacing it with a domain-tuned encoder
+        (SPECTER, SciNCL) or a larger general-purpose one is a
+        well-defined sensitivity check.
+\end{itemize}
+
+\bigskip
+\noindent
+Reproducing every figure and table in this handout requires the
+scripts in \texttt{EDA/} and the cached parquet files described in
+\texttt{EDA/README.md}. The source for this handout itself lives at
+\texttt{EDA/handout/handout.tex}.
+
+\end{document}
