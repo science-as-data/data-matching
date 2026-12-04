@@ -14,7 +14,7 @@ This repository owns linkage methods, candidate generation, crosswalks, review, 
 | AEA RCT → OpenAlex | Registration–paper | Historical full-text identifier-search experiments and linked-pair analyses |
 | AsPredicted → OpenAlex / Google results | Registration–paper | Historical title/author and registration-URL citation experiments and linked-pair analyses |
 | OpenAlex ↔ Scopus | Journal/source | Existing ISSN/title workflow remains in the [OpenAlex repository](https://github.com/science-as-data/openalex/tree/main/matching); under development |
-| OpenAlex ↔ arXiv | Paper identity | Planned; no implementation or measured crosswalk is included |
+| OpenAlex ↔ arXiv | Paper identity | Location-URL and DOI routes, PostgreSQL pairs in `matching`, verifier, and disposable-cluster tests in [`arxiv-openalex-papers/`](arxiv-openalex-papers/README.md); no title or author matching |
 
 OSF and CORE adapters being implemented does not establish corpus-level linkage quality. No universal matching accuracy or complete linked dataset is claimed.
 
@@ -23,6 +23,7 @@ OSF and CORE adapters being implemented does not establish corpus-level linkage 
 - [`preregistrations/matching/`](preregistrations/matching/README.md): matching code, source adapters, classifier training, fixtures, and experiments migrated from study-preregistrations.
 - [`preregistrations/EDA/`](preregistrations/EDA/README.md): linked-pair analyses and historical reports.
 - [`preregistrations/README.md`](preregistrations/README.md): migration provenance and data boundaries.
+- [`arxiv-openalex-papers/`](arxiv-openalex-papers/README.md): arXiv article ↔ OpenAlex work pairs in schema `matching` of the `openalex` database.
 
 ```bash
 cd preregistrations/matching

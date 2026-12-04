@@ -1,0 +1,280 @@
+{
+ "generated_at": "2026-11-28T23:51:26+00:00",
+ "source_articles": 3264930,
+ "runs": {
+  "build": {
+   "run_id": 2,
+   "status": "complete",
+   "started_at": "2026-11-28 23:13:36.618742+00:00",
+   "finished_at": "2026-11-28 23:51:26.243244+00:00",
+   "parameters": {
+    "stage_run_id": 1,
+    "arxiv_sources": [
+     "https://openalex.org/S4306400194",
+     "https://openalex.org/S4393918464"
+    ],
+    "openalex_schema": "openalex",
+    "openalex_release": "2026-03-30"
+   },
+   "counts": {
+    "pairs": 4712525,
+    "rows_pairs": 4712525,
+    "arxiv_staged": 3264930,
+    "arxiv_matched": 2997930,
+    "location_urls": 9708298,
+    "works_matched": 4708104,
+    "rows_locations": 9708298,
+    "pairs_via_location": 4536319,
+    "pairs_work_missing": 0,
+    "pairs_via_arxiv_doi": 2923327,
+    "pairs_via_journal_doi": 1327563,
+    "location_urls_unparsed": 4815,
+    "rows_evidence_location": 4859463,
+    "rows_evidence_arxiv_doi": 2923327,
+    "rows_evidence_journal_doi": 1327563
+   }
+  },
+  "stage": {
+   "run_id": 1,
+   "status": "complete",
+   "started_at": "2026-11-28 23:12:31.428945+00:00",
+   "finished_at": "2026-11-28 23:13:36.323971+00:00",
+   "parameters": {
+    "source": "arxiv.arxiv_oai.current_papers",
+    "windows": 20,
+    "source_rows": 3264930,
+    "windows_from": "2005-09-16",
+    "windows_until": "2026-11-24",
+    "windows_last_loaded_at": "2026-11-25 22:10:52.174832+00"
+   },
+   "counts": {
+    "arxiv_papers": 3264930,
+    "arxiv_paper_dois": 1349805
+   }
+  }
+ },
+ "pairs_with_missing_work": 0,
+ "sampled_pairs": 2000,
+ "sampled_route_failures": [],
+ "sampled_unmatched": 2000,
+ "coverage": {
+  "articles": 3264930,
+  "matched": 2997930,
+  "via_location": 2995071,
+  "via_arxiv_doi": 2851143,
+  "via_journal_doi": 1307190,
+  "several_works": 1624402,
+  "before_release": 2998093,
+  "before_release_matched": 2995184
+ },
+ "coverage_by_first_submission_year": {
+  "1986": [
+   1,
+   1
+  ],
+  "1988": [
+   1,
+   1
+  ],
+  "1989": [
+   6,
+   6
+  ],
+  "1990": [
+   26,
+   26
+  ],
+  "1991": [
+   353,
+   353
+  ],
+  "1992": [
+   3191,
+   3191
+  ],
+  "1993": [
+   6728,
+   6728
+  ],
+  "1994": [
+   10078,
+   10078
+  ],
+  "1995": [
+   13008,
+   13008
+  ],
+  "1996": [
+   15871,
+   15871
+  ],
+  "1997": [
+   19610,
+   19610
+  ],
+  "1998": [
+   24170,
+   24170
+  ],
+  "1999": [
+   27702,
+   27702
+  ],
+  "2000": [
+   30667,
+   30667
+  ],
+  "2001": [
+   33141,
+   33141
+  ],
+  "2002": [
+   36105,
+   36105
+  ],
+  "2003": [
+   39391,
+   39391
+  ],
+  "2004": [
+   43713,
+   43713
+  ],
+  "2005": [
+   46874,
+   46874
+  ],
+  "2006": [
+   50305,
+   50305
+  ],
+  "2007": [
+   55749,
+   55749
+  ],
+  "2008": [
+   58810,
+   58810
+  ],
+  "2009": [
+   64071,
+   64071
+  ],
+  "2010": [
+   70288,
+   70288
+  ],
+  "2011": [
+   76601,
+   76601
+  ],
+  "2012": [
+   84373,
+   84373
+  ],
+  "2013": [
+   92874,
+   92874
+  ],
+  "2014": [
+   97590,
+   97590
+  ],
+  "2015": [
+   105130,
+   105130
+  ],
+  "2016": [
+   113437,
+   113437
+  ],
+  "2017": [
+   123778,
+   123778
+  ],
+  "2018": [
+   140372,
+   140372
+  ],
+  "2019": [
+   155909,
+   155909
+  ],
+  "2020": [
+   178273,
+   178273
+  ],
+  "2021": [
+   181590,
+   181590
+  ],
+  "2022": [
+   185976,
+   185976
+  ],
+  "2023": [
+   209200,
+   209200
+  ],
+  "2024": [
+   243646,
+   243647
+  ],
+  "2025": [
+   283954,
+   283956
+  ],
+  "2026": [
+   75368,
+   342365
+  ]
+ },
+ "works_per_arxiv": {
+  "0": 267000,
+  "1": 1373528,
+  "2": 1539690,
+  "3": 80049,
+  "4": 4197,
+  "5": 466
+ },
+ "arxiv_per_work": {
+  "1": 4704051,
+  "2": 3896,
+  "3": 100,
+  "4": 23,
+  "5": 34
+ },
+ "pair_work_types": {
+  "preprint": 3164477,
+  "article": 1514525,
+  "book-chapter": 18574,
+  "review": 7812,
+  "book": 1760,
+  "erratum": 1512,
+  "paratext": 1417,
+  "letter": 912,
+  "other": 683,
+  "dissertation": 462,
+  "dataset": 270,
+  "report": 60,
+  "editorial": 39,
+  "reference-entry": 13,
+  "standard": 3,
+  "peer-review": 2,
+  "retraction": 2,
+  "book-section": 2
+ },
+ "checks": {
+  "staged_equals_source": true,
+  "stage_complete": true,
+  "build_complete": true,
+  "build_after_stage": true,
+  "papers_from_latest_stage": true,
+  "pairs_from_latest_build": true,
+  "pair_works_exist": true,
+  "multiplicity_columns_exact": true,
+  "sampled_routes_rederived": true,
+  "sampled_unmatched_have_no_arxiv_doi_work": true
+ },
+ "ok": true
+}
